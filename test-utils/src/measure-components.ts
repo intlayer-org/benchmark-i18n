@@ -53,6 +53,7 @@ import {
 } from "vite";
 import tsconfigPaths from "vite-tsconfig-paths";
 import type { RolldownOutput } from "rolldown";
+import { resolvePackageVersions } from "./package-versions";
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
@@ -672,6 +673,7 @@ const saveComponentMeasurements = (
   outputFileName: string,
   appName: string,
   componentStatsList: ComponentSizeStats[],
+  appDir: string,
 ): void => {
   try {
     if (!fs.existsSync(resultsDirectory)) {
@@ -685,6 +687,7 @@ const saveComponentMeasurements = (
         {
           timestamp: new Date().toISOString(),
           packageName: appName,
+          packages: resolvePackageVersions(appDir),
           summary: {
             totalComponents: componentStatsList.length,
             totalUnminifiedBytes: componentStatsList.reduce(
@@ -811,6 +814,7 @@ export const measureComponents = async ({
     "components-size.json",
     appName,
     allComponentStats,
+    effectiveDir,
   );
 };
 
@@ -930,6 +934,7 @@ export const measureLibSize = async ({
       "empty-component-size.json",
       appName,
       stats,
+      effectiveDir,
     );
   } catch (err) {
     console.error("[measureLibSize] Build or save failed:", err);

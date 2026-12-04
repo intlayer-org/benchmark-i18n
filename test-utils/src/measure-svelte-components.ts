@@ -9,6 +9,7 @@ import tsconfigPaths from "vite-tsconfig-paths";
 import type { RolldownOutput } from "rolldown";
 import { benchmarkBloomRoot } from "./repo-root";
 import { svelte } from "@sveltejs/vite-plugin-svelte";
+import { resolvePackageVersions } from "./package-versions";
 
 /** One recursive scan under `src/components` covers shared + `pages/*`. */
 const DEFAULT_DIRS = ["./src/components"];
@@ -343,6 +344,7 @@ export async function measureSvelteComponents({
       {
         timestamp: new Date().toISOString(),
         packageName: appName,
+        packages: resolvePackageVersions(effectiveDir),
         framework: "svelte",
         summary: {
           totalComponents: all.length,
@@ -475,6 +477,7 @@ export async function measureSvelteLibSize({
         {
           timestamp: new Date().toISOString(),
           packageName: appName,
+          packages: resolvePackageVersions(effectiveDir),
           framework: "svelte",
           summary: {
             totalComponents: stats.length,

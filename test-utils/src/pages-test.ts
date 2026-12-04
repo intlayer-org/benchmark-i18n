@@ -24,6 +24,7 @@ import path from "node:path";
 import zlib from "node:zlib";
 import { type Browser } from "@playwright/test";
 import { benchmarkBloomRoot } from "./repo-root";
+import { resolvePackageVersions } from "./package-versions";
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
@@ -512,6 +513,7 @@ const saveBundleResults = (
           app: appName,
           locale: activeLocale,
           timestamp: new Date().toISOString(),
+          packages: resolvePackageVersions(process.cwd()),
           fingerprintCounts: {
             locale: Object.fromEntries(
               Object.entries(localeFingerprints).map(([k, v]) => [k, v.length]),

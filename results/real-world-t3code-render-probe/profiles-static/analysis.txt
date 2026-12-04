@@ -1,0 +1,238 @@
+
+══ gt: 96 loads
+  i18n total (any i18n frame on the stack): mean 39.43 ms, median 41.52 ms per load; script (non-idle, non-GC) median 388.9 ms
+
+  time by group (self) (ms per load)
+   608.061  (idle)
+   181.941  other dependencies
+    97.040  (program)
+    68.920  app
+    48.584  react
+    48.553  unmapped
+    34.899  gt runtime
+    29.023  (garbage collector)
+    18.360  browser / native
+     0.863  (anonymous)
+     0.793  module top-level
+
+  i18n functions by self time (ms per load)
+     8.539  resolveLocale  @generaltranslation/icu/dist/index.mjs:881
+     3.906  constructor  gt-i18n/dist/internal.mjs:605
+     3.746  decodeOptions  gt-i18n/dist/isEncodedTranslationOptions-CmlRuckr.mjs:8
+     2.133  getInternalCache  gt-i18n/dist/internal.mjs:635
+     2.028  update  gt-i18n/dist/internal.mjs:647
+     1.573  decode  generaltranslation/dist/derive-BcAOcvDD.mjs:15
+     1.005  get  @generaltranslation/format/dist/IntlCache-ywLCPDGw.mjs:170
+     0.831  encode  generaltranslation/dist/derive-BcAOcvDD.mjs:8
+     0.489  hashMessage  gt-i18n/dist/versionId-BDwkPmu8.mjs:645
+     0.456  msg  gt-i18n/dist/index.mjs:56
+     0.415  getCookieValue$1  gt-react/dist/index.client.mjs:71
+     0.391  encodeMsg  gt-i18n/dist/msgString-C-b5XBju.mjs:5
+     0.333  formatElements  @generaltranslation/icu/dist/index.mjs:761
+     0.291  extractVariables  gt-i18n/dist/versionId-BDwkPmu8.mjs:361
+     0.279  parseMessage  @generaltranslation/icu/dist/index.mjs:354
+     0.273  formatMessage  @generaltranslation/icu/dist/index.mjs:752
+     0.237  interpolateIcuMessage  gt-i18n/dist/versionId-BDwkPmu8.mjs:403
+     0.226  _stringify  generaltranslation/dist/id-B2wA7-S-.mjs:9
+     0.222  parseArgument  @generaltranslation/icu/dist/index.mjs:448
+     0.209  generateKey  @generaltranslation/format/dist/IntlCache-ywLCPDGw.mjs:161
+     0.194  parseLiteral  @generaltranslation/icu/dist/index.mjs:372
+     0.164  parse  @generaltranslation/icu/dist/index.mjs:696
+     0.149  _isSameDialect  @generaltranslation/format/dist/index.mjs:336
+     0.140  d  @generaltranslation/react-core/dist/hooks/external-store/useTrackedTranslationResolver.mjs:1
+     0.135  constructor  gt-i18n/dist/internal.mjs:848
+
+  i18n functions by total time (ms per load)
+    15.290  msg  gt-i18n/dist/index.mjs:56
+    10.956  _formatMessageICU  @generaltranslation/format/dist/index.mjs:14
+    10.883  formatMessage  @generaltranslation/icu/dist/index.mjs:752
+    10.273  formatMessage  @generaltranslation/format/dist/index.mjs:1359
+     8.539  resolveLocale  @generaltranslation/icu/dist/index.mjs:881
+     5.663  decodeOptions  gt-i18n/dist/isEncodedTranslationOptions-CmlRuckr.mjs:8
+     4.491  hashMessage  gt-i18n/dist/versionId-BDwkPmu8.mjs:645
+     4.016  createTranslationsCache  gt-i18n/dist/internal.mjs:888
+     4.012  load  gt-i18n/dist/internal.mjs:879
+     3.961  constructor  gt-i18n/dist/internal.mjs:605
+     3.889  hashSource  generaltranslation/dist/id-B2wA7-S-.mjs:78
+     3.485  hashString  generaltranslation/dist/id-B2wA7-S-.mjs:62
+     2.999  initializeGTSPA  gt-react/dist/index.client.mjs:329
+     2.806  r  @generaltranslation/react-core/dist/hooks/useMessages.mjs:1
+     2.403  interpolateIcuMessage  gt-i18n/dist/versionId-BDwkPmu8.mjs:403
+     2.400  (anonymous)  gt-i18n/dist/internal.mjs:931
+     2.174  n  @generaltranslation/react-core/dist/context/InternalGTProvider.mjs:1
+     2.153  a  @generaltranslation/react-core/dist/hooks/useGT.mjs:1
+     2.146  getInternalCache  gt-i18n/dist/internal.mjs:635
+     2.136  updateTranslations  @generaltranslation/react-core/dist/i18n-store/I18nStore.mjs:1
+     2.119  updateTranslations  gt-i18n/dist/internal.mjs:912
+     2.028  update  gt-i18n/dist/internal.mjs:647
+     1.918  decode  generaltranslation/dist/derive-BcAOcvDD.mjs:15
+     1.537  parse  @generaltranslation/icu/dist/index.mjs:696
+     1.527  o  @generaltranslation/react-core/dist/hooks/useGT.mjs:1
+
+  i18n entry points (outermost i18n frame) (ms per load)
+    15.290  msg  gt-i18n/dist/index.mjs:56
+     3.976  load  gt-i18n/dist/internal.mjs:879
+     3.808  decodeOptions  gt-i18n/dist/isEncodedTranslationOptions-CmlRuckr.mjs:8
+     2.999  initializeGTSPA  gt-react/dist/index.client.mjs:329
+     2.806  r  @generaltranslation/react-core/dist/hooks/useMessages.mjs:1
+     2.174  n  @generaltranslation/react-core/dist/context/InternalGTProvider.mjs:1
+     2.149  (anonymous)  gt-i18n/dist/internal.mjs:931
+     1.412  gtFallback  gt-i18n/dist/index.mjs:125
+     1.311  a  @generaltranslation/react-core/dist/hooks/useGT.mjs:1
+     1.239  a  @generaltranslation/react-core/dist/components/translation/T.mjs:1
+     1.152  o  @generaltranslation/react-core/dist/hooks/useGT.mjs:1
+     0.403  i  @generaltranslation/react-core/dist/hooks/useMessages.mjs:1
+     0.118  a  @generaltranslation/react-core/dist/hooks/external-store.mjs:1
+     0.105  createDiagnosticMessage  generaltranslation/dist/diagnostics-DKA2SkZB.mjs:27
+     0.083  r  @generaltranslation/react-core/dist/functions/helpers/getTranslationsSnapshot.mjs:1
+
+  callers of the entry points (ms per load)
+     8.180  (top-level) utils-C9RgHxS8.js
+      → msg  gt-i18n/dist/index.mjs:56
+     3.976  (root)
+      → load  gt-i18n/dist/internal.mjs:879
+     3.787  resolve  src/i18n/messages.ts:19
+      → decodeOptions  gt-i18n/dist/isEncodedTranslationOptions-CmlRuckr.mjs:8
+     2.998  initializeI18n  src/i18n/initializeI18n.ts:13
+      → initializeGTSPA  gt-react/dist/index.client.mjs:329
+     2.195  commandLabel  src/components/settings/KeybindingsSettings.logic.ts:542
+      → r  @generaltranslation/react-core/dist/hooks/useMessages.mjs:1
+     2.174  commitHookEffectListMount  react-dom/cjs/react-dom-client.production.js:9011
+      → n  @generaltranslation/react-core/dist/context/InternalGTProvider.mjs:1
+     2.149  (root)
+      → (anonymous)  gt-i18n/dist/internal.mjs:931
+     1.576  commandLabel  src/components/settings/KeybindingsSettings.logic.ts:542
+      → msg  gt-i18n/dist/index.mjs:56
+     1.412  resolve  src/i18n/messages.ts:19
+      → gtFallback  gt-i18n/dist/index.mjs:125
+     1.239  renderWithHooks  react-dom/cjs/react-dom-client.production.js:4627
+      → a  @generaltranslation/react-core/dist/components/translation/T.mjs:1
+     0.767  (top-level) contractLabels-DlLoa3fb.js
+      → msg  gt-i18n/dist/index.mjs:56
+     0.614  (top-level) pullRequests-CVgIZr6X.js
+      → msg  gt-i18n/dist/index.mjs:56
+     0.446  (top-level) PanelLayoutControls-SbDwydgM.js
+      → msg  gt-i18n/dist/index.mjs:56
+     0.428  (top-level) pullRequestIcons-HP1z3_A_.js
+      → msg  gt-i18n/dist/index.mjs:56
+     0.428  (top-level) sidebarProjectGrouping-B2Kwa55Z.js
+      → msg  gt-i18n/dist/index.mjs:56
+
+══ intlayer: 96 loads
+  i18n total (any i18n frame on the stack): mean 5.83 ms, median 5.57 ms per load; script (non-idle, non-GC) median 364.9 ms
+
+  time by group (self) (ms per load)
+   631.415  (idle)
+   177.854  other dependencies
+    98.193  (program)
+    60.084  app
+    54.375  unmapped
+    47.636  react
+    27.495  (garbage collector)
+    17.802  browser / native
+    10.789  module top-level
+     5.543  intlayer runtime
+     0.942  (anonymous)
+
+  i18n functions by self time (ms per load)
+     1.192  deepTransformNode  @intlayer/core/dist/esm/interpreter/getContent/deepTransform.mjs:15
+     0.494  deepMerge  @intlayer/core/dist/esm/interpreter/getTranslation.mjs:20
+     0.308  transform  @intlayer/core/dist/esm/interpreter/getContent/plugins.mjs:42
+     0.303  renderIntlayerNode  react-intlayer/dist/esm/IntlayerNode.mjs:17
+     0.252  getPluginScopedEntries  @intlayer/core/dist/esm/interpreter/dictionaryTransformCache.mjs:14
+     0.241  getDictionary  @intlayer/core/dist/esm/interpreter/getDictionary.mjs:24
+     0.167  readTransformCache  @intlayer/core/dist/esm/interpreter/dictionaryTransformCache.mjs:85
+     0.152  getCookie  @intlayer/core/dist/esm/utils/localeStorage.mjs:31
+     0.149  useDictionary  react-intlayer/dist/esm/client/useDictionary.mjs:17
+     0.144  transformDictionary  @intlayer/core/dist/esm/interpreter/getDictionary.mjs:35
+     0.140  getInsertion  @intlayer/core/dist/esm/interpreter/getInsertion.mjs:15
+     0.113  getTranslation  @intlayer/core/dist/esm/interpreter/getTranslation.mjs:60
+     0.106  (anonymous)  @intlayer/core/dist/esm/interpreter/getTranslation.mjs:85
+     0.106  getTransformEntries  @intlayer/core/dist/esm/interpreter/dictionaryTransformCache.mjs:66
+     0.104  resolveInterpreterLocale  @intlayer/core/dist/esm/interpreter/resolveInterpreterLocale.mjs:77
+     0.104  getChildProps  @intlayer/core/dist/esm/interpreter/getContent/deepTransform.mjs:5
+     0.090  getBasePlugins  @intlayer/core/dist/esm/interpreter/getContent/getContent.mjs:6
+     0.087  transform  react-intlayer/dist/esm/plugins.mjs:22
+     0.076  transform  @intlayer/core/dist/esm/interpreter/getContent/plugins.mjs:170
+     0.073  getAmbientLocale  @intlayer/core/dist/esm/interpreter/resolveInterpreterLocale.mjs:56
+     0.071  getPlugins  react-intlayer/dist/esm/plugins.mjs:213
+     0.069  getAmbientLocaleResolvers  @intlayer/core/dist/esm/interpreter/resolveInterpreterLocale.mjs:14
+     0.067  IntlayerProviderContent  react-intlayer/dist/esm/client/IntlayerProvider.mjs:37
+     0.067  splitInsertionTemplate  @intlayer/core/dist/esm/interpreter/splitAndJoinInsertion.mjs:8
+     0.062  getContent  @intlayer/core/dist/esm/interpreter/getContent/getContent.mjs:23
+
+  i18n functions by total time (ms per load)
+     4.755  getDictionary  @intlayer/core/dist/esm/interpreter/getDictionary.mjs:24
+     3.298  transformDictionary  @intlayer/core/dist/esm/interpreter/getDictionary.mjs:35
+     3.153  getContent  @intlayer/core/dist/esm/interpreter/getContent/getContent.mjs:23
+     3.138  deepTransformNode  @intlayer/core/dist/esm/interpreter/getContent/deepTransform.mjs:15
+     2.990  transform  @intlayer/core/dist/esm/interpreter/getContent/plugins.mjs:42
+     1.994  useDictionary  react-intlayer/dist/esm/client/useDictionary.mjs:17
+     1.748  useMemo  react-intlayer/dist/esm/client/useDictionary.mjs:26
+     1.732  getDictionary  react-intlayer/dist/esm/getDictionary.mjs:10
+     0.777  getTranslation  @intlayer/core/dist/esm/interpreter/getTranslation.mjs:60
+     0.661  (anonymous)  @intlayer/core/dist/esm/interpreter/getTranslation.mjs:85
+     0.554  deepMerge  @intlayer/core/dist/esm/interpreter/getTranslation.mjs:20
+     0.486  transform  react-intlayer/dist/esm/plugins.mjs:22
+     0.485  resolveInterpreterLocale  @intlayer/core/dist/esm/interpreter/resolveInterpreterLocale.mjs:77
+     0.396  renderIntlayerNode  react-intlayer/dist/esm/IntlayerNode.mjs:17
+     0.379  getTransformEntries  @intlayer/core/dist/esm/interpreter/dictionaryTransformCache.mjs:66
+     0.367  writeTransformCache  @intlayer/core/dist/esm/interpreter/dictionaryTransformCache.mjs:101
+     0.252  getPluginScopedEntries  @intlayer/core/dist/esm/interpreter/dictionaryTransformCache.mjs:14
+     0.239  (anonymous)  react-intlayer/dist/esm/plugins.mjs:92
+     0.227  readTransformCache  @intlayer/core/dist/esm/interpreter/dictionaryTransformCache.mjs:85
+     0.208  getCachedLocaleFromStorageClient  @intlayer/core/dist/esm/utils/localeStorage.mjs:73
+     0.189  transform  @intlayer/core/dist/esm/interpreter/getContent/plugins.mjs:170
+     0.188  IntlayerProviderContent  react-intlayer/dist/esm/client/IntlayerProvider.mjs:37
+     0.178  getAmbientLocale  @intlayer/core/dist/esm/interpreter/resolveInterpreterLocale.mjs:56
+     0.177  getLocaleFromStorageClient  @intlayer/core/dist/esm/utils/localeStorage.mjs:46
+     0.174  (anonymous)  @intlayer/core/dist/esm/interpreter/getContent/plugins.mjs:184
+
+  i18n entry points (outermost i18n frame) (ms per load)
+     3.147  getDictionary  @intlayer/core/dist/esm/interpreter/getDictionary.mjs:24
+     1.994  useDictionary  react-intlayer/dist/esm/client/useDictionary.mjs:17
+     0.239  (anonymous)  react-intlayer/dist/esm/plugins.mjs:92
+     0.188  IntlayerProviderContent  react-intlayer/dist/esm/client/IntlayerProvider.mjs:37
+     0.174  (anonymous)  @intlayer/core/dist/esm/interpreter/getContent/plugins.mjs:184
+     0.037  useLocale  react-intlayer/dist/esm/client/useLocale.mjs:33
+     0.015  (anonymous)  react-intlayer/dist/esm/client/IntlayerProvider.mjs:46
+     0.009  readTransformCache  @intlayer/core/dist/esm/interpreter/dictionaryTransformCache.mjs:85
+     0.008  resolveInterpreterLocale  @intlayer/core/dist/esm/interpreter/resolveInterpreterLocale.mjs:77
+     0.004  IntlayerProvider  react-intlayer/dist/esm/client/IntlayerProvider.mjs:100
+     0.004  getDictionaryTransformCacheKey  @intlayer/core/dist/esm/interpreter/dictionaryTransformCache.mjs:61
+     0.001  deepTransformNode  @intlayer/core/dist/esm/interpreter/getContent/deepTransform.mjs:15
+     0.001  getIntlayerNodePrototype  @intlayer/core/dist/esm/utils/intlayerNodePrototype.mjs:47
+     0.001  getBasePlugins  @intlayer/core/dist/esm/interpreter/getContent/getContent.mjs:6
+     0.001  transform  @intlayer/core/dist/esm/interpreter/getContent/plugins.mjs:42
+
+  callers of the entry points (ms per load)
+     0.779  content  src/lib/bootError.ts:3
+      → getDictionary  @intlayer/core/dist/esm/interpreter/getDictionary.mjs:24
+     0.495  content  src/components/settings/settingsSearch.ts:97
+      → getDictionary  @intlayer/core/dist/esm/interpreter/getDictionary.mjs:24
+     0.474  I3 main-7IyCdLz-.js
+      → useDictionary  react-intlayer/dist/esm/client/useDictionary.mjs:17
+     0.316  content  src/components/settings/KeybindingsSettings.logic.ts:27
+      → getDictionary  @intlayer/core/dist/esm/interpreter/getDictionary.mjs:24
+     0.188  renderWithHooks  react-dom/cjs/react-dom-client.production.js:4627
+      → IntlayerProviderContent  react-intlayer/dist/esm/client/IntlayerProvider.mjs:37
+     0.149  CommandPaletteDialog  src/components/CommandPalette.tsx:401
+      → useDictionary  react-intlayer/dist/esm/client/useDictionary.mjs:17
+     0.132  I3 main-7IyCdLz-.js
+      → (anonymous)  react-intlayer/dist/esm/plugins.mjs:92
+     0.117  content  src/components/GitActionsControl.tsx:215
+      → getDictionary  @intlayer/core/dist/esm/interpreter/getDictionary.mjs:24
+     0.104  C  src/lib/bootError.ts:177
+      → (anonymous)  @intlayer/core/dist/esm/interpreter/getContent/plugins.mjs:184
+     0.094  content  src/components/sidebar/updateEverything.logic.ts:45
+      → getDictionary  @intlayer/core/dist/esm/interpreter/getDictionary.mjs:24
+     0.094  On settingsLayout-DqadMzuD.js
+      → useDictionary  react-intlayer/dist/esm/client/useDictionary.mjs:17
+     0.092  dG main-7IyCdLz-.js
+      → useDictionary  react-intlayer/dist/esm/client/useDictionary.mjs:17
+     0.081  (anonymous)  src/connection/storage.ts:998
+      → getDictionary  @intlayer/core/dist/esm/interpreter/getDictionary.mjs:24
+     0.064  content  src/components/pullRequest/pullRequestDetail.logic.ts:56
+      → getDictionary  @intlayer/core/dist/esm/interpreter/getDictionary.mjs:24
+     0.060  content  src/appearanceFonts.ts:13
+      → getDictionary  @intlayer/core/dist/esm/interpreter/getDictionary.mjs:24

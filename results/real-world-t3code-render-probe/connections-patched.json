@@ -1,0 +1,554 @@
+{
+  "gt": {
+    "en": {
+      "/settings/connections": [
+        {
+          "readyMs": 669.7000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.299999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 31.93944549560547,
+          "heapAfterGcMb": 29.90953826904297,
+          "scriptMs": 354.993
+        },
+        {
+          "readyMs": 661.8999998569489,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 21.5,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 31.742557525634766,
+          "heapAfterGcMb": 29.717018127441406,
+          "scriptMs": 346.658
+        },
+        {
+          "readyMs": 639,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 31.943370819091797,
+          "heapAfterGcMb": 29.913284301757812,
+          "scriptMs": 347.109
+        },
+        {
+          "readyMs": 649.7000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.600000143051147,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 32.45052719116211,
+          "heapAfterGcMb": 30.034481048583984,
+          "scriptMs": 361.18600000000004
+        },
+        {
+          "readyMs": 2203.2999999523163,
+          "fcpMs": 72,
+          "lcp": [
+            {
+              "startTime": 84,
+              "renderTime": 84,
+              "loadTime": 66.09999990463257,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 31.955791473388672,
+          "heapAfterGcMb": 29.92654800415039,
+          "scriptMs": 368.353
+        },
+        {
+          "readyMs": 653.3999998569489,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.699999809265137,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 31.940269470214844,
+          "heapAfterGcMb": 29.910018920898438,
+          "scriptMs": 349.843
+        },
+        {
+          "readyMs": 646.2000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.299999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 31.942447662353516,
+          "heapAfterGcMb": 29.912227630615234,
+          "scriptMs": 350.68
+        }
+      ]
+    },
+    "fr": {
+      "/settings/connections": [
+        {
+          "readyMs": 671.0999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.899999856948853,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.357425689697266,
+          "heapAfterGcMb": 32.89120101928711,
+          "scriptMs": 356.766
+        },
+        {
+          "readyMs": 667.0999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.200000047683716,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.329673767089844,
+          "heapAfterGcMb": 32.89250946044922,
+          "scriptMs": 364.524
+        },
+        {
+          "readyMs": 651.3000001907349,
+          "fcpMs": 16,
+          "lcp": [
+            {
+              "startTime": 16,
+              "renderTime": 16,
+              "loadTime": 10,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 37.1157341003418,
+          "heapAfterGcMb": 32.88080978393555,
+          "scriptMs": 358.378
+        },
+        {
+          "readyMs": 675.5999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.299999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 40.8758544921875,
+          "heapAfterGcMb": 32.89008331298828,
+          "scriptMs": 366.79200000000003
+        },
+        {
+          "readyMs": 681.6999998092651,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.699999809265137,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 40.8619270324707,
+          "heapAfterGcMb": 32.882972717285156,
+          "scriptMs": 367.075
+        },
+        {
+          "readyMs": 657.9000000953674,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.299999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 35.589263916015625,
+          "heapAfterGcMb": 32.67913055419922,
+          "scriptMs": 357.285
+        },
+        {
+          "readyMs": 699.2999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.299999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 40.85279083251953,
+          "heapAfterGcMb": 32.89130783081055,
+          "scriptMs": 374.67
+        }
+      ]
+    }
+  },
+  "intlayer": {
+    "en": {
+      "/settings/connections": [
+        {
+          "readyMs": 647.7999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 21.5,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 39.98493194580078,
+          "heapAfterGcMb": 31.751262664794922,
+          "scriptMs": 346.70099999999996
+        },
+        {
+          "readyMs": 639.7000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 10.400000095367432,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 39.981590270996094,
+          "heapAfterGcMb": 31.753433227539062,
+          "scriptMs": 346.95300000000003
+        },
+        {
+          "readyMs": 628.2999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 21,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 34.8025016784668,
+          "heapAfterGcMb": 31.675762176513672,
+          "scriptMs": 344.875
+        },
+        {
+          "readyMs": 639.7999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 10.5,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 40.00785446166992,
+          "heapAfterGcMb": 31.76632308959961,
+          "scriptMs": 348.835
+        },
+        {
+          "readyMs": 689.5999999046326,
+          "fcpMs": 36,
+          "lcp": [
+            {
+              "startTime": 36,
+              "renderTime": 36,
+              "loadTime": 13.799999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 40.016075134277344,
+          "heapAfterGcMb": 31.70467758178711,
+          "scriptMs": 344.189
+        },
+        {
+          "readyMs": 619.0999999046326,
+          "fcpMs": 28,
+          "lcp": [
+            {
+              "startTime": 28,
+              "renderTime": 28,
+              "loadTime": 22.200000047683716,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.709163665771484,
+          "heapAfterGcMb": 31.691940307617188,
+          "scriptMs": 358.951
+        },
+        {
+          "readyMs": 1498.8999998569489,
+          "fcpMs": 48,
+          "lcp": [
+            {
+              "startTime": 48,
+              "renderTime": 48,
+              "loadTime": 25.399999856948853,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 40.007083892822266,
+          "heapAfterGcMb": 31.764636993408203,
+          "scriptMs": 362.907
+        }
+      ]
+    },
+    "fr": {
+      "/settings/connections": [
+        {
+          "readyMs": 629.8000001907349,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 10.400000095367432,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.746307373046875,
+          "heapAfterGcMb": 31.725955963134766,
+          "scriptMs": 346.2
+        },
+        {
+          "readyMs": 691.4000000953674,
+          "fcpMs": 28,
+          "lcp": [
+            {
+              "startTime": 28,
+              "renderTime": 28,
+              "loadTime": 21.40000009536743,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.75798416137695,
+          "heapAfterGcMb": 31.73941421508789,
+          "scriptMs": 357.757
+        },
+        {
+          "readyMs": 661.3999998569489,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.5,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 39.76259994506836,
+          "heapAfterGcMb": 31.73379898071289,
+          "scriptMs": 344.934
+        },
+        {
+          "readyMs": 672.4000000953674,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.5,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 39.73602294921875,
+          "heapAfterGcMb": 31.721752166748047,
+          "scriptMs": 364.423
+        },
+        {
+          "readyMs": 641.2000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 10.100000143051147,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.7438850402832,
+          "heapAfterGcMb": 31.725120544433594,
+          "scriptMs": 349.82099999999997
+        },
+        {
+          "readyMs": 681.7000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.299999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 39.308380126953125,
+          "heapAfterGcMb": 31.545249938964844,
+          "scriptMs": 342.82099999999997
+        },
+        {
+          "readyMs": 646.1000001430511,
+          "fcpMs": 36,
+          "lcp": [
+            {
+              "startTime": 36,
+              "renderTime": 36,
+              "loadTime": 10.100000143051147,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.75282287597656,
+          "heapAfterGcMb": 31.734416961669922,
+          "scriptMs": 355.794
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "target": "gt",
+  "label": "General Translation (gt-react)",
+  "root": "/Users/aymericpineau/Downloads/t3code-gt",
+  "measuredAt": "2026-11-30T13:54:08.912Z",
+  "chunks": {
+    "js": 1019,
+    "css": 2
+  },
+  "total": {
+    "js": {
+      "raw": 46660153,
+      "gzip": 13492636,
+      "brotli": 10584234
+    },
+    "css": {
+      "raw": 557937,
+      "gzip": 75290,
+      "brotli": 56613
+    }
+  },
+  "boot": {
+    "files": 220,
+    "js": {
+      "raw": 5348632,
+      "gzip": 1813961,
+      "brotli": 1551426
+    },
+    "css": {
+      "raw": 556598,
+      "gzip": 74784,
+      "brotli": 56206
+    }
+  },
+  "largestChunk": {
+    "file": "assets/heic-to-DtMHOj1I.js",
+    "raw": 2995245
+  },
+  "catalogs": {
+    "defaultLocale": {
+      "raw": 727741,
+      "gzip": 313326,
+      "brotli": 230019,
+      "files": 1
+    },
+    "otherLocales": {
+      "raw": 7724497,
+      "gzip": 3001369,
+      "brotli": 2150550,
+      "files": 9
+    },
+    "otherLocalesDuplicatingDefault": 0
+  },
+  "i18nRuntime": {
+    "boot": 117023,
+    "lazy": 2591,
+    "byPackage": {
+      "gt-i18n": 23390,
+      "@generaltranslation/react-core": 23607,
+      "gt-react": 8085,
+      "generaltranslation": 16169,
+      "@generaltranslation/api": 12373,
+      "@generaltranslation/format": 15974,
+      "@generaltranslation/icu": 20016
+    }
+  },
+  "dictionaries": {
+    "boot": 0,
+    "lazy": 0,
+    "files": 0
+  }
+}

@@ -117,7 +117,7 @@ Each framework is benchmarked with all four test categories above where applicab
 
 ### 1. Library version
 
-The version of the i18n library under test, read from the app's `package.json`. Useful for tracking how performance evolves as libraries update.
+The version of the i18n library under test. The `summarize-*.json` tables read it from the app's `package.json`. Each result file also records `packages`, the installed version of every direct dependency when it was measured, and [`report/history/`](./history) keeps one file per measured release (see [Version history](#version-history)), so results of a version stay available after the library is bumped.
 
 ### 2. Framework
 
@@ -368,6 +368,47 @@ bun report/scripts/summarize.ts --out
 # Custom path:
 bun report/scripts/summarize.ts --out path/to/summary.json
 ```
+
+### Version history
+
+`bun run report` also passes `--history report/history`. Each measured section (lib size, pages, components, reactivity, rendering) is filed under the version it was measured with:
+
+```
+report/history/index.json                     # every library → its versions, newest first
+report/history/next-intl/4.9.7.json
+report/history/@intlayer/next-intl/9.9.3.json
+```
+
+```jsonc
+{
+  "library": "next-i18next",
+  "package": "next-i18next",          // version key: the integration package, not i18next
+  "version": "16.3.0",
+  "updatedAt": "...",                 // newest measurement in the file
+  "frameworks": {
+    "nextjs": {
+      "global": { "version": "16.3.0", "libSize": { ... }, "packages": { ... }, "measuredAt": "..." },
+      "static": {
+        "appName": "nextjs-static-next-i18next-app",
+        "packages": { "next": "16.3.4", "i18next": "26.4.2", "react-i18next": "17.0.13", ... },
+        "measuredAt": { "pageBundle": "...", "components": "...", "reactivity": "...", "rendering": "..." },
+        "pageBundle": { ... }, "components": { ... }, "reactivity": { ... }, "rendering": { ... }
+      }
+    }
+  }
+}
+```
+
+Sections have the same shape as in `summarize-*.json`, without the `raw` sample arrays.
+
+To compare releases without downloading every version file (up to ~230 KB each, all frameworks), each library also gets one compact timeline per framework:
+
+```
+report/history/intlayer/timeline/tanstack.json          # every release, newest first
+report/history/intlayer/timeline/tanstack.latest.json   # the newest 10
+```
+
+Each release in a timeline keeps the `global` + category shape, without per-page (`pages`) and per-component (`items`) lists, plus `inferred: true` when its version came from a lockfile. `index.json` lists their paths and release counts under `libs.<lib>.timelines.<framework>`. Files are merged: a section is only replaced by a newer measurement of the same version, so older versions are never overwritten. Results that predate the `packages` field are filed by `bun run report:backfill-history`, which replays every committed version of `results/` and infers versions from `bun.lock` at the commit that introduced each file. Those sections carry `inferredFrom: "bun.lock@<sha>"`. Measurements taken before the last harness change of their section are skipped, because they are not comparable with current ones.
 
 ### What it outputs
 

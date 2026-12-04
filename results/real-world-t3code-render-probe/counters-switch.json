@@ -1,0 +1,157 @@
+{
+  "intlayer": [
+    {
+      "load": {
+        "useDictionaryCalls": 246,
+        "getDictionaryCalls": 1432,
+        "cacheHits": 1313,
+        "transforms": 119,
+        "transformMs": 3.299999952316284,
+        "nodes": 533
+      },
+      "switches": [
+        {
+          "to": "fr",
+          "ms": 108.60000014305115,
+          "scriptMs": 19.287999999999954,
+          "probeDelta": {
+            "useDictionaryCalls": 214,
+            "getDictionaryCalls": 163,
+            "cacheHits": 111,
+            "transforms": 52,
+            "transformMs": 1.9000003337860107,
+            "nodes": 528
+          }
+        },
+        {
+          "to": "en",
+          "ms": 126.09999990463257,
+          "scriptMs": 15.765000000000043,
+          "probeDelta": {
+            "useDictionaryCalls": 214,
+            "getDictionaryCalls": 162,
+            "cacheHits": 161,
+            "transforms": 1,
+            "transformMs": 0,
+            "nodes": 4
+          }
+        },
+        {
+          "to": "fr",
+          "ms": 128.59999990463257,
+          "scriptMs": 14.718000000000018,
+          "probeDelta": {
+            "useDictionaryCalls": 214,
+            "getDictionaryCalls": 163,
+            "cacheHits": 163,
+            "transforms": 0,
+            "transformMs": 0,
+            "nodes": 4
+          }
+        }
+      ]
+    },
+    {
+      "load": {
+        "useDictionaryCalls": 217,
+        "getDictionaryCalls": 1419,
+        "cacheHits": 1300,
+        "transforms": 119,
+        "transformMs": 2.5999999046325684,
+        "nodes": 531
+      },
+      "switches": [
+        {
+          "to": "fr",
+          "ms": 118.30000019073486,
+          "scriptMs": 24.275000000000034,
+          "probeDelta": {
+            "useDictionaryCalls": 220,
+            "getDictionaryCalls": 165,
+            "cacheHits": 113,
+            "transforms": 52,
+            "transformMs": 2.1000003814697266,
+            "nodes": 528
+          }
+        },
+        {
+          "to": "en",
+          "ms": 117.10000014305115,
+          "scriptMs": 13.356999999999971,
+          "probeDelta": {
+            "useDictionaryCalls": 214,
+            "getDictionaryCalls": 162,
+            "cacheHits": 161,
+            "transforms": 1,
+            "transformMs": 0,
+            "nodes": 4
+          }
+        },
+        {
+          "to": "fr",
+          "ms": 119.70000004768372,
+          "scriptMs": 12.911999999999978,
+          "probeDelta": {
+            "useDictionaryCalls": 214,
+            "getDictionaryCalls": 163,
+            "cacheHits": 163,
+            "transforms": 0,
+            "transformMs": 0,
+            "nodes": 4
+          }
+        }
+      ]
+    },
+    {
+      "load": {
+        "useDictionaryCalls": 217,
+        "getDictionaryCalls": 1419,
+        "cacheHits": 1300,
+        "transforms": 119,
+        "transformMs": 3.1999993324279785,
+        "nodes": 531
+      },
+      "switches": [
+        {
+          "to": "fr",
+          "ms": 114.79999995231628,
+          "scriptMs": 23.99399999999997,
+          "probeDelta": {
+            "useDictionaryCalls": 220,
+            "getDictionaryCalls": 165,
+            "cacheHits": 113,
+            "transforms": 52,
+            "transformMs": 1.6000003814697266,
+            "nodes": 528
+          }
+        },
+        {
+          "to": "en",
+          "ms": 121.79999995231628,
+          "scriptMs": 15.131000000000029,
+          "probeDelta": {
+            "useDictionaryCalls": 214,
+            "getDictionaryCalls": 162,
+            "cacheHits": 161,
+            "transforms": 1,
+            "transformMs": 0,
+            "nodes": 4
+          }
+        },
+        {
+          "to": "fr",
+          "ms": 117.09999990463257,
+          "scriptMs": 12.993999999999971,
+          "probeDelta": {
+            "useDictionaryCalls": 214,
+            "getDictionaryCalls": 163,
+            "cacheHits": 163,
+            "transforms": 0,
+            "transformMs": 0,
+            "nodes": 4
+          }
+        }
+      ]
+    }
+  ]
+}

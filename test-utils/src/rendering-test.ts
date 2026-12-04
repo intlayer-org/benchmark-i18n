@@ -78,6 +78,7 @@ import {
   runnerEnvironment,
   warnIfNoisy,
 } from "./timing-utils";
+import { resolvePackageVersions } from "./package-versions";
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
@@ -278,6 +279,7 @@ const saveRenderingResults = (
         {
           locale: activeLocale,
           timestamp: new Date().toISOString(),
+          packages: resolvePackageVersions(process.cwd()),
           iterations: iterationCount,
           environment: runnerEnvironment(browserVersion),
           e2ePageLoad: {

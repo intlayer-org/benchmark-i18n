@@ -1,0 +1,2094 @@
+{
+  "gt": {
+    "en": {
+      "/": [
+        {
+          "readyMs": 572,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.700000047683716,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 580,
+              "renderTime": 580,
+              "loadTime": 0,
+              "size": 7470,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collects anonymous usage data to improve t»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.4084587097168,
+          "heapAfterGcMb": 27.7813720703125,
+          "scriptMs": 295.82199999999995
+        },
+        {
+          "readyMs": 620.5999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.799999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 628,
+              "renderTime": 628,
+              "loadTime": 0,
+              "size": 7470,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collects anonymous usage data to improve t»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 29.96562957763672,
+          "heapAfterGcMb": 27.78170394897461,
+          "scriptMs": 300.133
+        },
+        {
+          "readyMs": 572.2999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.5,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 580,
+              "renderTime": 580,
+              "loadTime": 0,
+              "size": 7470,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collects anonymous usage data to improve t»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 29.959972381591797,
+          "heapAfterGcMb": 27.77865219116211,
+          "scriptMs": 296.479
+        },
+        {
+          "readyMs": 579.0999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 20.09999990463257,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 588,
+              "renderTime": 588,
+              "loadTime": 0,
+              "size": 7470,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collects anonymous usage data to improve t»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 29.96474838256836,
+          "heapAfterGcMb": 27.779499053955078,
+          "scriptMs": 296.724
+        },
+        {
+          "readyMs": 616.4000000953674,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 10.100000143051147,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 624,
+              "renderTime": 624,
+              "loadTime": 0,
+              "size": 7470,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collects anonymous usage data to improve t»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 29.96744155883789,
+          "heapAfterGcMb": 27.781665802001953,
+          "scriptMs": 297.44
+        }
+      ],
+      "/settings/general": [
+        {
+          "readyMs": 604.2000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.099999904632568,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 664,
+              "renderTime": 664,
+              "loadTime": 0,
+              "size": 21714,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Fold working and monitoring threads into a Working»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.65228271484375,
+          "heapAfterGcMb": 30.526962280273438,
+          "scriptMs": 348.063
+        },
+        {
+          "readyMs": 604.7999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.100000143051147,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 664,
+              "renderTime": 664,
+              "loadTime": 0,
+              "size": 21714,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Fold working and monitoring threads into a Working»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.67913818359375,
+          "heapAfterGcMb": 30.529827117919922,
+          "scriptMs": 343.941
+        },
+        {
+          "readyMs": 585.9000000953674,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.700000047683716,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 644,
+              "renderTime": 644,
+              "loadTime": 0,
+              "size": 21714,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Fold working and monitoring threads into a Working»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.67988204956055,
+          "heapAfterGcMb": 30.527637481689453,
+          "scriptMs": 342.63500000000005
+        },
+        {
+          "readyMs": 587.7999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.899999856948853,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 652,
+              "renderTime": 652,
+              "loadTime": 0,
+              "size": 21714,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Fold working and monitoring threads into a Working»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.653160095214844,
+          "heapAfterGcMb": 30.52887725830078,
+          "scriptMs": 350.586
+        },
+        {
+          "readyMs": 589.4000000953674,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.900000095367432,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 652,
+              "renderTime": 652,
+              "loadTime": 0,
+              "size": 21714,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Fold working and monitoring threads into a Working»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.65724563598633,
+          "heapAfterGcMb": 30.529090881347656,
+          "scriptMs": 347.58299999999997
+        }
+      ],
+      "/settings/connections": [
+        {
+          "readyMs": 593,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 31.941997528076172,
+          "heapAfterGcMb": 29.911224365234375,
+          "scriptMs": 336.852
+        },
+        {
+          "readyMs": 616.7000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.899999856948853,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 31.947669982910156,
+          "heapAfterGcMb": 29.912731170654297,
+          "scriptMs": 351.114
+        },
+        {
+          "readyMs": 621.2000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.599999904632568,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 31.94200897216797,
+          "heapAfterGcMb": 29.910808563232422,
+          "scriptMs": 340.68
+        },
+        {
+          "readyMs": 614.7000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.299999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 31.980907440185547,
+          "heapAfterGcMb": 29.91211700439453,
+          "scriptMs": 344.714
+        },
+        {
+          "readyMs": 643.5999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 31.941722869873047,
+          "heapAfterGcMb": 29.911972045898438,
+          "scriptMs": 356.339
+        }
+      ],
+      "/settings/appearance": [
+        {
+          "readyMs": 689.8999998569489,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.899999856948853,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 760,
+              "renderTime": 760,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 36.44850540161133,
+          "heapAfterGcMb": 32.56081008911133,
+          "scriptMs": 397.254
+        },
+        {
+          "readyMs": 663.2000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.799999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 732,
+              "renderTime": 732,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 36.96179962158203,
+          "heapAfterGcMb": 32.70812225341797,
+          "scriptMs": 387.62
+        },
+        {
+          "readyMs": 1765.3999998569489,
+          "fcpMs": 36,
+          "lcp": [
+            {
+              "startTime": 36,
+              "renderTime": 36,
+              "loadTime": 12.199999809265137,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 1836,
+              "renderTime": 1836,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 35.89515686035156,
+          "heapAfterGcMb": 32.53264617919922,
+          "scriptMs": 428.773
+        },
+        {
+          "readyMs": 658.3999998569489,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.799999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 728,
+              "renderTime": 728,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 36.80757522583008,
+          "heapAfterGcMb": 32.70012283325195,
+          "scriptMs": 392.082
+        },
+        {
+          "readyMs": 660.2999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.699999809265137,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 728,
+              "renderTime": 728,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 36.94154739379883,
+          "heapAfterGcMb": 32.70802688598633,
+          "scriptMs": 391.84200000000004
+        }
+      ]
+    },
+    "fr": {
+      "/": [
+        {
+          "readyMs": 595.0999999046326,
+          "fcpMs": 20,
+          "lcp": [
+            {
+              "startTime": 20,
+              "renderTime": 20,
+              "loadTime": 14.799999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 604,
+              "renderTime": 604,
+              "loadTime": 0,
+              "size": 21186,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collecte des données d’utilisation anonyme»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 35.03885269165039,
+          "heapAfterGcMb": 31.187217712402344,
+          "scriptMs": 311.637
+        },
+        {
+          "readyMs": 594.7000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 600,
+              "renderTime": 600,
+              "loadTime": 0,
+              "size": 21186,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collecte des données d’utilisation anonyme»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 35.05887222290039,
+          "heapAfterGcMb": 31.184532165527344,
+          "scriptMs": 310.93
+        },
+        {
+          "readyMs": 562.7999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.200000047683716,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 568,
+              "renderTime": 568,
+              "loadTime": 0,
+              "size": 21186,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collecte des données d’utilisation anonyme»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 35.0588493347168,
+          "heapAfterGcMb": 31.187808990478516,
+          "scriptMs": 314.81199999999995
+        },
+        {
+          "readyMs": 593.8000001907349,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 20.600000143051147,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 600,
+              "renderTime": 600,
+              "loadTime": 0,
+              "size": 21186,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collecte des données d’utilisation anonyme»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 35.02823257446289,
+          "heapAfterGcMb": 31.18820571899414,
+          "scriptMs": 311.005
+        },
+        {
+          "readyMs": 579.0999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.199999809265137,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 588,
+              "renderTime": 588,
+              "loadTime": 0,
+              "size": 21186,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collecte des données d’utilisation anonyme»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 35.09233856201172,
+          "heapAfterGcMb": 31.188915252685547,
+          "scriptMs": 306.54900000000004
+        }
+      ],
+      "/settings/general": [
+        {
+          "readyMs": 606.0999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.899999856948853,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 664,
+              "renderTime": 664,
+              "loadTime": 0,
+              "size": 22011,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Regroupe les fils en cours et en surveillance dans»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.48237991333008,
+          "heapAfterGcMb": 33.06801223754883,
+          "scriptMs": 344.106
+        },
+        {
+          "readyMs": 638.6000001430511,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.100000143051147,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 696,
+              "renderTime": 696,
+              "loadTime": 0,
+              "size": 22011,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Regroupe les fils en cours et en surveillance dans»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.476558685302734,
+          "heapAfterGcMb": 33.070533752441406,
+          "scriptMs": 356.18300000000005
+        },
+        {
+          "readyMs": 623.5999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 680,
+              "renderTime": 680,
+              "loadTime": 0,
+              "size": 22011,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Regroupe les fils en cours et en surveillance dans»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 37.35891342163086,
+          "heapAfterGcMb": 33.067535400390625,
+          "scriptMs": 350.225
+        },
+        {
+          "readyMs": 759.5,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.899999856948853,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 820,
+              "renderTime": 820,
+              "loadTime": 0,
+              "size": 22011,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Regroupe les fils en cours et en surveillance dans»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 37.23515319824219,
+          "heapAfterGcMb": 33.067344665527344,
+          "scriptMs": 384.32300000000004
+        },
+        {
+          "readyMs": 631.2999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.600000143051147,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 692,
+              "renderTime": 692,
+              "loadTime": 0,
+              "size": 22011,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Regroupe les fils en cours et en surveillance dans»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.230438232421875,
+          "heapAfterGcMb": 32.898719787597656,
+          "scriptMs": 350.686
+        }
+      ],
+      "/settings/connections": [
+        {
+          "readyMs": 647.6000001430511,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.600000143051147,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 37.10541534423828,
+          "heapAfterGcMb": 32.880828857421875,
+          "scriptMs": 360.272
+        },
+        {
+          "readyMs": 623.5,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 37.10120391845703,
+          "heapAfterGcMb": 32.8806266784668,
+          "scriptMs": 341.46900000000005
+        },
+        {
+          "readyMs": 621.7000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.600000143051147,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 37.13433074951172,
+          "heapAfterGcMb": 32.87922286987305,
+          "scriptMs": 348.794
+        },
+        {
+          "readyMs": 626.2999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.299999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 37.11360168457031,
+          "heapAfterGcMb": 32.881805419921875,
+          "scriptMs": 354.476
+        },
+        {
+          "readyMs": 627.7000000476837,
+          "fcpMs": 28,
+          "lcp": [
+            {
+              "startTime": 28,
+              "renderTime": 28,
+              "loadTime": 20.700000047683716,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 37.11948776245117,
+          "heapAfterGcMb": 32.887901306152344,
+          "scriptMs": 362.595
+        }
+      ],
+      "/settings/appearance": [
+        {
+          "readyMs": 675.4000000953674,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.299999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 744,
+              "renderTime": 744,
+              "loadTime": 0,
+              "size": 8565,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Des valeurs plus élevées rendent les menus, les bo»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 39.50787353515625,
+          "heapAfterGcMb": 35.678382873535156,
+          "scriptMs": 393.375
+        },
+        {
+          "readyMs": 669.3999998569489,
+          "fcpMs": 28,
+          "lcp": [
+            {
+              "startTime": 28,
+              "renderTime": 28,
+              "loadTime": 19.899999856948853,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 736,
+              "renderTime": 736,
+              "loadTime": 0,
+              "size": 8565,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Des valeurs plus élevées rendent les menus, les bo»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 39.2572021484375,
+          "heapAfterGcMb": 35.67704391479492,
+          "scriptMs": 399.245
+        },
+        {
+          "readyMs": 672.7999999523163,
+          "fcpMs": 28,
+          "lcp": [
+            {
+              "startTime": 28,
+              "renderTime": 28,
+              "loadTime": 8.400000095367432,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 736,
+              "renderTime": 736,
+              "loadTime": 0,
+              "size": 8565,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Des valeurs plus élevées rendent les menus, les bo»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.055076599121094,
+          "heapAfterGcMb": 35.7556266784668,
+          "scriptMs": 402.804
+        },
+        {
+          "readyMs": 683.9000000953674,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.799999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 752,
+              "renderTime": 752,
+              "loadTime": 0,
+              "size": 8565,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Des valeurs plus élevées rendent les menus, les bo»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 42.523780822753906,
+          "heapAfterGcMb": 35.666805267333984,
+          "scriptMs": 406.37
+        },
+        {
+          "readyMs": 689.5,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.200000047683716,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 760,
+              "renderTime": 760,
+              "loadTime": 0,
+              "size": 8565,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Des valeurs plus élevées rendent les menus, les bo»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 37.51188278198242,
+          "heapAfterGcMb": 35.52460479736328,
+          "scriptMs": 408.945
+        }
+      ]
+    }
+  },
+  "intlayer": {
+    "en": {
+      "/": [
+        {
+          "readyMs": 617,
+          "fcpMs": 16,
+          "lcp": [
+            {
+              "startTime": 16,
+              "renderTime": 16,
+              "loadTime": 10.399999856948853,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 624,
+              "renderTime": 624,
+              "loadTime": 0,
+              "size": 7470,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collects anonymous usage data to improve t»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 36.77809143066406,
+          "heapAfterGcMb": 29.30408477783203,
+          "scriptMs": 291.36
+        },
+        {
+          "readyMs": 566.5,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.799999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 572,
+              "renderTime": 572,
+              "loadTime": 0,
+              "size": 7470,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collects anonymous usage data to improve t»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.26993179321289,
+          "heapAfterGcMb": 29.755352020263672,
+          "scriptMs": 292.68499999999995
+        },
+        {
+          "readyMs": 579.3999998569489,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 11.399999856948853,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 588,
+              "renderTime": 588,
+              "loadTime": 0,
+              "size": 7470,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collects anonymous usage data to improve t»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.251155853271484,
+          "heapAfterGcMb": 29.751296997070312,
+          "scriptMs": 292.28900000000004
+        },
+        {
+          "readyMs": 553.7000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.799999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 560,
+              "renderTime": 560,
+              "loadTime": 0,
+              "size": 7470,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collects anonymous usage data to improve t»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.336097717285156,
+          "heapAfterGcMb": 29.749713897705078,
+          "scriptMs": 293.177
+        },
+        {
+          "readyMs": 572.2999999523163,
+          "fcpMs": 20,
+          "lcp": [
+            {
+              "startTime": 20,
+              "renderTime": 20,
+              "loadTime": 15.900000095367432,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 580,
+              "renderTime": 580,
+              "loadTime": 0,
+              "size": 7470,
+              "url": "",
+              "element": "p .mt-auto.pt-12.text-2xs «T3 Code collects anonymous usage data to improve t»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 36.78682327270508,
+          "heapAfterGcMb": 29.305145263671875,
+          "scriptMs": 287.493
+        }
+      ],
+      "/settings/general": [
+        {
+          "readyMs": 585.2999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.799999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 640,
+              "renderTime": 640,
+              "loadTime": 0,
+              "size": 21714,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Fold working and monitoring threads into a Working»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 36.34585952758789,
+          "heapAfterGcMb": 32.08937072753906,
+          "scriptMs": 333.889
+        },
+        {
+          "readyMs": 583.7999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.299999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 640,
+              "renderTime": 640,
+              "loadTime": 0,
+              "size": 21714,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Fold working and monitoring threads into a Working»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 41.31452560424805,
+          "heapAfterGcMb": 31.992084503173828,
+          "scriptMs": 336.157
+        },
+        {
+          "readyMs": 600.7999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 20.600000143051147,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 664,
+              "renderTime": 664,
+              "loadTime": 0,
+              "size": 21714,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Fold working and monitoring threads into a Working»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 41.72428894042969,
+          "heapAfterGcMb": 32.0968017578125,
+          "scriptMs": 340.01300000000003
+        },
+        {
+          "readyMs": 582.2000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 640,
+              "renderTime": 640,
+              "loadTime": 0,
+              "size": 21714,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Fold working and monitoring threads into a Working»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 41.77351760864258,
+          "heapAfterGcMb": 32.16486358642578,
+          "scriptMs": 341.688
+        },
+        {
+          "readyMs": 575.7999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.200000047683716,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 636,
+              "renderTime": 636,
+              "loadTime": 0,
+              "size": 21714,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Fold working and monitoring threads into a Working»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 42.14822006225586,
+          "heapAfterGcMb": 32.2752685546875,
+          "scriptMs": 351.114
+        }
+      ],
+      "/settings/connections": [
+        {
+          "readyMs": 595.8999998569489,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.700000047683716,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 39.931068420410156,
+          "heapAfterGcMb": 31.511486053466797,
+          "scriptMs": 344.34
+        },
+        {
+          "readyMs": 603.9000000953674,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 20.90000009536743,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 39.91231918334961,
+          "heapAfterGcMb": 31.567989349365234,
+          "scriptMs": 341.69500000000005
+        },
+        {
+          "readyMs": 612.7999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.899999856948853,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 680,
+              "renderTime": 680,
+              "loadTime": 0,
+              "size": 124223,
+              "url": "",
+              "element": "pre .max-h-64.overflow-auto.border-t «T3 Code (Beta) 0.1.13\nPath: /settings/connections\n»"
+            }
+          ],
+          "crashed": true,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.480342864990234,
+          "heapAfterGcMb": 30.75406265258789,
+          "scriptMs": 366.3
+        },
+        {
+          "readyMs": 582.3999998569489,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 652,
+              "renderTime": 652,
+              "loadTime": 0,
+              "size": 124223,
+              "url": "",
+              "element": "pre .max-h-64.overflow-auto.border-t «T3 Code (Beta) 0.1.13\nPath: /settings/connections\n»"
+            }
+          ],
+          "crashed": true,
+          "intlayerProbe": null,
+          "heapNoGcMb": 32.993404388427734,
+          "heapAfterGcMb": 30.688201904296875,
+          "scriptMs": 360.676
+        },
+        {
+          "readyMs": 603.2999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 10,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 672,
+              "renderTime": 672,
+              "loadTime": 0,
+              "size": 124223,
+              "url": "",
+              "element": "pre .max-h-64.overflow-auto.border-t «T3 Code (Beta) 0.1.13\nPath: /settings/connections\n»"
+            }
+          ],
+          "crashed": true,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.427738189697266,
+          "heapAfterGcMb": 30.752498626708984,
+          "scriptMs": 359.911
+        }
+      ],
+      "/settings/appearance": [
+        {
+          "readyMs": 684.0999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 10,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 752,
+              "renderTime": 752,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 37.013404846191406,
+          "heapAfterGcMb": 34.3776969909668,
+          "scriptMs": 389.79999999999995
+        },
+        {
+          "readyMs": 636.7999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.5,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 704,
+              "renderTime": 704,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.59930419921875,
+          "heapAfterGcMb": 34.307647705078125,
+          "scriptMs": 387.972
+        },
+        {
+          "readyMs": 706.4000000953674,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.700000047683716,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 784,
+              "renderTime": 784,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 37.589298248291016,
+          "heapAfterGcMb": 34.36909484863281,
+          "scriptMs": 406.978
+        },
+        {
+          "readyMs": 654.1999998092651,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.799999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 720,
+              "renderTime": 720,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.16400146484375,
+          "heapAfterGcMb": 34.31126403808594,
+          "scriptMs": 382.16099999999994
+        },
+        {
+          "readyMs": 664.7000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.799999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 740,
+              "renderTime": 740,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 37.658321380615234,
+          "heapAfterGcMb": 34.37458038330078,
+          "scriptMs": 382.522
+        }
+      ]
+    },
+    "fr": {
+      "/": [
+        {
+          "readyMs": 569.0999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.299999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 576,
+              "renderTime": 576,
+              "loadTime": 0,
+              "size": 7769,
+              "url": "",
+              "element": "p .text-sm.leading-10.text-muted-foreground «Recherche de projets dans votre historique Claude »"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 32.89786911010742,
+          "heapAfterGcMb": 29.72018051147461,
+          "scriptMs": 297.54900000000004
+        },
+        {
+          "readyMs": 569,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.5,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 576,
+              "renderTime": 576,
+              "loadTime": 0,
+              "size": 7769,
+              "url": "",
+              "element": "p .text-sm.leading-10.text-muted-foreground «Recherche de projets dans votre historique Claude »"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 32.897396087646484,
+          "heapAfterGcMb": 29.720314025878906,
+          "scriptMs": 296.717
+        },
+        {
+          "readyMs": 678.3999998569489,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 10.299999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 684,
+              "renderTime": 684,
+              "loadTime": 0,
+              "size": 7769,
+              "url": "",
+              "element": "p .text-sm.leading-10.text-muted-foreground «Recherche de projets dans votre historique Claude »"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 32.90353775024414,
+          "heapAfterGcMb": 29.720993041992188,
+          "scriptMs": 313.348
+        },
+        {
+          "readyMs": 570.0999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.099999904632568,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 576,
+              "renderTime": 576,
+              "loadTime": 0,
+              "size": 7769,
+              "url": "",
+              "element": "p .text-sm.leading-10.text-muted-foreground «Recherche de projets dans votre historique Claude »"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 32.89792251586914,
+          "heapAfterGcMb": 29.720664978027344,
+          "scriptMs": 298.811
+        },
+        {
+          "readyMs": 544.7999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.200000047683716,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 552,
+              "renderTime": 552,
+              "loadTime": 0,
+              "size": 7769,
+              "url": "",
+              "element": "p .text-sm.leading-10.text-muted-foreground «Recherche de projets dans votre historique Claude »"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.291996002197266,
+          "heapAfterGcMb": 29.78369140625,
+          "scriptMs": 305.27
+        }
+      ],
+      "/settings/general": [
+        {
+          "readyMs": 588.3999998569489,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 10,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 648,
+              "renderTime": 648,
+              "loadTime": 0,
+              "size": 22011,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Regroupe les fils en cours et en surveillance dans»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 34.974754333496094,
+          "heapAfterGcMb": 31.688507080078125,
+          "scriptMs": 340.352
+        },
+        {
+          "readyMs": 584.7000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 10,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 656,
+              "renderTime": 656,
+              "loadTime": 0,
+              "size": 22011,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Regroupe les fils en cours et en surveillance dans»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.84934997558594,
+          "heapAfterGcMb": 31.71892547607422,
+          "scriptMs": 344.84999999999997
+        },
+        {
+          "readyMs": 575.5999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.899999856948853,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 636,
+              "renderTime": 636,
+              "loadTime": 0,
+              "size": 22011,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Regroupe les fils en cours et en surveillance dans»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.5531120300293,
+          "heapAfterGcMb": 31.525291442871094,
+          "scriptMs": 337.08
+        },
+        {
+          "readyMs": 576.7000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.600000143051147,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 636,
+              "renderTime": 636,
+              "loadTime": 0,
+              "size": 22011,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Regroupe les fils en cours et en surveillance dans»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.73236083984375,
+          "heapAfterGcMb": 31.707015991210938,
+          "scriptMs": 331.06
+        },
+        {
+          "readyMs": 609.7999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.899999856948853,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 668,
+              "renderTime": 668,
+              "loadTime": 0,
+              "size": 22011,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Regroupe les fils en cours et en surveillance dans»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.73213195800781,
+          "heapAfterGcMb": 31.70785903930664,
+          "scriptMs": 343.93600000000004
+        }
+      ],
+      "/settings/connections": [
+        {
+          "readyMs": 584.2000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 8.799999952316284,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 652,
+              "renderTime": 652,
+              "loadTime": 0,
+              "size": 124223,
+              "url": "",
+              "element": "pre .max-h-64.overflow-auto.border-t «T3 Code (Beta) 0.1.13\nChemin : /settings/connectio»"
+            }
+          ],
+          "crashed": true,
+          "intlayerProbe": null,
+          "heapNoGcMb": 32.6674690246582,
+          "heapAfterGcMb": 30.722530364990234,
+          "scriptMs": 353.315
+        },
+        {
+          "readyMs": 621.2999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 22.199999809265137,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 692,
+              "renderTime": 692,
+              "loadTime": 0,
+              "size": 124223,
+              "url": "",
+              "element": "pre .max-h-64.overflow-auto.border-t «T3 Code (Beta) 0.1.13\nChemin : /settings/connectio»"
+            }
+          ],
+          "crashed": true,
+          "intlayerProbe": null,
+          "heapNoGcMb": 32.66730880737305,
+          "heapAfterGcMb": 30.722381591796875,
+          "scriptMs": 369.651
+        },
+        {
+          "readyMs": 619.1000001430511,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.100000143051147,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.55952072143555,
+          "heapAfterGcMb": 31.54351043701172,
+          "scriptMs": 343.052
+        },
+        {
+          "readyMs": 608.7999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.5,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 676,
+              "renderTime": 676,
+              "loadTime": 0,
+              "size": 124223,
+              "url": "",
+              "element": "pre .max-h-64.overflow-auto.border-t «T3 Code (Beta) 0.1.13\nChemin : /settings/connectio»"
+            }
+          ],
+          "crashed": true,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.15312576293945,
+          "heapAfterGcMb": 30.72360610961914,
+          "scriptMs": 366.904
+        },
+        {
+          "readyMs": 579.3000001907349,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.5,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 33.55731201171875,
+          "heapAfterGcMb": 31.539955139160156,
+          "scriptMs": 337.218
+        }
+      ],
+      "/settings/appearance": [
+        {
+          "readyMs": 659.2999999523163,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 724,
+              "renderTime": 724,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.46620559692383,
+          "heapAfterGcMb": 34.34250259399414,
+          "scriptMs": 382.199
+        },
+        {
+          "readyMs": 695.1999998092651,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.699999809265137,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 764,
+              "renderTime": 764,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.653648376464844,
+          "heapAfterGcMb": 34.34311294555664,
+          "scriptMs": 398.293
+        },
+        {
+          "readyMs": 651.0999999046326,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.400000095367432,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 716,
+              "renderTime": 716,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 37.85612869262695,
+          "heapAfterGcMb": 34.159690856933594,
+          "scriptMs": 384.507
+        },
+        {
+          "readyMs": 707.8000001907349,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 776,
+              "renderTime": 776,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 36.076534271240234,
+          "heapAfterGcMb": 34.14459991455078,
+          "scriptMs": 380.884
+        },
+        {
+          "readyMs": 656.3000001907349,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.5,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 724,
+              "renderTime": 724,
+              "loadTime": 0,
+              "size": 5625,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Higher values make menus, dialogs, and the compose»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 38.65846252441406,
+          "heapAfterGcMb": 34.34360122680664,
+          "scriptMs": 379.524
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "/": {
+    "gtLines": 14,
+    "intlayerLines": 14,
+    "matchPercent": 92.85714285714286,
+    "onlyInGt": [
+      "Setting up a-pineau-xv063."
+    ],
+    "onlyInIntlayer": [
+      "Setting upa-pineau-xv063."
+    ]
+  },
+  "/settings/general": {
+    "gtLines": 65,
+    "intlayerLines": 64,
+    "matchPercent": 98.46153846153847,
+    "onlyInGt": [
+      "System default follows your browser or OS language."
+    ],
+    "onlyInIntlayer": []
+  },
+  "/settings/appearance": {
+    "gtLines": 87,
+    "intlayerLines": 83,
+    "matchPercent": 94.25287356321839,
+    "onlyInGt": [
+      "to fix the flaky test in",
+      "surface.test.ts",
+      "and align the header with",
+      "SettingsPanels.tsx",
+      "before shipping."
+    ],
+    "onlyInIntlayer": [
+      "to fix the flaky test in[surface.test.ts](apps/web/src/terminal/ghostty/surface.test.ts) and align the header with[SettingsPanels.tsx](apps/web/src/components/settings/SettingsPanels.tsx) before shipping."
+    ]
+  },
+  "/settings/chat": {
+    "gtLines": 59,
+    "intlayerLines": 59,
+    "matchPercent": 100,
+    "onlyInGt": [],
+    "onlyInIntlayer": []
+  },
+  "/settings/keybindings": {
+    "gtLines": 545,
+    "intlayerLines": 545,
+    "matchPercent": 100,
+    "onlyInGt": [],
+    "onlyInIntlayer": []
+  },
+  "/settings/providers": {
+    "gtLines": 117,
+    "intlayerLines": 117,
+    "matchPercent": 99.14529914529915,
+    "onlyInGt": [
+      "Authenticated as am.32w9h6@rkmxt.73x"
+    ],
+    "onlyInIntlayer": [
+      "Authenticated asam.32w9h6@rkmxt.73x"
+    ]
+  },
+  "/settings/about": {
+    "gtLines": 52,
+    "intlayerLines": 52,
+    "matchPercent": 100,
+    "onlyInGt": [],
+    "onlyInIntlayer": []
+  }
+}

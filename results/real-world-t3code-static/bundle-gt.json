@@ -1,0 +1,134 @@
+{
+  "target": "gt",
+  "label": "General Translation (gt-react)",
+  "root": "/Users/aymericpineau/Downloads/t3code-gt",
+  "measuredAt": "2026-12-02T22:21:01.766Z",
+  "chunks": {
+    "js": 1019,
+    "css": 2
+  },
+  "total": {
+    "js": {
+      "raw": 46660153,
+      "gzip": 13492636,
+      "brotli": 10584234
+    },
+    "css": {
+      "raw": 557937,
+      "gzip": 75290,
+      "brotli": 56613
+    }
+  },
+  "boot": {
+    "files": 220,
+    "js": {
+      "raw": 5348632,
+      "gzip": 1813961,
+      "brotli": 1551426
+    },
+    "css": {
+      "raw": 556598,
+      "gzip": 74784,
+      "brotli": 56206
+    }
+  },
+  "largestChunk": {
+    "file": "assets/heic-to-DtMHOj1I.js",
+    "raw": 2995245
+  },
+  "catalogs": {
+    "defaultLocale": {
+      "raw": 727741,
+      "gzip": 313326,
+      "brotli": 230019,
+      "files": 1
+    },
+    "otherLocales": {
+      "raw": 7724497,
+      "gzip": 3001369,
+      "brotli": 2150550,
+      "files": 9
+    },
+    "otherLocalesDuplicatingDefault": 0,
+    "byLocale": {
+      "de": {
+        "raw": 830031,
+        "gzip": 337352,
+        "brotli": 245099,
+        "files": 1
+      },
+      "en": {
+        "raw": 727741,
+        "gzip": 313326,
+        "brotli": 230019,
+        "files": 1
+      },
+      "es": {
+        "raw": 809814,
+        "gzip": 328338,
+        "brotli": 238191,
+        "files": 1
+      },
+      "fr": {
+        "raw": 841680,
+        "gzip": 333929,
+        "brotli": 241587,
+        "files": 1
+      },
+      "ja": {
+        "raw": 957913,
+        "gzip": 339256,
+        "brotli": 236112,
+        "files": 1
+      },
+      "ko": {
+        "raw": 826059,
+        "gzip": 323540,
+        "brotli": 229270,
+        "files": 1
+      },
+      "pt-BR": {
+        "raw": 806479,
+        "gzip": 327265,
+        "brotli": 238445,
+        "files": 1
+      },
+      "ru": {
+        "raw": 1160588,
+        "gzip": 369948,
+        "brotli": 255659,
+        "files": 1
+      },
+      "sv": {
+        "raw": 787251,
+        "gzip": 323909,
+        "brotli": 237867,
+        "files": 1
+      },
+      "zh": {
+        "raw": 704682,
+        "gzip": 317832,
+        "brotli": 228320,
+        "files": 1
+      }
+    }
+  },
+  "i18nRuntime": {
+    "boot": 117023,
+    "lazy": 2591,
+    "byPackage": {
+      "gt-i18n": 23390,
+      "@generaltranslation/react-core": 23607,
+      "gt-react": 8085,
+      "generaltranslation": 16169,
+      "@generaltranslation/api": 12373,
+      "@generaltranslation/format": 15974,
+      "@generaltranslation/icu": 20016
+    }
+  },
+  "dictionaries": {
+    "boot": 0,
+    "lazy": 0,
+    "files": 0
+  }
+}

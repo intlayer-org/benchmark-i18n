@@ -30,10 +30,12 @@
     "apps-benchmark/vite-solid-scoped-dynamic/*",
     "apps-benchmark/vite-vue-scoped-static/*",
     "apps-benchmark/vite-vue-scoped-dynamic/*",
-    "apps-benchmark/vite-react-dynamic/*"
+    "apps-benchmark/vite-react-dynamic/*",
+    "real-world/*"
   ],
   "scripts": {
-    "report": "bun report/scripts/summarize.ts --out report/scripts/summarize --md report/scripts/summarize",
+    "report": "bun report/scripts/summarize.ts --out report/scripts/summarize --md report/scripts/summarize --history report/history",
+    "report:backfill-history": "bun report/scripts/backfill-history.ts",
     "build": "turbo run build --concurrency=1 --continue",
     "test": "turbo run test:pages test:rendering test:reactivity test:components test:lib-size --concurrency=1 --continue",
     "test:pages": "turbo run test:pages --concurrency=1 --continue",

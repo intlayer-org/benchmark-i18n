@@ -16,3 +16,10 @@ todos.json
 i18n.cache
 test-results
 playwright-report
+
+# real-world/t3code output names the host machine and its agent accounts
+results/real-world-t3code/
+
+# Raw profiling artifacts (heap snapshots exceed GitHub's 100 MB limit): keep local
+*.heapsnapshot
+*.cpuprofile

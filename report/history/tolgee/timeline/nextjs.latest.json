@@ -1,0 +1,94 @@
+{
+  "library": "tolgee",
+  "package": "@tolgee/web",
+  "framework": "nextjs",
+  "totalVersions": 1,
+  "versions": [
+    {
+      "version": "7.2.0",
+      "updatedAt": "2026-09-28T00:52:13.956Z",
+      "inferred": true,
+      "global": {
+        "version": "7.2.0"
+      },
+      "static": {
+        "overallStatus": "partial",
+        "reactivity": {
+          "status": "ok",
+          "byLocale": {
+            "en": {
+              "e2e": {
+                "avg": 17.100000015894572,
+                "median": 15.899999976158142,
+                "min": 13.899999976158142,
+                "max": 30.5
+              },
+              "profiler": {
+                "avg": 4.020000020662944,
+                "median": 3.899999976158142,
+                "min": 3.399999976158142,
+                "max": 5.899999976158142
+              }
+            },
+            "fr": {
+              "e2e": {
+                "avg": 16.819999996821085,
+                "median": 15.600000023841858,
+                "min": 13.699999928474426,
+                "max": 28.199999928474426
+              },
+              "profiler": {
+                "avg": 3.859999990463257,
+                "median": 3.8000000715255737,
+                "min": 3.399999976158142,
+                "max": 4.399999976158142
+              }
+            }
+          },
+          "e2eAvgMs": 15.75,
+          "profilerAvgMs": 3.850000023841858,
+          "e2eVsBaseline": null
+        }
+      },
+      "scoped-dynamic": {
+        "overallStatus": "partial",
+        "reactivity": {
+          "status": "ok",
+          "byLocale": {
+            "en": {
+              "e2e": {
+                "avg": 13.013333320617676,
+                "median": 11.199999928474426,
+                "min": 10,
+                "max": 30.199999928474426
+              },
+              "profiler": {
+                "avg": 3.653333322207133,
+                "median": 3.399999976158142,
+                "min": 3,
+                "max": 7.799999952316284
+              }
+            },
+            "fr": {
+              "e2e": {
+                "avg": 19.313333336512247,
+                "median": 15.200000047683716,
+                "min": 11.600000023841858,
+                "max": 58.5
+              },
+              "profiler": {
+                "avg": 3.9,
+                "median": 3.600000023841858,
+                "min": 3.299999952316284,
+                "max": 5.400000095367432
+              }
+            }
+          },
+          "e2eAvgMs": 13.199999988079071,
+          "profilerAvgMs": 3.5,
+          "e2eVsBaseline": null
+        }
+      }
+    }
+  ]
+}

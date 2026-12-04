@@ -1,0 +1,68 @@
+{
+  "gt": {
+    "en": {
+      "/settings/general": [
+        {
+          "readyMs": 635.7000000476837,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 9.5,
+              "size": 4096,
+              "url": "http://127.0.0.1:47600/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 696,
+              "renderTime": 696,
+              "loadTime": 0,
+              "size": 21714,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Fold working and monitoring threads into a Working»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 32.101436614990234,
+          "heapAfterGcMb": 30.061729431152344,
+          "scriptMs": 332.90500000000003
+        }
+      ]
+    }
+  },
+  "intlayer": {
+    "en": {
+      "/settings/general": [
+        {
+          "readyMs": 657.9000000953674,
+          "fcpMs": 32,
+          "lcp": [
+            {
+              "startTime": 32,
+              "renderTime": 32,
+              "loadTime": 21.700000047683716,
+              "size": 4096,
+              "url": "http://127.0.0.1:47601/apple-touch-icon.png",
+              "element": "img#boot-shell-logo . «»"
+            },
+            {
+              "startTime": 712,
+              "renderTime": 712,
+              "loadTime": 0,
+              "size": 21714,
+              "url": "",
+              "element": "p .max-w-2xl.text-pretty.text-xs «Fold working and monitoring threads into a Working»"
+            }
+          ],
+          "crashed": false,
+          "intlayerProbe": null,
+          "heapNoGcMb": 40.244693756103516,
+          "heapAfterGcMb": 31.704662322998047,
+          "scriptMs": 337.154
+        }
+      ]
+    }
+  }
+}

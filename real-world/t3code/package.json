@@ -1,0 +1,17 @@
+{
+  "name": "real-world-t3code",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun src/build.ts",
+    "bench:bundle": "bun src/bundle.ts",
+    "bench:runtime": "bun src/runtime.ts",
+    "bench": "bun src/bundle.ts && bun src/runtime.ts",
+    "report": "bun src/report.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "source-map-explorer": "^2.5.3",
+    "test-utils": "workspace:*"
+  }
+}

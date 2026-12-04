@@ -16,6 +16,7 @@
  *   --json               Output aggregated lib data as JSON on stdout
  *   --out [path]         Base path for JSON output; produces <base>-<fw>-<category>.json per framework×category
  *   --md  [path]         Base path for Markdown; one <base>-<fw>.md per framework (all categories merged)
+ *   --history [dir]      Merge results into one JSON per library version: <dir>/<lib>/<version>.json + <dir>/index.json
  *   --help               Show this help message
  */
 
@@ -33,7 +34,10 @@ import { dirname, join, resolve } from "path";
 // ---------------------------------------------------------------------------
 
 const REPO_ROOT = resolve(import.meta.dir, "../..");
-const RESULTS_DIR = join(REPO_ROOT, "results");
+/** Overridable so backfill-history.ts can summarize results checked out from older commits. */
+const RESULTS_DIR = process.env.BENCHMARK_RESULTS_DIR
+  ? resolve(process.env.BENCHMARK_RESULTS_DIR)
+  : join(REPO_ROOT, "results");
 const APPS_DIR = join(REPO_ROOT, "apps-benchmark");
 const APP_MAP_PATH = join(REPO_ROOT, "report/scripts/appMap.json");
 
@@ -81,6 +85,7 @@ Options:
   --json               Output aggregated lib data as JSON on stdout
   --out [path]         Base path for JSON (<base>-<fw>-<category>.json per framework×category)
   --md  [path]         Base path for Markdown (one <base>-<fw>.md per framework, all categories)
+  --history [dir]      Merge results into one JSON per library version (default: report/history)
   --help               Show this help
   `);
   process.exit(0);
@@ -116,8 +121,19 @@ function getMdBasePath(): string | null {
   return resolve(REPO_ROOT, next).replace(/\.md$/, "");
 }
 
+function getHistoryDir(): string | null {
+  const idx = args.indexOf("--history");
+  if (idx === -1) return null;
+  const next = args[idx + 1];
+  if (!next || next.startsWith("-")) {
+    return join(REPO_ROOT, "report/history");
+  }
+  return resolve(REPO_ROOT, next);
+}
+
 const outBasePath = getOutBasePath();
 const mdBasePath = getMdBasePath();
+const historyDir = getHistoryDir();
 
 // ---------------------------------------------------------------------------
 // Type definitions
@@ -245,6 +261,8 @@ interface AppSummary {
   components: ComponentsData;
   reactivity: ReactivityData;
   rendering: RenderingData;
+  /** Package versions each section was measured with (results written before 2026-12 have none). */
+  stamps: Partial<Record<HistorySection, SectionStamp>>;
 }
 
 // ---------------------------------------------------------------------------
@@ -1266,6 +1284,11 @@ function collectAppSummary(
   ]);
 
   const version = findLibraryVersion(library, appName);
+  const stamps: AppSummary["stamps"] = {};
+  for (const section of HISTORY_SECTIONS) {
+    const stamp = readSectionStamp(dirs[0], section);
+    if (stamp) stamps[section] = stamp;
+  }
 
   return {
     category: canonicalCategoryDir,
@@ -1280,6 +1303,7 @@ function collectAppSummary(
     components,
     reactivity,
     rendering,
+    stamps,
   };
 }
 
@@ -1757,6 +1781,515 @@ function getBundleLink(cat: string, appName: string): string {
 }
 
 // ---------------------------------------------------------------------------
+// Version history — one JSON per library version
+// ---------------------------------------------------------------------------
+//
+// results/ only holds the latest run of each app, so bumping a library loses
+// the numbers of the version before. Every result file records the installed
+// version of each dependency it was measured with (`packages`, written by
+// test-utils), and `--history` files each measured section under the version
+// of the library's own package: report/history/<lib>/<version>.json.
+//
+// Files are merged, never rebuilt: a section is replaced only by a newer
+// measurement of the same version, so old versions stay once their apps have
+// moved on. A library made of several packages (next-i18next + i18next +
+// react-i18next) is filed under its first package in LIBRARY_PACKAGES, the one
+// that names the integration; the others are kept in `packages`.
+
+const HISTORY_SECTIONS = [
+  "libSize",
+  "pageBundle",
+  "components",
+  "reactivity",
+  "rendering",
+] as const;
+
+type HistorySection = (typeof HISTORY_SECTIONS)[number];
+type HistoryCategorySection = Exclude<HistorySection, "libSize">;
+
+const HISTORY_CATEGORY_SECTIONS: HistoryCategorySection[] = [
+  "pageBundle",
+  "components",
+  "reactivity",
+  "rendering",
+];
+
+interface SectionStamp {
+  measuredAt: string;
+  packages: Record<string, string>;
+  /**
+   * Set when `packages` was not recorded at measurement time but inferred
+   * afterwards (backfill-history.ts: `bun.lock@<commit>`).
+   */
+  inferredFrom?: string;
+}
+
+const SECTION_FILES: Record<HistorySection, RegExp> = {
+  libSize: /^empty-component-size\.json$/,
+  components: /^components-size\.json$/,
+  pageBundle: /^pages-bundle-[\w-]+\.json$/,
+  reactivity: /^reactivity-[\w-]+\.json$/,
+  rendering: /^rendering-[\w-]+\.json$/,
+};
+
+/**
+ * Versions a section was measured with. Null when a file of the section
+ * predates version stamping, or when its locale files disagree (e.g. `en`
+ * measured before a bump and `fr` after): such a section cannot be filed
+ * under a single version.
+ */
+function readSectionStamp(
+  appResultDir: string,
+  section: HistorySection,
+): SectionStamp | null {
+  let files: string[];
+  try {
+    files = readdirSync(appResultDir).filter((f) =>
+      SECTION_FILES[section].test(f),
+    );
+  } catch {
+    return null;
+  }
+  if (files.length === 0) return null;
+
+  let stamp: SectionStamp | null = null;
+  for (const file of files) {
+    const data = readJson<{
+      timestamp?: string;
+      packages?: Record<string, string>;
+      packagesInferredFrom?: string;
+    }>(join(appResultDir, file));
+    if (!data?.timestamp || !data.packages) return null;
+    if (stamp && JSON.stringify(stamp.packages) !== JSON.stringify(data.packages)) {
+      console.error(
+        `history: ${appResultDir}/${file} was measured with other package versions than its sibling files; ${section} skipped`,
+      );
+      return null;
+    }
+    if (!stamp || data.timestamp > stamp.measuredAt) {
+      stamp = {
+        measuredAt: data.timestamp,
+        packages: data.packages,
+        inferredFrom: data.packagesInferredFrom,
+      };
+    }
+  }
+  return stamp;
+}
+
+/** Packages kept next to a measurement: the i18n stack and the framework it runs on. */
+const CONTEXT_PACKAGES = new Set([
+  "next",
+  "react",
+  "vue",
+  "svelte",
+  "solid-js",
+  "vite",
+  "react-router",
+  "@tanstack/react-start",
+  "@tanstack/react-router",
+]);
+const I18N_PACKAGES = new Set(Object.values(LIBRARY_PACKAGES).flat());
+const I18N_PACKAGE_PATTERN =
+  /i18n|intl|lingui|tolgee|paraglide|inlang|lingo|^gt-|generaltranslation|wuchale|fluent|translate|international/;
+
+function relevantPackages(
+  packages: Record<string, string>,
+): Record<string, string> {
+  return Object.fromEntries(
+    Object.entries(packages).filter(
+      ([name]) =>
+        CONTEXT_PACKAGES.has(name) ||
+        I18N_PACKAGES.has(name) ||
+        I18N_PACKAGE_PATTERN.test(name),
+    ),
+  );
+}
+
+/** The package whose version names the library's history file. */
+function primaryPackage(
+  library: string,
+  packages: Record<string, string>,
+): string | null {
+  for (const candidate of LIBRARY_PACKAGES[library] ?? [library]) {
+    if (packages[candidate]) return candidate;
+  }
+  return null;
+}
+
+/** Drops the per-sample `raw` arrays: the history keeps median/avg/min/max. */
+function stripRaw<T>(value: T): T {
+  if (Array.isArray(value)) return value.map(stripRaw) as T;
+  if (value && typeof value === "object") {
+    return Object.fromEntries(
+      Object.entries(value)
+        .filter(([key]) => key !== "raw")
+        .map(([key, child]) => [key, stripRaw(child)]),
+    ) as T;
+  }
+  return value;
+}
+
+interface HistoryCategory {
+  appName: string;
+  packages: Record<string, string>;
+  measuredAt: Partial<Record<HistoryCategorySection, string>>;
+  /** Sections whose version was inferred after the fact, with the lockfile it came from. */
+  inferredFrom?: Partial<Record<HistoryCategorySection, string>>;
+  overallStatus: "ok" | "partial" | "missing" | "error";
+  pageBundle?: PageBundleData;
+  components?: ComponentsData;
+  reactivity?: ReactivityData;
+  rendering?: RenderingData;
+}
+
+/** Same shape as a `LibrarySummary`, so report readers can reuse their accessors. */
+interface HistoryFramework {
+  global: {
+    version: string;
+    appName?: string;
+    packages?: Record<string, string>;
+    measuredAt?: string;
+    /** Set when the version was inferred after the fact (see SectionStamp). */
+    inferredFrom?: string;
+    libSize?: LibSizeData;
+  };
+  static?: HistoryCategory;
+  dynamic?: HistoryCategory;
+  "scoped-static"?: HistoryCategory;
+  "scoped-dynamic"?: HistoryCategory;
+}
+
+interface HistoryFile {
+  library: string;
+  package: string;
+  version: string;
+  /** Latest `measuredAt` in the file. */
+  updatedAt: string;
+  frameworks: Record<string, HistoryFramework>;
+}
+
+interface HistoryIndex {
+  libs: Record<
+    string,
+    {
+      package: string;
+      /** Newest first. */
+      versions: {
+        version: string;
+        path: string;
+        updatedAt: string;
+        frameworks: Record<string, TestCategory[]>;
+      }[];
+      /** Compact per-framework timelines, see {@link HistoryTimeline}. */
+      timelines: Record<string, { latest: string; all: string; versions: number }>;
+    }
+  >;
+}
+
+/** Releases kept in a `latest` timeline. */
+const LATEST_TIMELINE_VERSIONS = 10;
+
+/**
+ * `<lib>/timeline/<framework>.json` (every release) and `.latest.json` (the
+ * newest {@link LATEST_TIMELINE_VERSIONS}): the releases of one library on one
+ * framework in a single small file, so a reader comparing releases makes one
+ * request instead of one per release. Each release keeps the
+ * `LibrarySummary` shape (global + categories) but drops the per-page and
+ * per-component lists (`pages`, `items`); the version files keep everything.
+ */
+interface HistoryTimeline {
+  library: string;
+  package: string;
+  framework: string;
+  /** Releases measured on this framework, all of them, not only those in this file. */
+  totalVersions: number;
+  /** Newest first. */
+  versions: ({
+    version: string;
+    updatedAt: string;
+    /** True when a section's version was inferred from a lockfile, not recorded. */
+    inferred: boolean;
+  } & HistoryFramework)[];
+}
+
+/** Framework key of the history files (the website's `FrameworkKey`). */
+function historyFrameworkKey(framework: string): string {
+  return framework.startsWith("tanstack") ? "tanstack" : framework;
+}
+
+const isNewer = (candidate?: string, current?: string): boolean =>
+  !!candidate && (!current || candidate >= current);
+
+function buildHistoryFiles(apps: AppSummary[]): HistoryFile[] {
+  const files = new Map<string, HistoryFile>();
+
+  for (const app of apps) {
+    if (app.library === "base" || !CATEGORY_ORDER.includes(app.testCategory as TestCategory)) {
+      continue;
+    }
+    const category = app.testCategory as TestCategory;
+    const frameworkKey = historyFrameworkKey(app.framework);
+
+    for (const section of HISTORY_SECTIONS) {
+      const stamp = app.stamps[section];
+      const data = app[section];
+      if (!stamp || data.status === "missing") continue;
+
+      const pkg = primaryPackage(app.library, stamp.packages);
+      if (!pkg) continue;
+      const version = stamp.packages[pkg];
+      const packages = relevantPackages(stamp.packages);
+
+      const key = `${app.library}\0${version}`;
+      if (!files.has(key)) {
+        files.set(key, {
+          library: app.library,
+          package: pkg,
+          version,
+          updatedAt: stamp.measuredAt,
+          frameworks: {},
+        });
+      }
+      const file = files.get(key)!;
+      if (stamp.measuredAt > file.updatedAt) file.updatedAt = stamp.measuredAt;
+      const fw = (file.frameworks[frameworkKey] ??= { global: { version } });
+
+      if (section === "libSize") {
+        if (isNewer(stamp.measuredAt, fw.global.measuredAt)) {
+          fw.global = {
+            version,
+            appName: app.appName,
+            packages,
+            measuredAt: stamp.measuredAt,
+            ...(stamp.inferredFrom && { inferredFrom: stamp.inferredFrom }),
+            libSize: stripRaw(app.libSize),
+          };
+        }
+        continue;
+      }
+
+      const cat = (fw[category] ??= {
+        appName: app.appName,
+        packages,
+        measuredAt: {},
+        overallStatus: "missing",
+      });
+      (cat as Record<string, unknown>)[section] = stripRaw(data);
+      cat.measuredAt[section] = stamp.measuredAt;
+      cat.packages = packages;
+      setInferredFrom(cat, section, stamp.inferredFrom);
+    }
+  }
+
+  return [...files.values()];
+}
+
+/** Records where a section's version came from; a measured version clears it. */
+function setInferredFrom(
+  cat: HistoryCategory,
+  section: HistoryCategorySection,
+  source: string | undefined,
+): void {
+  const inferred = { ...cat.inferredFrom };
+  if (source) inferred[section] = source;
+  else delete inferred[section];
+  if (Object.keys(inferred).length > 0) cat.inferredFrom = inferred;
+  else delete cat.inferredFrom;
+}
+
+function categoryStatus(cat: HistoryCategory): HistoryCategory["overallStatus"] {
+  return deriveOverallStatus(
+    HISTORY_CATEGORY_SECTIONS.map((section) => cat[section]?.status ?? "missing"),
+  );
+}
+
+/** Merges fresh measurements into a stored file: each section keeps its newest measurement. */
+function mergeHistoryFile(stored: HistoryFile | null, fresh: HistoryFile): HistoryFile {
+  const merged: HistoryFile = stored
+    ? structuredClone(stored)
+    : { ...fresh, frameworks: {} };
+
+  for (const [frameworkKey, freshFw] of Object.entries(fresh.frameworks)) {
+    const fw = (merged.frameworks[frameworkKey] ??= {
+      global: { version: fresh.version },
+    });
+    if (freshFw.global.libSize && isNewer(freshFw.global.measuredAt, fw.global.measuredAt)) {
+      fw.global = freshFw.global;
+    }
+
+    for (const category of CATEGORY_ORDER) {
+      const freshCat = freshFw[category];
+      if (!freshCat) continue;
+      const cat = (fw[category] ??= { ...freshCat, measuredAt: {} });
+      for (const section of HISTORY_CATEGORY_SECTIONS) {
+        const measuredAt = freshCat.measuredAt[section];
+        if (!freshCat[section] || !isNewer(measuredAt, cat.measuredAt[section])) continue;
+        (cat as Record<string, unknown>)[section] = freshCat[section];
+        cat.measuredAt[section] = measuredAt;
+        setInferredFrom(cat, section, freshCat.inferredFrom?.[section]);
+        cat.appName = freshCat.appName;
+        cat.packages = freshCat.packages;
+      }
+      cat.overallStatus = categoryStatus(cat);
+    }
+  }
+
+  // Stable output: frameworks sorted, categories in report order, so a rerun
+  // of unchanged results leaves the file byte-identical.
+  merged.frameworks = Object.fromEntries(
+    Object.keys(merged.frameworks)
+      .sort()
+      .map((key) => {
+        const { global, ...categories } = merged.frameworks[key];
+        const ordered: HistoryFramework = { global };
+        for (const category of CATEGORY_ORDER) {
+          const cat = (categories as HistoryFramework)[category];
+          if (cat) ordered[category] = cat;
+        }
+        return [key, ordered];
+      }),
+  );
+  merged.updatedAt = [
+    merged.updatedAt,
+    fresh.updatedAt,
+  ].sort().at(-1)!;
+  return merged;
+}
+
+const TIMELINE_DIR = "timeline";
+const TIMELINE_DROPPED_KEYS = new Set(["pages", "items"]);
+
+/** Drops the detail lists a timeline does not carry. */
+function compactSection<T>(value: T): T {
+  if (Array.isArray(value)) return value.map(compactSection) as T;
+  if (value && typeof value === "object") {
+    return Object.fromEntries(
+      Object.entries(value)
+        .filter(([key]) => !TIMELINE_DROPPED_KEYS.has(key))
+        .map(([key, child]) => [key, compactSection(child)]),
+    ) as T;
+  }
+  return value;
+}
+
+function timelineRelease(
+  file: HistoryFile,
+  fw: HistoryFramework,
+): HistoryTimeline["versions"][number] {
+  const release: HistoryTimeline["versions"][number] = {
+    version: file.version,
+    updatedAt: file.updatedAt,
+    inferred: !!fw.global.inferredFrom,
+    global: {
+      version: file.version,
+      ...(fw.global.libSize && { libSize: fw.global.libSize }),
+    },
+  };
+  for (const category of CATEGORY_ORDER) {
+    const cat = fw[category];
+    if (!cat) continue;
+    if (cat.inferredFrom) release.inferred = true;
+    const { appName, packages, measuredAt, inferredFrom, ...sections } = cat;
+    release[category] = compactSection(sections) as HistoryCategory;
+  }
+  return release;
+}
+
+/** Writes only when the content changed, so reruns leave git clean. */
+function writeIfChanged(filePath: string, data: unknown): void {
+  const content = `${JSON.stringify(data, null, 2)}\n`;
+  if (existsSync(filePath) && readFileSync(filePath, "utf-8") === content) return;
+  mkdirSync(dirname(filePath), { recursive: true });
+  writeFileSync(filePath, content, "utf-8");
+  console.error(`Wrote ${filePath}`);
+}
+
+function listHistoryFiles(dir: string, prefix = ""): string[] {
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+    const relative = prefix ? `${prefix}/${entry.name}` : entry.name;
+    if (entry.isDirectory()) {
+      if (entry.name === TIMELINE_DIR) return [];
+      return listHistoryFiles(join(dir, entry.name), relative);
+    }
+    return entry.name.endsWith(".json") && relative !== "index.json" ? [relative] : [];
+  });
+}
+
+function writeHistory(dir: string, apps: AppSummary[]): void {
+  for (const fresh of buildHistoryFiles(apps)) {
+    const filePath = join(dir, fresh.library, `${fresh.version}.json`);
+    writeIfChanged(filePath, mergeHistoryFile(readJson<HistoryFile>(filePath), fresh));
+  }
+
+  const index: HistoryIndex = { libs: {} };
+  const filesByLib = new Map<string, HistoryFile[]>();
+  for (const relative of listHistoryFiles(dir)) {
+    const file = readJson<HistoryFile>(join(dir, relative));
+    if (!file?.library || !file.version) continue;
+    if (!filesByLib.has(file.library)) filesByLib.set(file.library, []);
+    filesByLib.get(file.library)!.push(file);
+    const entry = (index.libs[file.library] ??= {
+      package: file.package,
+      versions: [],
+      timelines: {},
+    });
+    entry.versions.push({
+      version: file.version,
+      path: relative,
+      updatedAt: file.updatedAt,
+      frameworks: Object.fromEntries(
+        Object.entries(file.frameworks).map(([key, fw]) => [
+          key,
+          CATEGORY_ORDER.filter((category) => fw[category]),
+        ]),
+      ),
+    });
+  }
+  const sortedLibs = Object.keys(index.libs).sort();
+  index.libs = Object.fromEntries(
+    sortedLibs.map((lib) => {
+      const entry = index.libs[lib];
+      entry.versions.sort((a, b) => Bun.semver.order(b.version, a.version));
+
+      const files = filesByLib
+        .get(lib)!
+        .sort((a, b) => Bun.semver.order(b.version, a.version));
+      const frameworks = [...new Set(files.flatMap((f) => Object.keys(f.frameworks)))].sort();
+      for (const framework of frameworks) {
+        const releases = files
+          .filter((file) => file.frameworks[framework])
+          .map((file) => timelineRelease(file, file.frameworks[framework]));
+        const timeline = (versions: HistoryTimeline["versions"]): HistoryTimeline => ({
+          library: lib,
+          package: entry.package,
+          framework,
+          totalVersions: releases.length,
+          versions,
+        });
+        const base = `${lib}/${TIMELINE_DIR}/${framework}`;
+        writeIfChanged(join(dir, `${base}.json`), timeline(releases));
+        writeIfChanged(
+          join(dir, `${base}.latest.json`),
+          timeline(releases.slice(0, LATEST_TIMELINE_VERSIONS)),
+        );
+        entry.timelines[framework] = {
+          latest: `${base}.latest.json`,
+          all: `${base}.json`,
+          versions: releases.length,
+        };
+      }
+      return [lib, entry];
+    }),
+  );
+  writeIfChanged(join(dir, "index.json"), index);
+  console.error(
+    `History: ${sortedLibs.length} libraries, ${Object.values(index.libs).reduce((n, l) => n + l.versions.length, 0)} versions`,
+  );
+}
+
+// ---------------------------------------------------------------------------
 // Console table helpers
 // ---------------------------------------------------------------------------
 
@@ -1852,6 +2385,10 @@ function main() {
       writeFileSync(outPath, JSON.stringify(summary, null, 2), "utf-8");
       console.error(`Wrote ${outPath}`);
     }
+  }
+
+  if (historyDir) {
+    writeHistory(historyDir, all);
   }
 
   // Write Markdown: one file per framework (all categories in one doc)
