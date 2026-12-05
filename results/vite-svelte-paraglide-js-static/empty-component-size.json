@@ -1,39 +1,39 @@
 {
-  "timestamp": "2026-12-05T04:35:52.796Z",
+  "timestamp": "2026-12-05T19:35:56.833Z",
   "packageName": "vite-svelte-paraglide-js-static",
   "packages": {
-    "@inlang/paraglide-js": "2.25.1",
+    "@inlang/paraglide-js": "3.5.0",
     "@inlang/paraglide-vite": "1.4.0",
-    "@inlang/plugin-message-format": "4.4.0",
-    "@playwright/test": "1.63.0",
-    "@sveltejs/vite-plugin-svelte": "7.3.0",
+    "@inlang/plugin-message-format": "4.6.3",
+    "@playwright/test": "1.65.2",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
     "@tailwindcss/typography": "0.5.20",
-    "@tailwindcss/vite": "4.3.3",
-    "@tsconfig/svelte": "5.0.8",
-    "@types/node": "26.4.1",
-    "bun": "1.4.2",
+    "@tailwindcss/vite": "4.3.5",
+    "@tsconfig/svelte": "5.0.9",
+    "@types/node": "26.6.11",
+    "bun": "1.4.5",
     "lucide-svelte": "1.0.1",
-    "svelte": "5.57.0",
-    "svelte-check": "4.7.6",
-    "tailwindcss": "4.3.3",
+    "svelte": "5.60.2",
+    "svelte-check": "4.7.9",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2"
+    "vite": "8.4.1"
   },
   "framework": "svelte",
   "summary": {
     "totalComponents": 1,
-    "totalUnminifiedBytes": 7370,
-    "totalMinifiedBytes": 4014,
-    "totalGzipBytes": 1749
+    "totalUnminifiedBytes": 7785,
+    "totalMinifiedBytes": 4262,
+    "totalGzipBytes": 1852
   },
   "components": [
     {
       "name": "EmptyComponent.svelte",
       "category": "Synthetic",
-      "unminifiedBytes": 7370,
-      "unminifiedGzipBytes": 2401,
-      "minifiedBytes": 4014,
-      "minifiedGzipBytes": 1749
+      "unminifiedBytes": 7785,
+      "unminifiedGzipBytes": 2564,
+      "minifiedBytes": 4262,
+      "minifiedGzipBytes": 1852
     }
   ]
 }

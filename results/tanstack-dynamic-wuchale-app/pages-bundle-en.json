@@ -1,37 +1,37 @@
 {
   "app": "tanstack-dynamic-wuchale-app",
   "locale": "en",
-  "timestamp": "2026-12-05T04:30:57.146Z",
+  "timestamp": "2026-12-05T19:25:11.233Z",
   "packages": {
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.65.2",
     "@tailwindcss/typography": "0.5.20",
-    "@tailwindcss/vite": "4.3.3",
-    "@tanstack/react-router": "1.170.33",
-    "@tanstack/react-router-ssr-query": "1.167.2",
-    "@tanstack/react-start": "1.168.50",
-    "@tanstack/router-plugin": "1.168.36",
-    "@testing-library/dom": "10.4.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router-ssr-query": "1.167.3",
+    "@tanstack/react-start": "1.170.0",
+    "@tanstack/router-plugin": "1.170.0",
+    "@testing-library/dom": "10.4.2",
     "@testing-library/react": "16.3.3",
-    "@types/node": "26.4.1",
-    "@types/react": "19.3.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.1",
+    "@vitejs/plugin-react": "6.3.1",
     "@wuchale/jsx": "0.13.0",
-    "bun": "1.4.2",
-    "jsdom": "30.0.1",
-    "lucide-react": "1.43.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "rollup-plugin-visualizer": "7.1.1",
-    "tailwindcss": "4.3.3",
+    "bun": "1.4.5",
+    "jsdom": "31.0.1",
+    "lucide-react": "1.88.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "rollup-plugin-visualizer": "7.3.0",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2",
-    "wuchale": "0.26.6"
+    "vite": "8.4.1",
+    "wuchale": "0.26.7"
   },
   "fingerprintCounts": {
     "locale": {
-      "en": 92,
-      "fr": 110
+      "en": 93,
+      "fr": 109
     },
     "page": {
       "home": 24,
@@ -40,7 +40,7 @@
       "careers": 11,
       "contact": 2,
       "faq": 10,
-      "pricing": 2,
+      "pricing": 4,
       "products": 8,
       "settings": 5,
       "team": 10
@@ -51,45 +51,45 @@
       "path": "/en/",
       "page": "home",
       "locale": "en",
-      "totalSize": 433668,
-      "totalGzipSize": 136051,
-      "jsSize": 400262,
-      "jsGzipSize": 127973,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 9724,
-      "htmlGzipSize": 3068,
+      "totalSize": 429457,
+      "totalGzipSize": 135606,
+      "jsSize": 395815,
+      "jsGzipSize": 127443,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 9941,
+      "htmlGzipSize": 3148,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en",
-          "size": 9724,
-          "gzipSize": 3068,
+          "size": 9941,
+          "gzipSize": 3148,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/_locale-DLUpnzB0.js",
+          "url": "/assets/_locale-BY0eQBQo.js",
           "size": 1240,
-          "gzipSize": 465,
+          "gzipSize": 468,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -99,25 +99,25 @@
           "type": "js"
         },
         {
-          "url": "/assets/Hero-DJyDBEpG.js",
+          "url": "/assets/Hero-BdAbf9Lq.js",
           "size": 803,
           "gzipSize": 398,
           "type": "js"
         },
         {
-          "url": "/assets/WhyItMatters-D7hsNLMY.js",
+          "url": "/assets/WhyItMatters-DigCTTw_.js",
           "size": 1061,
           "gzipSize": 317,
           "type": "js"
         },
         {
-          "url": "/assets/UnderstandingImpact-DDYHDBD4.js",
+          "url": "/assets/UnderstandingImpact-7W5hJwT8.js",
           "size": 1733,
-          "gzipSize": 430,
+          "gzipSize": 429,
           "type": "js"
         },
         {
-          "url": "/assets/ResultsTable-4hYNssX3.js",
+          "url": "/assets/ResultsTable-BHZN4El-.js",
           "size": 1521,
           "gzipSize": 485,
           "type": "js"
@@ -125,7 +125,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 87,
+          "count": 88,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -192,6 +192,7 @@
             "how can i contribute?",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager",
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
@@ -314,10 +315,11 @@
           ]
         },
         "pricing": {
-          "count": 2,
+          "count": 3,
           "found": [
             "simple, transparent pricing",
-            "choose the plan that fits your team. no hidden fees."
+            "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager"
           ]
         },
         "products": {
@@ -359,51 +361,51 @@
           ]
         }
       },
-      "pageLeakagePercent": 81.17647058823529
+      "pageLeakagePercent": 81.3953488372093
     },
     {
       "path": "/en/about",
       "page": "about",
       "locale": "en",
-      "totalSize": 427979,
-      "totalGzipSize": 135005,
-      "jsSize": 396619,
-      "jsGzipSize": 127186,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 7678,
-      "htmlGzipSize": 2809,
+      "totalSize": 423768,
+      "totalGzipSize": 134554,
+      "jsSize": 392172,
+      "jsGzipSize": 126652,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 7895,
+      "htmlGzipSize": 2887,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/en/about",
-          "size": 7678,
-          "gzipSize": 2809,
+          "size": 7895,
+          "gzipSize": 2887,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/about-CAZd9j55.js",
+          "url": "/assets/about-BV500fYo.js",
           "size": 997,
-          "gzipSize": 431,
+          "gzipSize": 430,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -413,27 +415,27 @@
           "type": "js"
         },
         {
-          "url": "/assets/AboutHeader-DtWGQ_wK.js",
+          "url": "/assets/AboutHeader-bnu8W_2u.js",
           "size": 326,
           "gzipSize": 239,
           "type": "js"
         },
         {
-          "url": "/assets/AboutGrid-CFdqOVBl.js",
+          "url": "/assets/AboutGrid-6jQAkcnH.js",
           "size": 673,
           "gzipSize": 278,
           "type": "js"
         },
         {
-          "url": "/assets/WhatWeMeasure-DrErSFCF.js",
+          "url": "/assets/WhatWeMeasure-CRKCyy7Y.js",
           "size": 719,
-          "gzipSize": 360,
+          "gzipSize": 359,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 87,
+          "count": 88,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -500,6 +502,7 @@
             "how can i contribute?",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager",
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
@@ -622,10 +625,11 @@
           ]
         },
         "pricing": {
-          "count": 2,
+          "count": 3,
           "found": [
             "simple, transparent pricing",
-            "choose the plan that fits your team. no hidden fees."
+            "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager"
           ]
         },
         "products": {
@@ -667,63 +671,51 @@
           ]
         }
       },
-      "pageLeakagePercent": 88.23529411764706
+      "pageLeakagePercent": 88.37209302325581
     },
     {
       "path": "/en/blog",
       "page": "blog",
       "locale": "en",
-      "totalSize": 429302,
-      "totalGzipSize": 135058,
-      "jsSize": 396489,
-      "jsGzipSize": 127235,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 9131,
-      "htmlGzipSize": 2813,
+      "totalSize": 425091,
+      "totalGzipSize": 134609,
+      "jsSize": 392042,
+      "jsGzipSize": 126705,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 9348,
+      "htmlGzipSize": 2889,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/en/blog",
-          "size": 9131,
-          "gzipSize": 2813,
+          "size": 9348,
+          "gzipSize": 2889,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/blog-D285LWZH.js",
+          "url": "/assets/blog-hyve0Dyh.js",
           "size": 786,
-          "gzipSize": 402,
+          "gzipSize": 405,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
-          "type": "js"
-        },
-        {
-          "url": "/assets/BlogHeader-CqfnepAd.js",
-          "size": 361,
-          "gzipSize": 253,
-          "type": "js"
-        },
-        {
-          "url": "/assets/MockBanner-CW-_aDty.js",
-          "size": 239,
-          "gzipSize": 200,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -733,15 +725,27 @@
           "type": "js"
         },
         {
-          "url": "/assets/BlogList-DCO9sukn.js",
+          "url": "/assets/BlogHeader-zO3MGb0o.js",
+          "size": 361,
+          "gzipSize": 255,
+          "type": "js"
+        },
+        {
+          "url": "/assets/BlogList-DZ4LHK-0.js",
           "size": 1199,
-          "gzipSize": 502,
+          "gzipSize": 500,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-BOF0eR6_.js",
+          "size": 239,
+          "gzipSize": 199,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 87,
+          "count": 88,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -808,6 +812,7 @@
             "how can i contribute?",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager",
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
@@ -930,10 +935,11 @@
           ]
         },
         "pricing": {
-          "count": 2,
+          "count": 3,
           "found": [
             "simple, transparent pricing",
-            "choose the plan that fits your team. no hidden fees."
+            "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager"
           ]
         },
         "products": {
@@ -975,75 +981,51 @@
           ]
         }
       },
-      "pageLeakagePercent": 84.70588235294117
+      "pageLeakagePercent": 84.88372093023256
     },
     {
       "path": "/en/careers",
       "page": "careers",
       "locale": "en",
-      "totalSize": 431779,
-      "totalGzipSize": 135635,
-      "jsSize": 397676,
-      "jsGzipSize": 127688,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 10421,
-      "htmlGzipSize": 2937,
+      "totalSize": 427568,
+      "totalGzipSize": 135184,
+      "jsSize": 393229,
+      "jsGzipSize": 127156,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 10638,
+      "htmlGzipSize": 3013,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en/careers",
-          "size": 10421,
-          "gzipSize": 2937,
+          "size": 10638,
+          "gzipSize": 3013,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/careers-aQLAsKt1.js",
+          "url": "/assets/careers-DhitLG4b.js",
           "size": 1052,
           "gzipSize": 454,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
-          "type": "js"
-        },
-        {
-          "url": "/assets/MockBanner-CW-_aDty.js",
-          "size": 239,
-          "gzipSize": 200,
-          "type": "js"
-        },
-        {
-          "url": "/assets/OpenPositions-BlosSsKa.js",
-          "size": 1556,
-          "gzipSize": 570,
-          "type": "js"
-        },
-        {
-          "url": "/assets/CareersHeader-DIP5VYSp.js",
-          "size": 360,
-          "gzipSize": 252,
-          "type": "js"
-        },
-        {
-          "url": "/assets/CareersBenefits-BVSEdIK7.js",
-          "size": 565,
-          "gzipSize": 334,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -1051,11 +1033,35 @@
           "size": 12676,
           "gzipSize": 5361,
           "type": "js"
+        },
+        {
+          "url": "/assets/CareersHeader-ayO7pFXg.js",
+          "size": 360,
+          "gzipSize": 254,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-BOF0eR6_.js",
+          "size": 239,
+          "gzipSize": 199,
+          "type": "js"
+        },
+        {
+          "url": "/assets/CareersBenefits-DREu7wek.js",
+          "size": 565,
+          "gzipSize": 334,
+          "type": "js"
+        },
+        {
+          "url": "/assets/OpenPositions-CLCs3H46.js",
+          "size": 1556,
+          "gzipSize": 569,
+          "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 87,
+          "count": 88,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1122,6 +1128,7 @@
             "how can i contribute?",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager",
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
@@ -1245,10 +1252,11 @@
           ]
         },
         "pricing": {
-          "count": 2,
+          "count": 3,
           "found": [
             "simple, transparent pricing",
-            "choose the plan that fits your team. no hidden fees."
+            "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager"
           ]
         },
         "products": {
@@ -1290,51 +1298,51 @@
           ]
         }
       },
-      "pageLeakagePercent": 87.20930232558139
+      "pageLeakagePercent": 87.35632183908046
     },
     {
       "path": "/en/contact",
       "page": "contact",
       "locale": "en",
-      "totalSize": 429291,
-      "totalGzipSize": 135383,
-      "jsSize": 397662,
-      "jsGzipSize": 127423,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 7947,
-      "htmlGzipSize": 2950,
+      "totalSize": 425075,
+      "totalGzipSize": 134934,
+      "jsSize": 393210,
+      "jsGzipSize": 126894,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 8164,
+      "htmlGzipSize": 3025,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/en/contact",
-          "size": 7947,
-          "gzipSize": 2950,
+          "size": 8164,
+          "gzipSize": 3025,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/contact-FvESoH92.js",
-          "size": 856,
-          "gzipSize": 419,
-          "type": "js"
-        },
-        {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/contact-DiotXSKw.js",
+          "size": 856,
+          "gzipSize": 423,
+          "type": "js"
+        },
+        {
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -1344,27 +1352,27 @@
           "type": "js"
         },
         {
-          "url": "/assets/ContactHeader-BH2nh2s2.js",
-          "size": 515,
-          "gzipSize": 335,
+          "url": "/assets/ContactHeader-CgJ0Liuj.js",
+          "size": 510,
+          "gzipSize": 334,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-CW-_aDty.js",
+          "url": "/assets/MockBanner-BOF0eR6_.js",
           "size": 239,
-          "gzipSize": 200,
+          "gzipSize": 199,
           "type": "js"
         },
         {
-          "url": "/assets/ContactForm-DIwkdXSa.js",
+          "url": "/assets/ContactForm-Bc3iY8Mh.js",
           "size": 2148,
-          "gzipSize": 591,
+          "gzipSize": 592,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 87,
+          "count": 88,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1431,6 +1439,7 @@
             "how can i contribute?",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager",
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
@@ -1553,10 +1562,11 @@
           ]
         },
         "pricing": {
-          "count": 2,
+          "count": 3,
           "found": [
             "simple, transparent pricing",
-            "choose the plan that fits your team. no hidden fees."
+            "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager"
           ]
         },
         "products": {
@@ -1598,51 +1608,51 @@
           ]
         }
       },
-      "pageLeakagePercent": 98.82352941176471
+      "pageLeakagePercent": 98.83720930232558
     },
     {
       "path": "/en/faq",
       "page": "faq",
       "locale": "en",
-      "totalSize": 428400,
-      "totalGzipSize": 135156,
-      "jsSize": 396162,
-      "jsGzipSize": 127242,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 8556,
-      "htmlGzipSize": 2904,
+      "totalSize": 424189,
+      "totalGzipSize": 134710,
+      "jsSize": 391715,
+      "jsGzipSize": 126711,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 8773,
+      "htmlGzipSize": 2984,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/en/faq",
-          "size": 8556,
-          "gzipSize": 2904,
+          "size": 8773,
+          "gzipSize": 2984,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/faq-Bk1MzdAZ.js",
+          "url": "/assets/faq-DlTQSUYI.js",
           "size": 782,
-          "gzipSize": 406,
+          "gzipSize": 405,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -1652,27 +1662,27 @@
           "type": "js"
         },
         {
-          "url": "/assets/FAQHeader-BK7kUaxf.js",
+          "url": "/assets/FAQHeader-DpQQLA32.js",
           "size": 361,
-          "gzipSize": 252,
+          "gzipSize": 254,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-CW-_aDty.js",
+          "url": "/assets/MockBanner-BOF0eR6_.js",
           "size": 239,
-          "gzipSize": 200,
+          "gzipSize": 199,
           "type": "js"
         },
         {
-          "url": "/assets/FAQList-NRT6_b1a.js",
+          "url": "/assets/FAQList-BjLCeicK.js",
           "size": 876,
-          "gzipSize": 506,
+          "gzipSize": 507,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 87,
+          "count": 88,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1739,6 +1749,7 @@
             "how can i contribute?",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager",
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
@@ -1861,10 +1872,11 @@
           ]
         },
         "pricing": {
-          "count": 2,
+          "count": 3,
           "found": [
             "simple, transparent pricing",
-            "choose the plan that fits your team. no hidden fees."
+            "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager"
           ]
         },
         "products": {
@@ -1906,51 +1918,63 @@
           ]
         }
       },
-      "pageLeakagePercent": 88.23529411764706
+      "pageLeakagePercent": 88.37209302325581
     },
     {
       "path": "/en/pricing",
       "page": "pricing",
       "locale": "en",
-      "totalSize": 430301,
-      "totalGzipSize": 135394,
-      "jsSize": 396862,
-      "jsGzipSize": 127424,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 9757,
-      "htmlGzipSize": 2960,
+      "totalSize": 426090,
+      "totalGzipSize": 134949,
+      "jsSize": 392415,
+      "jsGzipSize": 126894,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 9974,
+      "htmlGzipSize": 3040,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/en/pricing",
-          "size": 9757,
-          "gzipSize": 2960,
+          "size": 9974,
+          "gzipSize": 3040,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/pricing-MxlL8vLQ.js",
+          "url": "/assets/pricing-BdE3lg0p.js",
           "size": 800,
           "gzipSize": 407,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
+          "type": "js"
+        },
+        {
+          "url": "/assets/PricingHeader-Do_Rqz23.js",
+          "size": 418,
+          "gzipSize": 268,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-BOF0eR6_.js",
+          "size": 239,
+          "gzipSize": 199,
           "type": "js"
         },
         {
@@ -1960,27 +1984,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/PricingHeader-CxrT6TuG.js",
-          "size": 418,
-          "gzipSize": 267,
-          "type": "js"
-        },
-        {
-          "url": "/assets/MockBanner-CW-_aDty.js",
-          "size": 239,
-          "gzipSize": 200,
-          "type": "js"
-        },
-        {
-          "url": "/assets/PricingTiers-CUasnoYz.js",
+          "url": "/assets/PricingTiers-DOaUQtIa.js",
           "size": 1501,
-          "gzipSize": 672,
+          "gzipSize": 674,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 87,
+          "count": 88,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2047,6 +2059,7 @@
             "how can i contribute?",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager",
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
@@ -2072,13 +2085,11 @@
           ]
         },
         "fr": {
-          "count": 1,
-          "found": [
-            "5 benchmark runs/day"
-          ]
+          "count": 0,
+          "found": []
         }
       },
-      "localeLeakagePercent": 1.1363636363636365,
+      "localeLeakagePercent": 0,
       "pageLeakage": {
         "home": {
           "count": 16,
@@ -2171,10 +2182,12 @@
           ]
         },
         "pricing": {
-          "count": 2,
+          "count": 4,
           "found": [
             "simple, transparent pricing",
-            "choose the plan that fits your team. no hidden fees."
+            "choose the plan that fits your team. no hidden fees.",
+            "5 benchmark runs/day",
+            "dedicated account manager"
           ]
         },
         "products": {
@@ -2216,51 +2229,63 @@
           ]
         }
       },
-      "pageLeakagePercent": 97.6470588235294
+      "pageLeakagePercent": 95.40229885057471
     },
     {
       "path": "/en/products",
       "page": "products",
       "locale": "en",
-      "totalSize": 429310,
-      "totalGzipSize": 135096,
-      "jsSize": 396414,
-      "jsGzipSize": 127245,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 9214,
-      "htmlGzipSize": 2841,
+      "totalSize": 425099,
+      "totalGzipSize": 134647,
+      "jsSize": 391967,
+      "jsGzipSize": 126710,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 9431,
+      "htmlGzipSize": 2922,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/en/products",
-          "size": 9214,
-          "gzipSize": 2841,
+          "size": 9431,
+          "gzipSize": 2922,
           "type": "html"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
+          "type": "css"
+        },
+        {
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
-          "type": "css"
-        },
-        {
-          "url": "/assets/products-CTpz1hz6.js",
+          "url": "/assets/products-Cf_ISjIU.js",
           "size": 802,
-          "gzipSize": 410,
+          "gzipSize": 407,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-BOF0eR6_.js",
+          "size": 239,
+          "gzipSize": 199,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ProductsHeader-Dgo-Yu-4.js",
+          "size": 362,
+          "gzipSize": 254,
           "type": "js"
         },
         {
@@ -2270,27 +2295,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/ProductsHeader-6IqP_M8b.js",
-          "size": 362,
-          "gzipSize": 252,
-          "type": "js"
-        },
-        {
-          "url": "/assets/MockBanner-CW-_aDty.js",
-          "size": 239,
-          "gzipSize": 200,
-          "type": "js"
-        },
-        {
-          "url": "/assets/ProductsGrid-BTPpdARZ.js",
+          "url": "/assets/ProductsGrid-zRkicFfK.js",
           "size": 1107,
-          "gzipSize": 505,
+          "gzipSize": 504,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 87,
+          "count": 88,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2357,6 +2370,7 @@
             "how can i contribute?",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager",
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
@@ -2479,10 +2493,11 @@
           ]
         },
         "pricing": {
-          "count": 2,
+          "count": 3,
           "found": [
             "simple, transparent pricing",
-            "choose the plan that fits your team. no hidden fees."
+            "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager"
           ]
         },
         "products": {
@@ -2524,51 +2539,51 @@
           ]
         }
       },
-      "pageLeakagePercent": 90.58823529411765
+      "pageLeakagePercent": 90.69767441860465
     },
     {
       "path": "/en/settings",
       "page": "settings",
       "locale": "en",
-      "totalSize": 433783,
-      "totalGzipSize": 136805,
-      "jsSize": 400701,
-      "jsGzipSize": 128668,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 9400,
-      "htmlGzipSize": 3127,
+      "totalSize": 429572,
+      "totalGzipSize": 136361,
+      "jsSize": 396254,
+      "jsGzipSize": 128139,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 9617,
+      "htmlGzipSize": 3207,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/settings",
-          "size": 9400,
-          "gzipSize": 3127,
+          "size": 9617,
+          "gzipSize": 3207,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/settings-B_zT-H-w.js",
+          "url": "/assets/settings-BKzWkjUU.js",
           "size": 1669,
-          "gzipSize": 555,
+          "gzipSize": 557,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -2578,45 +2593,45 @@
           "type": "js"
         },
         {
-          "url": "/assets/SettingsHeader-Dg1h1LQF.js",
+          "url": "/assets/SettingsHeader-zn4WOB2m.js",
           "size": 361,
-          "gzipSize": 252,
+          "gzipSize": 254,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-CW-_aDty.js",
+          "url": "/assets/MockBanner-BOF0eR6_.js",
           "size": 239,
-          "gzipSize": 200,
+          "gzipSize": 199,
           "type": "js"
         },
         {
-          "url": "/assets/ApiAccessSection-BDUZVfmE.js",
-          "size": 957,
-          "gzipSize": 458,
-          "type": "js"
-        },
-        {
-          "url": "/assets/ProfileSection-BsOkDHwV.js",
+          "url": "/assets/ProfileSection-BEkjmk5R.js",
           "size": 1066,
           "gzipSize": 429,
           "type": "js"
         },
         {
-          "url": "/assets/PreferencesSection-BcDfXCO0.js",
+          "url": "/assets/PreferencesSection-ZQTLLDc8.js",
           "size": 1980,
-          "gzipSize": 590,
+          "gzipSize": 591,
           "type": "js"
         },
         {
-          "url": "/assets/SettingsFooter-DZqk1cxg.js",
+          "url": "/assets/ApiAccessSection-62LuBWRs.js",
+          "size": 957,
+          "gzipSize": 458,
+          "type": "js"
+        },
+        {
+          "url": "/assets/SettingsFooter-DPG_UU4h.js",
           "size": 525,
-          "gzipSize": 306,
+          "gzipSize": 305,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 87,
+          "count": 88,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2683,6 +2698,7 @@
             "how can i contribute?",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager",
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
@@ -2805,10 +2821,11 @@
           ]
         },
         "pricing": {
-          "count": 2,
+          "count": 3,
           "found": [
             "simple, transparent pricing",
-            "choose the plan that fits your team. no hidden fees."
+            "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager"
           ]
         },
         "products": {
@@ -2850,69 +2867,51 @@
           ]
         }
       },
-      "pageLeakagePercent": 94.11764705882352
+      "pageLeakagePercent": 94.18604651162791
     },
     {
       "path": "/en/team",
       "page": "team",
       "locale": "en",
-      "totalSize": 428505,
-      "totalGzipSize": 135000,
-      "jsSize": 396265,
-      "jsGzipSize": 127194,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 8558,
-      "htmlGzipSize": 2796,
+      "totalSize": 424294,
+      "totalGzipSize": 134547,
+      "jsSize": 391818,
+      "jsGzipSize": 126660,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 8775,
+      "htmlGzipSize": 2872,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/en/team",
-          "size": 8558,
-          "gzipSize": 2796,
+          "size": 8775,
+          "gzipSize": 2872,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/team-D6plXSzr.js",
+          "size": 786,
+          "gzipSize": 402,
+          "type": "js"
+        },
+        {
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/team-D_3bjcte.js",
-          "size": 786,
-          "gzipSize": 404,
-          "type": "js"
-        },
-        {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
-          "type": "js"
-        },
-        {
-          "url": "/assets/TeamHeader-CkNtZjGJ.js",
-          "size": 363,
-          "gzipSize": 253,
-          "type": "js"
-        },
-        {
-          "url": "/assets/TeamGrid-CZMvw6Bd.js",
-          "size": 973,
-          "gzipSize": 459,
-          "type": "js"
-        },
-        {
-          "url": "/assets/MockBanner-CW-_aDty.js",
-          "size": 239,
-          "gzipSize": 200,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -2920,11 +2919,29 @@
           "size": 12676,
           "gzipSize": 5361,
           "type": "js"
+        },
+        {
+          "url": "/assets/TeamHeader-ByJrSLa7.js",
+          "size": 363,
+          "gzipSize": 255,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-BOF0eR6_.js",
+          "size": 239,
+          "gzipSize": 199,
+          "type": "js"
+        },
+        {
+          "url": "/assets/TeamGrid-Blur_cw2.js",
+          "size": 973,
+          "gzipSize": 458,
+          "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 87,
+          "count": 88,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2991,6 +3008,7 @@
             "how can i contribute?",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager",
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
@@ -3113,10 +3131,11 @@
           ]
         },
         "pricing": {
-          "count": 2,
+          "count": 3,
           "found": [
             "simple, transparent pricing",
-            "choose the plan that fits your team. no hidden fees."
+            "choose the plan that fits your team. no hidden fees.",
+            "dedicated account manager"
           ]
         },
         "products": {
@@ -3158,7 +3177,7 @@
           ]
         }
       },
-      "pageLeakagePercent": 88.23529411764706
+      "pageLeakagePercent": 88.37209302325581
     }
   ]
 }

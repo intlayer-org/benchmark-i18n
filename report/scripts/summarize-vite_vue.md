@@ -33,14 +33,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 9.8.3 | 12.5 KB | 38.4 KB |
+| 9.10.0 | 34.9 KB | 113.9 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 121.8 KB | 50.0% | 90.0% | 84.3 KB | 2.2 ms | — | 13.0 ms | 5.3 ms |
-| Dynamic | ↳ Static | 121.8 KB | 50.0% | 90.0% | 84.3 KB | 2.2 ms | — | 13.0 ms | 5.3 ms |
-| Scoped Static | ↳ Static | 121.8 KB | 50.0% | 90.0% | 84.3 KB | 2.2 ms | — | 13.0 ms | 5.3 ms |
-| Scoped Dynamic | ↳ Static | 121.8 KB | 50.0% | 90.0% | 84.3 KB | 2.2 ms | — | 13.0 ms | 5.3 ms |
+| Static | ✅ | 145.1 KB | 50.0% | 90.0% | 106.7 KB | 2.2 ms | — | 13.0 ms | 5.3 ms |
+| Dynamic | ↳ Static | 145.1 KB | 50.0% | 90.0% | 106.7 KB | 2.2 ms | — | 13.0 ms | 5.3 ms |
+| Scoped Static | ↳ Static | 145.1 KB | 50.0% | 90.0% | 106.7 KB | 2.2 ms | — | 13.0 ms | 5.3 ms |
+| Scoped Dynamic | ↳ Static | 145.1 KB | 50.0% | 90.0% | 106.7 KB | 2.2 ms | — | 13.0 ms | 5.3 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -49,31 +49,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 122.0 KB | 53.8% | 81.8% |
-| `/en/about` | 121.6 KB | 53.8% | 88.6% |
-| `/en/blog` | 121.5 KB | 53.8% | 85.2% |
-| `/en/careers` | 122.1 KB | 53.8% | 87.5% |
-| `/en/contact` | 121.8 KB | 53.8% | 98.9% |
-| `/en/faq` | 121.3 KB | 53.8% | 88.6% |
-| `/en/pricing` | 121.7 KB | 53.8% | 95.5% |
-| `/en/products` | 121.4 KB | 53.8% | 90.9% |
-| `/en/settings` | 123.2 KB | 53.8% | 94.3% |
-| `/en/team` | 121.4 KB | 53.8% | 88.6% |
+| `/en/` | 145.3 KB | 53.8% | 81.8% |
+| `/en/about` | 144.9 KB | 53.8% | 88.6% |
+| `/en/blog` | 144.8 KB | 53.8% | 85.2% |
+| `/en/careers` | 145.4 KB | 53.8% | 87.5% |
+| `/en/contact` | 145.1 KB | 53.8% | 98.9% |
+| `/en/faq` | 144.6 KB | 53.8% | 88.6% |
+| `/en/pricing` | 145.0 KB | 53.8% | 95.5% |
+| `/en/products` | 144.8 KB | 53.8% | 90.9% |
+| `/en/settings` | 146.6 KB | 53.8% | 94.3% |
+| `/en/team` | 144.7 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 122.0 KB | 46.2% | 83.5% |
-| `/fr/about` | 121.6 KB | 46.2% | 86.4% |
-| `/fr/blog` | 121.5 KB | 46.2% | 87.4% |
-| `/fr/careers` | 122.1 KB | 46.2% | 87.4% |
-| `/fr/contact` | 121.8 KB | 46.2% | 99.0% |
-| `/fr/faq` | 121.3 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 121.7 KB | 46.2% | 91.3% |
-| `/fr/products` | 121.4 KB | 46.2% | 90.3% |
-| `/fr/settings` | 123.2 KB | 46.2% | 94.2% |
-| `/fr/team` | 121.4 KB | 46.2% | 90.3% |
+| `/fr/` | 145.3 KB | 46.2% | 83.5% |
+| `/fr/about` | 144.9 KB | 46.2% | 86.4% |
+| `/fr/blog` | 144.8 KB | 46.2% | 87.4% |
+| `/fr/careers` | 145.4 KB | 46.2% | 87.4% |
+| `/fr/contact` | 145.1 KB | 46.2% | 99.0% |
+| `/fr/faq` | 144.6 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 145.0 KB | 46.2% | 91.3% |
+| `/fr/products` | 144.8 KB | 46.2% | 90.3% |
+| `/fr/settings` | 146.6 KB | 46.2% | 94.2% |
+| `/fr/team` | 144.7 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-intlayer-compat-vue-i18n-static/bundle/rollup-visualizer.html)
 
@@ -106,31 +106,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 122.0 KB | 53.8% | 81.8% |
-| `/en/about` | 121.6 KB | 53.8% | 88.6% |
-| `/en/blog` | 121.5 KB | 53.8% | 85.2% |
-| `/en/careers` | 122.1 KB | 53.8% | 87.5% |
-| `/en/contact` | 121.8 KB | 53.8% | 98.9% |
-| `/en/faq` | 121.3 KB | 53.8% | 88.6% |
-| `/en/pricing` | 121.7 KB | 53.8% | 95.5% |
-| `/en/products` | 121.4 KB | 53.8% | 90.9% |
-| `/en/settings` | 123.2 KB | 53.8% | 94.3% |
-| `/en/team` | 121.4 KB | 53.8% | 88.6% |
+| `/en/` | 145.3 KB | 53.8% | 81.8% |
+| `/en/about` | 144.9 KB | 53.8% | 88.6% |
+| `/en/blog` | 144.8 KB | 53.8% | 85.2% |
+| `/en/careers` | 145.4 KB | 53.8% | 87.5% |
+| `/en/contact` | 145.1 KB | 53.8% | 98.9% |
+| `/en/faq` | 144.6 KB | 53.8% | 88.6% |
+| `/en/pricing` | 145.0 KB | 53.8% | 95.5% |
+| `/en/products` | 144.8 KB | 53.8% | 90.9% |
+| `/en/settings` | 146.6 KB | 53.8% | 94.3% |
+| `/en/team` | 144.7 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 122.0 KB | 46.2% | 83.5% |
-| `/fr/about` | 121.6 KB | 46.2% | 86.4% |
-| `/fr/blog` | 121.5 KB | 46.2% | 87.4% |
-| `/fr/careers` | 122.1 KB | 46.2% | 87.4% |
-| `/fr/contact` | 121.8 KB | 46.2% | 99.0% |
-| `/fr/faq` | 121.3 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 121.7 KB | 46.2% | 91.3% |
-| `/fr/products` | 121.4 KB | 46.2% | 90.3% |
-| `/fr/settings` | 123.2 KB | 46.2% | 94.2% |
-| `/fr/team` | 121.4 KB | 46.2% | 90.3% |
+| `/fr/` | 145.3 KB | 46.2% | 83.5% |
+| `/fr/about` | 144.9 KB | 46.2% | 86.4% |
+| `/fr/blog` | 144.8 KB | 46.2% | 87.4% |
+| `/fr/careers` | 145.4 KB | 46.2% | 87.4% |
+| `/fr/contact` | 145.1 KB | 46.2% | 99.0% |
+| `/fr/faq` | 144.6 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 145.0 KB | 46.2% | 91.3% |
+| `/fr/products` | 144.8 KB | 46.2% | 90.3% |
+| `/fr/settings` | 146.6 KB | 46.2% | 94.2% |
+| `/fr/team` | 144.7 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-intlayer-compat-vue-i18n-static/bundle/rollup-visualizer.html)
 
@@ -163,31 +163,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 122.0 KB | 53.8% | 81.8% |
-| `/en/about` | 121.6 KB | 53.8% | 88.6% |
-| `/en/blog` | 121.5 KB | 53.8% | 85.2% |
-| `/en/careers` | 122.1 KB | 53.8% | 87.5% |
-| `/en/contact` | 121.8 KB | 53.8% | 98.9% |
-| `/en/faq` | 121.3 KB | 53.8% | 88.6% |
-| `/en/pricing` | 121.7 KB | 53.8% | 95.5% |
-| `/en/products` | 121.4 KB | 53.8% | 90.9% |
-| `/en/settings` | 123.2 KB | 53.8% | 94.3% |
-| `/en/team` | 121.4 KB | 53.8% | 88.6% |
+| `/en/` | 145.3 KB | 53.8% | 81.8% |
+| `/en/about` | 144.9 KB | 53.8% | 88.6% |
+| `/en/blog` | 144.8 KB | 53.8% | 85.2% |
+| `/en/careers` | 145.4 KB | 53.8% | 87.5% |
+| `/en/contact` | 145.1 KB | 53.8% | 98.9% |
+| `/en/faq` | 144.6 KB | 53.8% | 88.6% |
+| `/en/pricing` | 145.0 KB | 53.8% | 95.5% |
+| `/en/products` | 144.8 KB | 53.8% | 90.9% |
+| `/en/settings` | 146.6 KB | 53.8% | 94.3% |
+| `/en/team` | 144.7 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 122.0 KB | 46.2% | 83.5% |
-| `/fr/about` | 121.6 KB | 46.2% | 86.4% |
-| `/fr/blog` | 121.5 KB | 46.2% | 87.4% |
-| `/fr/careers` | 122.1 KB | 46.2% | 87.4% |
-| `/fr/contact` | 121.8 KB | 46.2% | 99.0% |
-| `/fr/faq` | 121.3 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 121.7 KB | 46.2% | 91.3% |
-| `/fr/products` | 121.4 KB | 46.2% | 90.3% |
-| `/fr/settings` | 123.2 KB | 46.2% | 94.2% |
-| `/fr/team` | 121.4 KB | 46.2% | 90.3% |
+| `/fr/` | 145.3 KB | 46.2% | 83.5% |
+| `/fr/about` | 144.9 KB | 46.2% | 86.4% |
+| `/fr/blog` | 144.8 KB | 46.2% | 87.4% |
+| `/fr/careers` | 145.4 KB | 46.2% | 87.4% |
+| `/fr/contact` | 145.1 KB | 46.2% | 99.0% |
+| `/fr/faq` | 144.6 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 145.0 KB | 46.2% | 91.3% |
+| `/fr/products` | 144.8 KB | 46.2% | 90.3% |
+| `/fr/settings` | 146.6 KB | 46.2% | 94.2% |
+| `/fr/team` | 144.7 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-intlayer-compat-vue-i18n-static/bundle/rollup-visualizer.html)
 
@@ -220,31 +220,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 122.0 KB | 53.8% | 81.8% |
-| `/en/about` | 121.6 KB | 53.8% | 88.6% |
-| `/en/blog` | 121.5 KB | 53.8% | 85.2% |
-| `/en/careers` | 122.1 KB | 53.8% | 87.5% |
-| `/en/contact` | 121.8 KB | 53.8% | 98.9% |
-| `/en/faq` | 121.3 KB | 53.8% | 88.6% |
-| `/en/pricing` | 121.7 KB | 53.8% | 95.5% |
-| `/en/products` | 121.4 KB | 53.8% | 90.9% |
-| `/en/settings` | 123.2 KB | 53.8% | 94.3% |
-| `/en/team` | 121.4 KB | 53.8% | 88.6% |
+| `/en/` | 145.3 KB | 53.8% | 81.8% |
+| `/en/about` | 144.9 KB | 53.8% | 88.6% |
+| `/en/blog` | 144.8 KB | 53.8% | 85.2% |
+| `/en/careers` | 145.4 KB | 53.8% | 87.5% |
+| `/en/contact` | 145.1 KB | 53.8% | 98.9% |
+| `/en/faq` | 144.6 KB | 53.8% | 88.6% |
+| `/en/pricing` | 145.0 KB | 53.8% | 95.5% |
+| `/en/products` | 144.8 KB | 53.8% | 90.9% |
+| `/en/settings` | 146.6 KB | 53.8% | 94.3% |
+| `/en/team` | 144.7 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 122.0 KB | 46.2% | 83.5% |
-| `/fr/about` | 121.6 KB | 46.2% | 86.4% |
-| `/fr/blog` | 121.5 KB | 46.2% | 87.4% |
-| `/fr/careers` | 122.1 KB | 46.2% | 87.4% |
-| `/fr/contact` | 121.8 KB | 46.2% | 99.0% |
-| `/fr/faq` | 121.3 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 121.7 KB | 46.2% | 91.3% |
-| `/fr/products` | 121.4 KB | 46.2% | 90.3% |
-| `/fr/settings` | 123.2 KB | 46.2% | 94.2% |
-| `/fr/team` | 121.4 KB | 46.2% | 90.3% |
+| `/fr/` | 145.3 KB | 46.2% | 83.5% |
+| `/fr/about` | 144.9 KB | 46.2% | 86.4% |
+| `/fr/blog` | 144.8 KB | 46.2% | 87.4% |
+| `/fr/careers` | 145.4 KB | 46.2% | 87.4% |
+| `/fr/contact` | 145.1 KB | 46.2% | 99.0% |
+| `/fr/faq` | 144.6 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 145.0 KB | 46.2% | 91.3% |
+| `/fr/products` | 144.8 KB | 46.2% | 90.3% |
+| `/fr/settings` | 146.6 KB | 46.2% | 94.2% |
+| `/fr/team` | 144.7 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-intlayer-compat-vue-i18n-static/bundle/rollup-visualizer.html)
 
@@ -280,10 +280,10 @@ _Generated: 2026-12-05_
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 41.3 KB | 0.0% | 0.0% | 0.9 KB | 1.6 ms | — | 13.4 ms | 5.3 ms |
-| Dynamic | ✅ | 41.3 KB | 0.0% | 0.0% | 0.9 KB | 1.6 ms | — | 13.4 ms | 5.3 ms |
-| Scoped Static | ✅ | 41.3 KB | 0.0% | 0.0% | 0.9 KB | 1.6 ms | — | 13.4 ms | 5.3 ms |
-| Scoped Dynamic | ✅ | 41.3 KB | 0.0% | 0.0% | 0.9 KB | 1.6 ms | — | 13.4 ms | 5.3 ms |
+| Static | ✅ | 43.4 KB | 0.0% | 0.0% | 0.9 KB | 1.6 ms | — | 13.4 ms | 5.3 ms |
+| Dynamic | ✅ | 43.4 KB | 0.0% | 0.0% | 0.9 KB | 1.6 ms | — | 13.4 ms | 5.3 ms |
+| Scoped Static | ✅ | 43.4 KB | 0.0% | 0.0% | 0.9 KB | 1.6 ms | — | 13.4 ms | 5.3 ms |
+| Scoped Dynamic | ✅ | 43.4 KB | 0.0% | 0.0% | 0.9 KB | 1.6 ms | — | 13.4 ms | 5.3 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -292,31 +292,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 42.2 KB | 0.0% | 0.0% |
-| `/en/about` | 41.4 KB | 0.0% | 0.0% |
-| `/en/blog` | 41.0 KB | 0.0% | 0.0% |
-| `/en/careers` | 41.5 KB | 0.0% | 0.0% |
-| `/en/contact` | 40.8 KB | 0.0% | 0.0% |
-| `/en/faq` | 41.3 KB | 0.0% | 0.0% |
-| `/en/pricing` | 40.9 KB | 0.0% | 0.0% |
-| `/en/products` | 40.9 KB | 0.0% | 0.0% |
-| `/en/settings` | 42.1 KB | 0.0% | 0.0% |
-| `/en/team` | 41.0 KB | 0.0% | 0.0% |
+| `/en/` | 44.3 KB | 0.0% | 0.0% |
+| `/en/about` | 43.5 KB | 0.0% | 0.0% |
+| `/en/blog` | 43.1 KB | 0.0% | 0.0% |
+| `/en/careers` | 43.6 KB | 0.0% | 0.0% |
+| `/en/contact` | 42.8 KB | 0.0% | 0.0% |
+| `/en/faq` | 43.3 KB | 0.0% | 0.0% |
+| `/en/pricing` | 43.0 KB | 0.0% | 0.0% |
+| `/en/products` | 43.0 KB | 0.0% | 0.0% |
+| `/en/settings` | 44.2 KB | 0.0% | 0.0% |
+| `/en/team` | 43.0 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 42.2 KB | 0.0% | 0.0% |
-| `/fr/about` | 41.4 KB | 0.0% | 0.0% |
-| `/fr/blog` | 41.0 KB | 0.0% | 0.0% |
-| `/fr/careers` | 41.5 KB | 0.0% | 0.0% |
-| `/fr/contact` | 40.8 KB | 0.0% | 0.0% |
-| `/fr/faq` | 41.3 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 40.9 KB | 0.0% | 0.0% |
-| `/fr/products` | 40.9 KB | 0.0% | 0.0% |
-| `/fr/settings` | 42.1 KB | 0.0% | 0.0% |
-| `/fr/team` | 41.0 KB | 0.0% | 0.0% |
+| `/fr/` | 44.3 KB | 0.0% | 0.0% |
+| `/fr/about` | 43.5 KB | 0.0% | 0.0% |
+| `/fr/blog` | 43.1 KB | 0.0% | 0.0% |
+| `/fr/careers` | 43.6 KB | 0.0% | 0.0% |
+| `/fr/contact` | 42.8 KB | 0.0% | 0.0% |
+| `/fr/faq` | 43.3 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 43.0 KB | 0.0% | 0.0% |
+| `/fr/products` | 43.0 KB | 0.0% | 0.0% |
+| `/fr/settings` | 44.2 KB | 0.0% | 0.0% |
+| `/fr/team` | 43.0 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-base-app/bundle/rollup-visualizer.html)
 
@@ -349,31 +349,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 42.2 KB | 0.0% | 0.0% |
-| `/en/about` | 41.4 KB | 0.0% | 0.0% |
-| `/en/blog` | 41.0 KB | 0.0% | 0.0% |
-| `/en/careers` | 41.5 KB | 0.0% | 0.0% |
-| `/en/contact` | 40.8 KB | 0.0% | 0.0% |
-| `/en/faq` | 41.3 KB | 0.0% | 0.0% |
-| `/en/pricing` | 40.9 KB | 0.0% | 0.0% |
-| `/en/products` | 40.9 KB | 0.0% | 0.0% |
-| `/en/settings` | 42.1 KB | 0.0% | 0.0% |
-| `/en/team` | 41.0 KB | 0.0% | 0.0% |
+| `/en/` | 44.3 KB | 0.0% | 0.0% |
+| `/en/about` | 43.5 KB | 0.0% | 0.0% |
+| `/en/blog` | 43.1 KB | 0.0% | 0.0% |
+| `/en/careers` | 43.6 KB | 0.0% | 0.0% |
+| `/en/contact` | 42.8 KB | 0.0% | 0.0% |
+| `/en/faq` | 43.3 KB | 0.0% | 0.0% |
+| `/en/pricing` | 43.0 KB | 0.0% | 0.0% |
+| `/en/products` | 43.0 KB | 0.0% | 0.0% |
+| `/en/settings` | 44.2 KB | 0.0% | 0.0% |
+| `/en/team` | 43.0 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 42.2 KB | 0.0% | 0.0% |
-| `/fr/about` | 41.4 KB | 0.0% | 0.0% |
-| `/fr/blog` | 41.0 KB | 0.0% | 0.0% |
-| `/fr/careers` | 41.5 KB | 0.0% | 0.0% |
-| `/fr/contact` | 40.8 KB | 0.0% | 0.0% |
-| `/fr/faq` | 41.3 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 40.9 KB | 0.0% | 0.0% |
-| `/fr/products` | 40.9 KB | 0.0% | 0.0% |
-| `/fr/settings` | 42.1 KB | 0.0% | 0.0% |
-| `/fr/team` | 41.0 KB | 0.0% | 0.0% |
+| `/fr/` | 44.3 KB | 0.0% | 0.0% |
+| `/fr/about` | 43.5 KB | 0.0% | 0.0% |
+| `/fr/blog` | 43.1 KB | 0.0% | 0.0% |
+| `/fr/careers` | 43.6 KB | 0.0% | 0.0% |
+| `/fr/contact` | 42.8 KB | 0.0% | 0.0% |
+| `/fr/faq` | 43.3 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 43.0 KB | 0.0% | 0.0% |
+| `/fr/products` | 43.0 KB | 0.0% | 0.0% |
+| `/fr/settings` | 44.2 KB | 0.0% | 0.0% |
+| `/fr/team` | 43.0 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-base-app/bundle/rollup-visualizer.html)
 
@@ -406,31 +406,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 42.2 KB | 0.0% | 0.0% |
-| `/en/about` | 41.4 KB | 0.0% | 0.0% |
-| `/en/blog` | 41.0 KB | 0.0% | 0.0% |
-| `/en/careers` | 41.5 KB | 0.0% | 0.0% |
-| `/en/contact` | 40.8 KB | 0.0% | 0.0% |
-| `/en/faq` | 41.3 KB | 0.0% | 0.0% |
-| `/en/pricing` | 40.9 KB | 0.0% | 0.0% |
-| `/en/products` | 40.9 KB | 0.0% | 0.0% |
-| `/en/settings` | 42.1 KB | 0.0% | 0.0% |
-| `/en/team` | 41.0 KB | 0.0% | 0.0% |
+| `/en/` | 44.3 KB | 0.0% | 0.0% |
+| `/en/about` | 43.5 KB | 0.0% | 0.0% |
+| `/en/blog` | 43.1 KB | 0.0% | 0.0% |
+| `/en/careers` | 43.6 KB | 0.0% | 0.0% |
+| `/en/contact` | 42.8 KB | 0.0% | 0.0% |
+| `/en/faq` | 43.3 KB | 0.0% | 0.0% |
+| `/en/pricing` | 43.0 KB | 0.0% | 0.0% |
+| `/en/products` | 43.0 KB | 0.0% | 0.0% |
+| `/en/settings` | 44.2 KB | 0.0% | 0.0% |
+| `/en/team` | 43.0 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 42.2 KB | 0.0% | 0.0% |
-| `/fr/about` | 41.4 KB | 0.0% | 0.0% |
-| `/fr/blog` | 41.0 KB | 0.0% | 0.0% |
-| `/fr/careers` | 41.5 KB | 0.0% | 0.0% |
-| `/fr/contact` | 40.8 KB | 0.0% | 0.0% |
-| `/fr/faq` | 41.3 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 40.9 KB | 0.0% | 0.0% |
-| `/fr/products` | 40.9 KB | 0.0% | 0.0% |
-| `/fr/settings` | 42.1 KB | 0.0% | 0.0% |
-| `/fr/team` | 41.0 KB | 0.0% | 0.0% |
+| `/fr/` | 44.3 KB | 0.0% | 0.0% |
+| `/fr/about` | 43.5 KB | 0.0% | 0.0% |
+| `/fr/blog` | 43.1 KB | 0.0% | 0.0% |
+| `/fr/careers` | 43.6 KB | 0.0% | 0.0% |
+| `/fr/contact` | 42.8 KB | 0.0% | 0.0% |
+| `/fr/faq` | 43.3 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 43.0 KB | 0.0% | 0.0% |
+| `/fr/products` | 43.0 KB | 0.0% | 0.0% |
+| `/fr/settings` | 44.2 KB | 0.0% | 0.0% |
+| `/fr/team` | 43.0 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-base-app/bundle/rollup-visualizer.html)
 
@@ -463,31 +463,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 42.2 KB | 0.0% | 0.0% |
-| `/en/about` | 41.4 KB | 0.0% | 0.0% |
-| `/en/blog` | 41.0 KB | 0.0% | 0.0% |
-| `/en/careers` | 41.5 KB | 0.0% | 0.0% |
-| `/en/contact` | 40.8 KB | 0.0% | 0.0% |
-| `/en/faq` | 41.3 KB | 0.0% | 0.0% |
-| `/en/pricing` | 40.9 KB | 0.0% | 0.0% |
-| `/en/products` | 40.9 KB | 0.0% | 0.0% |
-| `/en/settings` | 42.1 KB | 0.0% | 0.0% |
-| `/en/team` | 41.0 KB | 0.0% | 0.0% |
+| `/en/` | 44.3 KB | 0.0% | 0.0% |
+| `/en/about` | 43.5 KB | 0.0% | 0.0% |
+| `/en/blog` | 43.1 KB | 0.0% | 0.0% |
+| `/en/careers` | 43.6 KB | 0.0% | 0.0% |
+| `/en/contact` | 42.8 KB | 0.0% | 0.0% |
+| `/en/faq` | 43.3 KB | 0.0% | 0.0% |
+| `/en/pricing` | 43.0 KB | 0.0% | 0.0% |
+| `/en/products` | 43.0 KB | 0.0% | 0.0% |
+| `/en/settings` | 44.2 KB | 0.0% | 0.0% |
+| `/en/team` | 43.0 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 42.2 KB | 0.0% | 0.0% |
-| `/fr/about` | 41.4 KB | 0.0% | 0.0% |
-| `/fr/blog` | 41.0 KB | 0.0% | 0.0% |
-| `/fr/careers` | 41.5 KB | 0.0% | 0.0% |
-| `/fr/contact` | 40.8 KB | 0.0% | 0.0% |
-| `/fr/faq` | 41.3 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 40.9 KB | 0.0% | 0.0% |
-| `/fr/products` | 40.9 KB | 0.0% | 0.0% |
-| `/fr/settings` | 42.1 KB | 0.0% | 0.0% |
-| `/fr/team` | 41.0 KB | 0.0% | 0.0% |
+| `/fr/` | 44.3 KB | 0.0% | 0.0% |
+| `/fr/about` | 43.5 KB | 0.0% | 0.0% |
+| `/fr/blog` | 43.1 KB | 0.0% | 0.0% |
+| `/fr/careers` | 43.6 KB | 0.0% | 0.0% |
+| `/fr/contact` | 42.8 KB | 0.0% | 0.0% |
+| `/fr/faq` | 43.3 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 43.0 KB | 0.0% | 0.0% |
+| `/fr/products` | 43.0 KB | 0.0% | 0.0% |
+| `/fr/settings` | 44.2 KB | 0.0% | 0.0% |
+| `/fr/team` | 43.0 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-base-app/bundle/rollup-visualizer.html)
 
@@ -519,14 +519,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 3.8.2 | 29.5 KB | 98.3 KB |
+| 3.8.3 | 29.5 KB | 98.1 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 171.8 KB | 50.0% | 90.0% | 156.3 KB | 2.5 ms | — | 24.9 ms | 18.3 ms |
-| Dynamic | ↳ Static | 171.8 KB | 50.0% | 90.0% | 156.3 KB | 2.5 ms | — | 24.9 ms | 18.3 ms |
-| Scoped Static | 🔶 | 72.9 KB | 50.0% | 60.3% | 36.9 KB | — | — | — | — |
-| Scoped Dynamic | 🔶 | 51.3 KB | 0.0% | 0.0% | 29.9 KB | — | — | — | — |
+| Static | ✅ | 174.0 KB | 50.0% | 90.0% | 156.2 KB | 2.5 ms | — | 24.9 ms | 18.3 ms |
+| Dynamic | ↳ Static | 174.0 KB | 50.0% | 90.0% | 156.2 KB | 2.5 ms | — | 24.9 ms | 18.3 ms |
+| Scoped Static | 🔶 | 75.1 KB | 50.0% | 60.3% | 36.9 KB | — | — | — | — |
+| Scoped Dynamic | 🔶 | 53.4 KB | 0.0% | 0.0% | 29.9 KB | — | — | — | — |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -535,31 +535,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 172.1 KB | 53.8% | 81.8% |
-| `/en/about` | 171.6 KB | 53.8% | 88.6% |
-| `/en/blog` | 171.5 KB | 53.8% | 85.2% |
-| `/en/careers` | 172.2 KB | 53.8% | 87.5% |
-| `/en/contact` | 171.8 KB | 53.8% | 98.9% |
-| `/en/faq` | 171.0 KB | 53.8% | 88.6% |
-| `/en/pricing` | 171.8 KB | 53.8% | 95.5% |
-| `/en/products` | 171.6 KB | 53.8% | 90.9% |
-| `/en/settings` | 173.5 KB | 53.8% | 94.3% |
-| `/en/team` | 171.1 KB | 53.8% | 88.6% |
+| `/en/` | 174.2 KB | 53.8% | 81.8% |
+| `/en/about` | 173.8 KB | 53.8% | 88.6% |
+| `/en/blog` | 173.7 KB | 53.8% | 85.2% |
+| `/en/careers` | 174.4 KB | 53.8% | 87.5% |
+| `/en/contact` | 174.0 KB | 53.8% | 98.9% |
+| `/en/faq` | 173.2 KB | 53.8% | 88.6% |
+| `/en/pricing` | 173.9 KB | 53.8% | 95.5% |
+| `/en/products` | 173.7 KB | 53.8% | 90.9% |
+| `/en/settings` | 175.7 KB | 53.8% | 94.3% |
+| `/en/team` | 173.3 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 172.1 KB | 46.2% | 83.5% |
-| `/fr/about` | 171.6 KB | 46.2% | 86.4% |
-| `/fr/blog` | 171.5 KB | 46.2% | 87.4% |
-| `/fr/careers` | 172.2 KB | 46.2% | 87.4% |
-| `/fr/contact` | 171.8 KB | 46.2% | 99.0% |
-| `/fr/faq` | 171.0 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 171.8 KB | 46.2% | 91.3% |
-| `/fr/products` | 171.6 KB | 46.2% | 90.3% |
-| `/fr/settings` | 173.5 KB | 46.2% | 94.2% |
-| `/fr/team` | 171.1 KB | 46.2% | 90.3% |
+| `/fr/` | 174.2 KB | 46.2% | 83.5% |
+| `/fr/about` | 173.8 KB | 46.2% | 86.4% |
+| `/fr/blog` | 173.7 KB | 46.2% | 87.4% |
+| `/fr/careers` | 174.4 KB | 46.2% | 87.4% |
+| `/fr/contact` | 174.0 KB | 46.2% | 99.0% |
+| `/fr/faq` | 173.2 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 173.9 KB | 46.2% | 91.3% |
+| `/fr/products` | 173.7 KB | 46.2% | 90.3% |
+| `/fr/settings` | 175.7 KB | 46.2% | 94.2% |
+| `/fr/team` | 173.3 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-fluent-vue-static/bundle/rollup-visualizer.html)
 
@@ -592,31 +592,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 172.1 KB | 53.8% | 81.8% |
-| `/en/about` | 171.6 KB | 53.8% | 88.6% |
-| `/en/blog` | 171.5 KB | 53.8% | 85.2% |
-| `/en/careers` | 172.2 KB | 53.8% | 87.5% |
-| `/en/contact` | 171.8 KB | 53.8% | 98.9% |
-| `/en/faq` | 171.0 KB | 53.8% | 88.6% |
-| `/en/pricing` | 171.8 KB | 53.8% | 95.5% |
-| `/en/products` | 171.6 KB | 53.8% | 90.9% |
-| `/en/settings` | 173.5 KB | 53.8% | 94.3% |
-| `/en/team` | 171.1 KB | 53.8% | 88.6% |
+| `/en/` | 174.2 KB | 53.8% | 81.8% |
+| `/en/about` | 173.8 KB | 53.8% | 88.6% |
+| `/en/blog` | 173.7 KB | 53.8% | 85.2% |
+| `/en/careers` | 174.4 KB | 53.8% | 87.5% |
+| `/en/contact` | 174.0 KB | 53.8% | 98.9% |
+| `/en/faq` | 173.2 KB | 53.8% | 88.6% |
+| `/en/pricing` | 173.9 KB | 53.8% | 95.5% |
+| `/en/products` | 173.7 KB | 53.8% | 90.9% |
+| `/en/settings` | 175.7 KB | 53.8% | 94.3% |
+| `/en/team` | 173.3 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 172.1 KB | 46.2% | 83.5% |
-| `/fr/about` | 171.6 KB | 46.2% | 86.4% |
-| `/fr/blog` | 171.5 KB | 46.2% | 87.4% |
-| `/fr/careers` | 172.2 KB | 46.2% | 87.4% |
-| `/fr/contact` | 171.8 KB | 46.2% | 99.0% |
-| `/fr/faq` | 171.0 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 171.8 KB | 46.2% | 91.3% |
-| `/fr/products` | 171.6 KB | 46.2% | 90.3% |
-| `/fr/settings` | 173.5 KB | 46.2% | 94.2% |
-| `/fr/team` | 171.1 KB | 46.2% | 90.3% |
+| `/fr/` | 174.2 KB | 46.2% | 83.5% |
+| `/fr/about` | 173.8 KB | 46.2% | 86.4% |
+| `/fr/blog` | 173.7 KB | 46.2% | 87.4% |
+| `/fr/careers` | 174.4 KB | 46.2% | 87.4% |
+| `/fr/contact` | 174.0 KB | 46.2% | 99.0% |
+| `/fr/faq` | 173.2 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 173.9 KB | 46.2% | 91.3% |
+| `/fr/products` | 173.7 KB | 46.2% | 90.3% |
+| `/fr/settings` | 175.7 KB | 46.2% | 94.2% |
+| `/fr/team` | 173.3 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-fluent-vue-static/bundle/rollup-visualizer.html)
 
@@ -649,31 +649,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 68.2 KB | 51.3% | 0.0% |
-| `/en/about` | 78.2 KB | 54.0% | 61.5% |
-| `/en/blog` | 73.6 KB | 50.8% | 55.2% |
-| `/en/careers` | 74.4 KB | 52.4% | 59.3% |
-| `/en/contact` | 70.0 KB | 51.2% | 94.1% |
-| `/en/faq` | 76.2 KB | 50.8% | 61.5% |
-| `/en/pricing` | 71.4 KB | 55.8% | 80.0% |
-| `/en/products` | 72.3 KB | 52.7% | 66.7% |
-| `/en/settings` | 72.6 KB | 52.0% | 76.2% |
-| `/en/team` | 72.1 KB | 50.8% | 61.5% |
+| `/en/` | 70.4 KB | 51.3% | 0.0% |
+| `/en/about` | 80.4 KB | 54.0% | 61.5% |
+| `/en/blog` | 75.8 KB | 50.8% | 55.2% |
+| `/en/careers` | 76.5 KB | 52.4% | 59.3% |
+| `/en/contact` | 72.2 KB | 51.2% | 94.1% |
+| `/en/faq` | 78.3 KB | 50.8% | 61.5% |
+| `/en/pricing` | 73.6 KB | 55.8% | 80.0% |
+| `/en/products` | 74.5 KB | 52.7% | 66.7% |
+| `/en/settings` | 74.8 KB | 52.0% | 76.2% |
+| `/en/team` | 74.3 KB | 50.8% | 61.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 68.2 KB | 48.7% | 0.0% |
-| `/fr/about` | 78.2 KB | 46.0% | 54.8% |
-| `/fr/blog` | 73.6 KB | 49.2% | 56.7% |
-| `/fr/careers` | 74.4 KB | 47.6% | 56.7% |
-| `/fr/contact` | 70.0 KB | 48.8% | 94.4% |
-| `/fr/faq` | 76.2 KB | 49.2% | 63.0% |
-| `/fr/pricing` | 71.4 KB | 44.2% | 65.4% |
-| `/fr/products` | 72.3 KB | 47.3% | 63.0% |
-| `/fr/settings` | 72.6 KB | 48.0% | 73.9% |
-| `/fr/team` | 72.1 KB | 49.2% | 63.0% |
+| `/fr/` | 70.4 KB | 48.7% | 0.0% |
+| `/fr/about` | 80.4 KB | 46.0% | 54.8% |
+| `/fr/blog` | 75.8 KB | 49.2% | 56.7% |
+| `/fr/careers` | 76.5 KB | 47.6% | 56.7% |
+| `/fr/contact` | 72.2 KB | 48.8% | 94.4% |
+| `/fr/faq` | 78.3 KB | 49.2% | 63.0% |
+| `/fr/pricing` | 73.6 KB | 44.2% | 65.4% |
+| `/fr/products` | 74.5 KB | 47.3% | 63.0% |
+| `/fr/settings` | 74.8 KB | 48.0% | 73.9% |
+| `/fr/team` | 74.3 KB | 49.2% | 63.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-fluent-vue-scoped-static/bundle/rollup-visualizer.html)
 
@@ -686,31 +686,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 52.4 KB | 0.0% | 0.0% |
-| `/en/about` | 51.4 KB | 0.0% | 0.0% |
-| `/en/blog` | 50.9 KB | 0.0% | 0.0% |
-| `/en/careers` | 51.5 KB | 0.0% | 0.0% |
-| `/en/contact` | 50.8 KB | 0.0% | 0.0% |
-| `/en/faq` | 50.8 KB | 0.0% | 0.0% |
-| `/en/pricing` | 50.9 KB | 0.0% | 0.0% |
-| `/en/products` | 50.8 KB | 0.0% | 0.0% |
-| `/en/settings` | 52.3 KB | 0.0% | 0.0% |
-| `/en/team` | 50.5 KB | 0.0% | 0.0% |
+| `/en/` | 54.5 KB | 0.0% | 0.0% |
+| `/en/about` | 53.5 KB | 0.0% | 0.0% |
+| `/en/blog` | 53.0 KB | 0.0% | 0.0% |
+| `/en/careers` | 53.6 KB | 0.0% | 0.0% |
+| `/en/contact` | 52.9 KB | 0.0% | 0.0% |
+| `/en/faq` | 52.9 KB | 0.0% | 0.0% |
+| `/en/pricing` | 53.0 KB | 0.0% | 0.0% |
+| `/en/products` | 52.9 KB | 0.0% | 0.0% |
+| `/en/settings` | 54.4 KB | 0.0% | 0.0% |
+| `/en/team` | 52.6 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 52.6 KB | 0.0% | 0.0% |
-| `/fr/about` | 51.5 KB | 0.0% | 0.0% |
-| `/fr/blog` | 51.0 KB | 0.0% | 0.0% |
-| `/fr/careers` | 51.7 KB | 0.0% | 0.0% |
-| `/fr/contact` | 50.9 KB | 0.0% | 0.0% |
-| `/fr/faq` | 50.7 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 51.0 KB | 0.0% | 0.0% |
-| `/fr/products` | 50.9 KB | 0.0% | 0.0% |
-| `/fr/settings` | 52.5 KB | 0.0% | 0.0% |
-| `/fr/team` | 50.6 KB | 0.0% | 0.0% |
+| `/fr/` | 54.7 KB | 0.0% | 0.0% |
+| `/fr/about` | 53.6 KB | 0.0% | 0.0% |
+| `/fr/blog` | 53.1 KB | 0.0% | 0.0% |
+| `/fr/careers` | 53.8 KB | 0.0% | 0.0% |
+| `/fr/contact` | 53.0 KB | 0.0% | 0.0% |
+| `/fr/faq` | 52.8 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 53.1 KB | 0.0% | 0.0% |
+| `/fr/products` | 53.0 KB | 0.0% | 0.0% |
+| `/fr/settings` | 54.6 KB | 0.0% | 0.0% |
+| `/fr/team` | 52.7 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-fluent-vue-scoped-dynamic/bundle/rollup-visualizer.html)
 
@@ -722,14 +722,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 9.8.3 | 5.2 KB | 15.6 KB |
+| 9.10.0 | 5.3 KB | 15.8 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 120.6 KB | 50.0% | 90.0% | 75.1 KB | 2.5 ms | — | 13.7 ms | 5.8 ms |
-| Dynamic | ✅ | 120.6 KB | 50.0% | 90.0% | 75.1 KB | 2.5 ms | — | 15.4 ms | 6.6 ms |
-| Scoped Static | ↳ Static | 120.6 KB | 50.0% | 90.0% | 75.1 KB | 2.5 ms | — | 13.7 ms | 5.8 ms |
-| Scoped Dynamic | ↳ Dynamic | 120.6 KB | 50.0% | 90.0% | 75.1 KB | 2.5 ms | — | 15.4 ms | 6.6 ms |
+| Static | ✅ | 141.4 KB | 50.0% | 90.0% | 77.6 KB | 2.5 ms | — | 13.7 ms | 5.8 ms |
+| Dynamic | ✅ | 141.4 KB | 50.0% | 90.0% | 77.6 KB | 2.5 ms | — | 15.4 ms | 6.6 ms |
+| Scoped Static | ↳ Static | 141.4 KB | 50.0% | 90.0% | 77.6 KB | 2.5 ms | — | 13.7 ms | 5.8 ms |
+| Scoped Dynamic | ↳ Dynamic | 141.4 KB | 50.0% | 90.0% | 77.6 KB | 2.5 ms | — | 15.4 ms | 6.6 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -738,31 +738,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 120.9 KB | 53.7% | 82.6% |
-| `/en/about` | 120.3 KB | 53.7% | 88.4% |
-| `/en/blog` | 120.3 KB | 53.7% | 84.9% |
-| `/en/careers` | 120.9 KB | 53.7% | 87.2% |
-| `/en/contact` | 120.6 KB | 53.7% | 98.8% |
-| `/en/faq` | 120.2 KB | 53.7% | 88.4% |
-| `/en/pricing` | 120.6 KB | 53.7% | 95.3% |
-| `/en/products` | 120.3 KB | 53.7% | 90.7% |
-| `/en/settings` | 122.1 KB | 53.7% | 95.3% |
-| `/en/team` | 120.2 KB | 53.7% | 88.4% |
+| `/en/` | 141.6 KB | 53.7% | 82.6% |
+| `/en/about` | 141.0 KB | 53.7% | 88.4% |
+| `/en/blog` | 141.0 KB | 53.7% | 84.9% |
+| `/en/careers` | 141.6 KB | 53.7% | 87.2% |
+| `/en/contact` | 141.3 KB | 53.7% | 98.8% |
+| `/en/faq` | 140.9 KB | 53.7% | 88.4% |
+| `/en/pricing` | 141.3 KB | 53.7% | 95.3% |
+| `/en/products` | 141.0 KB | 53.7% | 90.7% |
+| `/en/settings` | 142.9 KB | 53.7% | 95.3% |
+| `/en/team` | 141.0 KB | 53.7% | 88.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 120.9 KB | 46.3% | 84.0% |
-| `/fr/about` | 120.3 KB | 46.3% | 86.0% |
-| `/fr/blog` | 120.3 KB | 46.3% | 87.0% |
-| `/fr/careers` | 120.9 KB | 46.3% | 88.0% |
-| `/fr/contact` | 120.6 KB | 46.3% | 99.0% |
-| `/fr/faq` | 120.2 KB | 46.3% | 90.0% |
-| `/fr/pricing` | 120.6 KB | 46.3% | 91.0% |
-| `/fr/products` | 120.3 KB | 46.3% | 90.0% |
-| `/fr/settings` | 122.1 KB | 46.3% | 95.0% |
-| `/fr/team` | 120.2 KB | 46.3% | 90.0% |
+| `/fr/` | 141.6 KB | 46.3% | 84.0% |
+| `/fr/about` | 141.0 KB | 46.3% | 86.0% |
+| `/fr/blog` | 141.0 KB | 46.3% | 87.0% |
+| `/fr/careers` | 141.6 KB | 46.3% | 88.0% |
+| `/fr/contact` | 141.3 KB | 46.3% | 99.0% |
+| `/fr/faq` | 140.9 KB | 46.3% | 90.0% |
+| `/fr/pricing` | 141.3 KB | 46.3% | 91.0% |
+| `/fr/products` | 141.0 KB | 46.3% | 90.0% |
+| `/fr/settings` | 142.9 KB | 46.3% | 95.0% |
+| `/fr/team` | 141.0 KB | 46.3% | 90.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-intlayer-static/bundle/rollup-visualizer.html)
 
@@ -795,31 +795,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 120.9 KB | 53.7% | 82.6% |
-| `/en/about` | 120.3 KB | 53.7% | 88.4% |
-| `/en/blog` | 120.3 KB | 53.7% | 84.9% |
-| `/en/careers` | 120.9 KB | 53.7% | 87.2% |
-| `/en/contact` | 120.6 KB | 53.7% | 98.8% |
-| `/en/faq` | 120.2 KB | 53.7% | 88.4% |
-| `/en/pricing` | 120.6 KB | 53.7% | 95.3% |
-| `/en/products` | 120.3 KB | 53.7% | 90.7% |
-| `/en/settings` | 122.1 KB | 53.7% | 95.3% |
-| `/en/team` | 120.2 KB | 53.7% | 88.4% |
+| `/en/` | 141.6 KB | 53.7% | 82.6% |
+| `/en/about` | 141.0 KB | 53.7% | 88.4% |
+| `/en/blog` | 141.0 KB | 53.7% | 84.9% |
+| `/en/careers` | 141.6 KB | 53.7% | 87.2% |
+| `/en/contact` | 141.3 KB | 53.7% | 98.8% |
+| `/en/faq` | 140.9 KB | 53.7% | 88.4% |
+| `/en/pricing` | 141.3 KB | 53.7% | 95.3% |
+| `/en/products` | 141.0 KB | 53.7% | 90.7% |
+| `/en/settings` | 142.9 KB | 53.7% | 95.3% |
+| `/en/team` | 141.0 KB | 53.7% | 88.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 120.9 KB | 46.3% | 84.0% |
-| `/fr/about` | 120.3 KB | 46.3% | 86.0% |
-| `/fr/blog` | 120.3 KB | 46.3% | 87.0% |
-| `/fr/careers` | 120.9 KB | 46.3% | 88.0% |
-| `/fr/contact` | 120.6 KB | 46.3% | 99.0% |
-| `/fr/faq` | 120.2 KB | 46.3% | 90.0% |
-| `/fr/pricing` | 120.6 KB | 46.3% | 91.0% |
-| `/fr/products` | 120.3 KB | 46.3% | 90.0% |
-| `/fr/settings` | 122.1 KB | 46.3% | 95.0% |
-| `/fr/team` | 120.2 KB | 46.3% | 90.0% |
+| `/fr/` | 141.6 KB | 46.3% | 84.0% |
+| `/fr/about` | 141.0 KB | 46.3% | 86.0% |
+| `/fr/blog` | 141.0 KB | 46.3% | 87.0% |
+| `/fr/careers` | 141.6 KB | 46.3% | 88.0% |
+| `/fr/contact` | 141.3 KB | 46.3% | 99.0% |
+| `/fr/faq` | 140.9 KB | 46.3% | 90.0% |
+| `/fr/pricing` | 141.3 KB | 46.3% | 91.0% |
+| `/fr/products` | 141.0 KB | 46.3% | 90.0% |
+| `/fr/settings` | 142.9 KB | 46.3% | 95.0% |
+| `/fr/team` | 141.0 KB | 46.3% | 90.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-intlayer-dynamic/bundle/rollup-visualizer.html)
 
@@ -852,31 +852,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 120.9 KB | 53.7% | 82.6% |
-| `/en/about` | 120.3 KB | 53.7% | 88.4% |
-| `/en/blog` | 120.3 KB | 53.7% | 84.9% |
-| `/en/careers` | 120.9 KB | 53.7% | 87.2% |
-| `/en/contact` | 120.6 KB | 53.7% | 98.8% |
-| `/en/faq` | 120.2 KB | 53.7% | 88.4% |
-| `/en/pricing` | 120.6 KB | 53.7% | 95.3% |
-| `/en/products` | 120.3 KB | 53.7% | 90.7% |
-| `/en/settings` | 122.1 KB | 53.7% | 95.3% |
-| `/en/team` | 120.2 KB | 53.7% | 88.4% |
+| `/en/` | 141.6 KB | 53.7% | 82.6% |
+| `/en/about` | 141.0 KB | 53.7% | 88.4% |
+| `/en/blog` | 141.0 KB | 53.7% | 84.9% |
+| `/en/careers` | 141.6 KB | 53.7% | 87.2% |
+| `/en/contact` | 141.3 KB | 53.7% | 98.8% |
+| `/en/faq` | 140.9 KB | 53.7% | 88.4% |
+| `/en/pricing` | 141.3 KB | 53.7% | 95.3% |
+| `/en/products` | 141.0 KB | 53.7% | 90.7% |
+| `/en/settings` | 142.9 KB | 53.7% | 95.3% |
+| `/en/team` | 141.0 KB | 53.7% | 88.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 120.9 KB | 46.3% | 84.0% |
-| `/fr/about` | 120.3 KB | 46.3% | 86.0% |
-| `/fr/blog` | 120.3 KB | 46.3% | 87.0% |
-| `/fr/careers` | 120.9 KB | 46.3% | 88.0% |
-| `/fr/contact` | 120.6 KB | 46.3% | 99.0% |
-| `/fr/faq` | 120.2 KB | 46.3% | 90.0% |
-| `/fr/pricing` | 120.6 KB | 46.3% | 91.0% |
-| `/fr/products` | 120.3 KB | 46.3% | 90.0% |
-| `/fr/settings` | 122.1 KB | 46.3% | 95.0% |
-| `/fr/team` | 120.2 KB | 46.3% | 90.0% |
+| `/fr/` | 141.6 KB | 46.3% | 84.0% |
+| `/fr/about` | 141.0 KB | 46.3% | 86.0% |
+| `/fr/blog` | 141.0 KB | 46.3% | 87.0% |
+| `/fr/careers` | 141.6 KB | 46.3% | 88.0% |
+| `/fr/contact` | 141.3 KB | 46.3% | 99.0% |
+| `/fr/faq` | 140.9 KB | 46.3% | 90.0% |
+| `/fr/pricing` | 141.3 KB | 46.3% | 91.0% |
+| `/fr/products` | 141.0 KB | 46.3% | 90.0% |
+| `/fr/settings` | 142.9 KB | 46.3% | 95.0% |
+| `/fr/team` | 141.0 KB | 46.3% | 90.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-intlayer-static/bundle/rollup-visualizer.html)
 
@@ -909,31 +909,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 120.9 KB | 53.7% | 82.6% |
-| `/en/about` | 120.3 KB | 53.7% | 88.4% |
-| `/en/blog` | 120.3 KB | 53.7% | 84.9% |
-| `/en/careers` | 120.9 KB | 53.7% | 87.2% |
-| `/en/contact` | 120.6 KB | 53.7% | 98.8% |
-| `/en/faq` | 120.2 KB | 53.7% | 88.4% |
-| `/en/pricing` | 120.6 KB | 53.7% | 95.3% |
-| `/en/products` | 120.3 KB | 53.7% | 90.7% |
-| `/en/settings` | 122.1 KB | 53.7% | 95.3% |
-| `/en/team` | 120.2 KB | 53.7% | 88.4% |
+| `/en/` | 141.6 KB | 53.7% | 82.6% |
+| `/en/about` | 141.0 KB | 53.7% | 88.4% |
+| `/en/blog` | 141.0 KB | 53.7% | 84.9% |
+| `/en/careers` | 141.6 KB | 53.7% | 87.2% |
+| `/en/contact` | 141.3 KB | 53.7% | 98.8% |
+| `/en/faq` | 140.9 KB | 53.7% | 88.4% |
+| `/en/pricing` | 141.3 KB | 53.7% | 95.3% |
+| `/en/products` | 141.0 KB | 53.7% | 90.7% |
+| `/en/settings` | 142.9 KB | 53.7% | 95.3% |
+| `/en/team` | 141.0 KB | 53.7% | 88.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 120.9 KB | 46.3% | 84.0% |
-| `/fr/about` | 120.3 KB | 46.3% | 86.0% |
-| `/fr/blog` | 120.3 KB | 46.3% | 87.0% |
-| `/fr/careers` | 120.9 KB | 46.3% | 88.0% |
-| `/fr/contact` | 120.6 KB | 46.3% | 99.0% |
-| `/fr/faq` | 120.2 KB | 46.3% | 90.0% |
-| `/fr/pricing` | 120.6 KB | 46.3% | 91.0% |
-| `/fr/products` | 120.3 KB | 46.3% | 90.0% |
-| `/fr/settings` | 122.1 KB | 46.3% | 95.0% |
-| `/fr/team` | 120.2 KB | 46.3% | 90.0% |
+| `/fr/` | 141.6 KB | 46.3% | 84.0% |
+| `/fr/about` | 141.0 KB | 46.3% | 86.0% |
+| `/fr/blog` | 141.0 KB | 46.3% | 87.0% |
+| `/fr/careers` | 141.6 KB | 46.3% | 88.0% |
+| `/fr/contact` | 141.3 KB | 46.3% | 99.0% |
+| `/fr/faq` | 140.9 KB | 46.3% | 90.0% |
+| `/fr/pricing` | 141.3 KB | 46.3% | 91.0% |
+| `/fr/products` | 141.0 KB | 46.3% | 90.0% |
+| `/fr/settings` | 142.9 KB | 46.3% | 95.0% |
+| `/fr/team` | 141.0 KB | 46.3% | 90.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-intlayer-dynamic/bundle/rollup-visualizer.html)
 
@@ -965,14 +965,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 2.25.1 | 72.6 KB | 249.5 KB |
+| 3.5.0 | 59.2 KB | 201.7 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | 🔶 | 120.7 KB | 50.0% | 90.0% | 72.5 KB | — | — | — | — |
-| Dynamic | ↳ Static | 120.7 KB | 50.0% | 90.0% | 72.5 KB | — | — | — | — |
-| Scoped Static | ↳ Static | 120.7 KB | 50.0% | 90.0% | 72.5 KB | — | — | — | — |
-| Scoped Dynamic | ↳ Static | 120.7 KB | 50.0% | 90.0% | 72.5 KB | — | — | — | — |
+| Static | 🔶 | 108.5 KB | 50.0% | 90.0% | 59.6 KB | — | — | — | — |
+| Dynamic | ↳ Static | 108.5 KB | 50.0% | 90.0% | 59.6 KB | — | — | — | — |
+| Scoped Static | ↳ Static | 108.5 KB | 50.0% | 90.0% | 59.6 KB | — | — | — | — |
+| Scoped Dynamic | ↳ Static | 108.5 KB | 50.0% | 90.0% | 59.6 KB | — | — | — | — |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -981,31 +981,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 120.9 KB | 53.8% | 81.8% |
-| `/en/about` | 120.4 KB | 53.8% | 88.6% |
-| `/en/blog` | 120.4 KB | 53.8% | 85.2% |
-| `/en/careers` | 120.9 KB | 53.8% | 87.5% |
-| `/en/contact` | 120.7 KB | 53.8% | 98.9% |
-| `/en/faq` | 120.2 KB | 53.8% | 88.6% |
-| `/en/pricing` | 120.6 KB | 53.8% | 95.5% |
-| `/en/products` | 120.4 KB | 53.8% | 90.9% |
-| `/en/settings` | 122.0 KB | 53.8% | 94.3% |
-| `/en/team` | 120.3 KB | 53.8% | 88.6% |
+| `/en/` | 108.6 KB | 53.8% | 81.8% |
+| `/en/about` | 108.1 KB | 53.8% | 88.6% |
+| `/en/blog` | 108.2 KB | 53.8% | 85.2% |
+| `/en/careers` | 108.7 KB | 53.8% | 87.5% |
+| `/en/contact` | 108.4 KB | 53.8% | 98.9% |
+| `/en/faq` | 108.0 KB | 53.8% | 88.6% |
+| `/en/pricing` | 108.4 KB | 53.8% | 95.5% |
+| `/en/products` | 108.2 KB | 53.8% | 90.9% |
+| `/en/settings` | 109.8 KB | 53.8% | 94.3% |
+| `/en/team` | 108.1 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 120.9 KB | 46.2% | 83.5% |
-| `/fr/about` | 120.4 KB | 46.2% | 86.4% |
-| `/fr/blog` | 120.4 KB | 46.2% | 87.4% |
-| `/fr/careers` | 120.9 KB | 46.2% | 87.4% |
-| `/fr/contact` | 120.7 KB | 46.2% | 99.0% |
-| `/fr/faq` | 120.2 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 120.6 KB | 46.2% | 91.3% |
-| `/fr/products` | 120.4 KB | 46.2% | 90.3% |
-| `/fr/settings` | 122.0 KB | 46.2% | 94.2% |
-| `/fr/team` | 120.3 KB | 46.2% | 90.3% |
+| `/fr/` | 108.6 KB | 46.2% | 83.5% |
+| `/fr/about` | 108.1 KB | 46.2% | 86.4% |
+| `/fr/blog` | 108.2 KB | 46.2% | 87.4% |
+| `/fr/careers` | 108.7 KB | 46.2% | 87.4% |
+| `/fr/contact` | 108.4 KB | 46.2% | 99.0% |
+| `/fr/faq` | 108.0 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 108.4 KB | 46.2% | 91.3% |
+| `/fr/products` | 108.2 KB | 46.2% | 90.3% |
+| `/fr/settings` | 109.8 KB | 46.2% | 94.2% |
+| `/fr/team` | 108.1 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-paraglide-js-static/bundle/rollup-visualizer.html)
 
@@ -1018,31 +1018,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 120.9 KB | 53.8% | 81.8% |
-| `/en/about` | 120.4 KB | 53.8% | 88.6% |
-| `/en/blog` | 120.4 KB | 53.8% | 85.2% |
-| `/en/careers` | 120.9 KB | 53.8% | 87.5% |
-| `/en/contact` | 120.7 KB | 53.8% | 98.9% |
-| `/en/faq` | 120.2 KB | 53.8% | 88.6% |
-| `/en/pricing` | 120.6 KB | 53.8% | 95.5% |
-| `/en/products` | 120.4 KB | 53.8% | 90.9% |
-| `/en/settings` | 122.0 KB | 53.8% | 94.3% |
-| `/en/team` | 120.3 KB | 53.8% | 88.6% |
+| `/en/` | 108.6 KB | 53.8% | 81.8% |
+| `/en/about` | 108.1 KB | 53.8% | 88.6% |
+| `/en/blog` | 108.2 KB | 53.8% | 85.2% |
+| `/en/careers` | 108.7 KB | 53.8% | 87.5% |
+| `/en/contact` | 108.4 KB | 53.8% | 98.9% |
+| `/en/faq` | 108.0 KB | 53.8% | 88.6% |
+| `/en/pricing` | 108.4 KB | 53.8% | 95.5% |
+| `/en/products` | 108.2 KB | 53.8% | 90.9% |
+| `/en/settings` | 109.8 KB | 53.8% | 94.3% |
+| `/en/team` | 108.1 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 120.9 KB | 46.2% | 83.5% |
-| `/fr/about` | 120.4 KB | 46.2% | 86.4% |
-| `/fr/blog` | 120.4 KB | 46.2% | 87.4% |
-| `/fr/careers` | 120.9 KB | 46.2% | 87.4% |
-| `/fr/contact` | 120.7 KB | 46.2% | 99.0% |
-| `/fr/faq` | 120.2 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 120.6 KB | 46.2% | 91.3% |
-| `/fr/products` | 120.4 KB | 46.2% | 90.3% |
-| `/fr/settings` | 122.0 KB | 46.2% | 94.2% |
-| `/fr/team` | 120.3 KB | 46.2% | 90.3% |
+| `/fr/` | 108.6 KB | 46.2% | 83.5% |
+| `/fr/about` | 108.1 KB | 46.2% | 86.4% |
+| `/fr/blog` | 108.2 KB | 46.2% | 87.4% |
+| `/fr/careers` | 108.7 KB | 46.2% | 87.4% |
+| `/fr/contact` | 108.4 KB | 46.2% | 99.0% |
+| `/fr/faq` | 108.0 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 108.4 KB | 46.2% | 91.3% |
+| `/fr/products` | 108.2 KB | 46.2% | 90.3% |
+| `/fr/settings` | 109.8 KB | 46.2% | 94.2% |
+| `/fr/team` | 108.1 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-paraglide-js-static/bundle/rollup-visualizer.html)
 
@@ -1055,31 +1055,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 120.9 KB | 53.8% | 81.8% |
-| `/en/about` | 120.4 KB | 53.8% | 88.6% |
-| `/en/blog` | 120.4 KB | 53.8% | 85.2% |
-| `/en/careers` | 120.9 KB | 53.8% | 87.5% |
-| `/en/contact` | 120.7 KB | 53.8% | 98.9% |
-| `/en/faq` | 120.2 KB | 53.8% | 88.6% |
-| `/en/pricing` | 120.6 KB | 53.8% | 95.5% |
-| `/en/products` | 120.4 KB | 53.8% | 90.9% |
-| `/en/settings` | 122.0 KB | 53.8% | 94.3% |
-| `/en/team` | 120.3 KB | 53.8% | 88.6% |
+| `/en/` | 108.6 KB | 53.8% | 81.8% |
+| `/en/about` | 108.1 KB | 53.8% | 88.6% |
+| `/en/blog` | 108.2 KB | 53.8% | 85.2% |
+| `/en/careers` | 108.7 KB | 53.8% | 87.5% |
+| `/en/contact` | 108.4 KB | 53.8% | 98.9% |
+| `/en/faq` | 108.0 KB | 53.8% | 88.6% |
+| `/en/pricing` | 108.4 KB | 53.8% | 95.5% |
+| `/en/products` | 108.2 KB | 53.8% | 90.9% |
+| `/en/settings` | 109.8 KB | 53.8% | 94.3% |
+| `/en/team` | 108.1 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 120.9 KB | 46.2% | 83.5% |
-| `/fr/about` | 120.4 KB | 46.2% | 86.4% |
-| `/fr/blog` | 120.4 KB | 46.2% | 87.4% |
-| `/fr/careers` | 120.9 KB | 46.2% | 87.4% |
-| `/fr/contact` | 120.7 KB | 46.2% | 99.0% |
-| `/fr/faq` | 120.2 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 120.6 KB | 46.2% | 91.3% |
-| `/fr/products` | 120.4 KB | 46.2% | 90.3% |
-| `/fr/settings` | 122.0 KB | 46.2% | 94.2% |
-| `/fr/team` | 120.3 KB | 46.2% | 90.3% |
+| `/fr/` | 108.6 KB | 46.2% | 83.5% |
+| `/fr/about` | 108.1 KB | 46.2% | 86.4% |
+| `/fr/blog` | 108.2 KB | 46.2% | 87.4% |
+| `/fr/careers` | 108.7 KB | 46.2% | 87.4% |
+| `/fr/contact` | 108.4 KB | 46.2% | 99.0% |
+| `/fr/faq` | 108.0 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 108.4 KB | 46.2% | 91.3% |
+| `/fr/products` | 108.2 KB | 46.2% | 90.3% |
+| `/fr/settings` | 109.8 KB | 46.2% | 94.2% |
+| `/fr/team` | 108.1 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-paraglide-js-static/bundle/rollup-visualizer.html)
 
@@ -1092,31 +1092,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 120.9 KB | 53.8% | 81.8% |
-| `/en/about` | 120.4 KB | 53.8% | 88.6% |
-| `/en/blog` | 120.4 KB | 53.8% | 85.2% |
-| `/en/careers` | 120.9 KB | 53.8% | 87.5% |
-| `/en/contact` | 120.7 KB | 53.8% | 98.9% |
-| `/en/faq` | 120.2 KB | 53.8% | 88.6% |
-| `/en/pricing` | 120.6 KB | 53.8% | 95.5% |
-| `/en/products` | 120.4 KB | 53.8% | 90.9% |
-| `/en/settings` | 122.0 KB | 53.8% | 94.3% |
-| `/en/team` | 120.3 KB | 53.8% | 88.6% |
+| `/en/` | 108.6 KB | 53.8% | 81.8% |
+| `/en/about` | 108.1 KB | 53.8% | 88.6% |
+| `/en/blog` | 108.2 KB | 53.8% | 85.2% |
+| `/en/careers` | 108.7 KB | 53.8% | 87.5% |
+| `/en/contact` | 108.4 KB | 53.8% | 98.9% |
+| `/en/faq` | 108.0 KB | 53.8% | 88.6% |
+| `/en/pricing` | 108.4 KB | 53.8% | 95.5% |
+| `/en/products` | 108.2 KB | 53.8% | 90.9% |
+| `/en/settings` | 109.8 KB | 53.8% | 94.3% |
+| `/en/team` | 108.1 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 120.9 KB | 46.2% | 83.5% |
-| `/fr/about` | 120.4 KB | 46.2% | 86.4% |
-| `/fr/blog` | 120.4 KB | 46.2% | 87.4% |
-| `/fr/careers` | 120.9 KB | 46.2% | 87.4% |
-| `/fr/contact` | 120.7 KB | 46.2% | 99.0% |
-| `/fr/faq` | 120.2 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 120.6 KB | 46.2% | 91.3% |
-| `/fr/products` | 120.4 KB | 46.2% | 90.3% |
-| `/fr/settings` | 122.0 KB | 46.2% | 94.2% |
-| `/fr/team` | 120.3 KB | 46.2% | 90.3% |
+| `/fr/` | 108.6 KB | 46.2% | 83.5% |
+| `/fr/about` | 108.1 KB | 46.2% | 86.4% |
+| `/fr/blog` | 108.2 KB | 46.2% | 87.4% |
+| `/fr/careers` | 108.7 KB | 46.2% | 87.4% |
+| `/fr/contact` | 108.4 KB | 46.2% | 99.0% |
+| `/fr/faq` | 108.0 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 108.4 KB | 46.2% | 91.3% |
+| `/fr/products` | 108.2 KB | 46.2% | 90.3% |
+| `/fr/settings` | 109.8 KB | 46.2% | 94.2% |
+| `/fr/team` | 108.1 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-paraglide-js-static/bundle/rollup-visualizer.html)
 
@@ -1128,14 +1128,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 7.2.0 | 13.8 KB | 43.9 KB |
+| 7.4.0 | 13.7 KB | 43.7 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 112.9 KB | 50.0% | 90.0% | 76.1 KB | 1.6 ms | — | 18.7 ms | 9.2 ms |
-| Dynamic | ✅ | 58.8 KB | 0.0% | 90.0% | 21.2 KB | 1.7 ms | — | 11.3 ms | 10.8 ms |
-| Scoped Static | ↳ Static | 112.9 KB | 50.0% | 90.0% | 76.1 KB | 1.6 ms | — | 18.7 ms | 9.2 ms |
-| Scoped Dynamic | ↳ Dynamic | 58.8 KB | 0.0% | 90.0% | 21.2 KB | 1.7 ms | — | 11.3 ms | 10.8 ms |
+| Static | ✅ | 115.1 KB | 50.0% | 90.0% | 76.0 KB | 1.6 ms | — | 18.7 ms | 9.2 ms |
+| Dynamic | ✅ | 60.8 KB | 0.0% | 90.0% | 21.1 KB | 1.7 ms | — | 11.3 ms | 10.8 ms |
+| Scoped Static | ↳ Static | 115.1 KB | 50.0% | 90.0% | 76.0 KB | 1.6 ms | — | 18.7 ms | 9.2 ms |
+| Scoped Dynamic | ↳ Dynamic | 60.8 KB | 0.0% | 90.0% | 21.1 KB | 1.7 ms | — | 11.3 ms | 10.8 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -1144,31 +1144,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 113.1 KB | 53.8% | 81.8% |
-| `/en/about` | 112.6 KB | 53.8% | 88.6% |
-| `/en/blog` | 112.5 KB | 53.8% | 85.2% |
-| `/en/careers` | 113.1 KB | 53.8% | 87.5% |
-| `/en/contact` | 112.8 KB | 53.8% | 98.9% |
-| `/en/faq` | 112.4 KB | 53.8% | 88.6% |
-| `/en/pricing` | 112.8 KB | 53.8% | 95.5% |
-| `/en/products` | 112.5 KB | 53.8% | 90.9% |
-| `/en/settings` | 114.2 KB | 53.8% | 94.3% |
-| `/en/team` | 112.4 KB | 53.8% | 88.6% |
+| `/en/` | 115.3 KB | 53.8% | 81.8% |
+| `/en/about` | 114.9 KB | 53.8% | 88.6% |
+| `/en/blog` | 114.8 KB | 53.8% | 85.2% |
+| `/en/careers` | 115.4 KB | 53.8% | 87.5% |
+| `/en/contact` | 115.1 KB | 53.8% | 98.9% |
+| `/en/faq` | 114.7 KB | 53.8% | 88.6% |
+| `/en/pricing` | 115.1 KB | 53.8% | 95.5% |
+| `/en/products` | 114.8 KB | 53.8% | 90.9% |
+| `/en/settings` | 116.5 KB | 53.8% | 94.3% |
+| `/en/team` | 114.7 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 113.1 KB | 46.2% | 83.5% |
-| `/fr/about` | 112.6 KB | 46.2% | 86.4% |
-| `/fr/blog` | 112.5 KB | 46.2% | 87.4% |
-| `/fr/careers` | 113.1 KB | 46.2% | 87.4% |
-| `/fr/contact` | 112.8 KB | 46.2% | 99.0% |
-| `/fr/faq` | 112.4 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 112.8 KB | 46.2% | 91.3% |
-| `/fr/products` | 112.5 KB | 46.2% | 90.3% |
-| `/fr/settings` | 114.2 KB | 46.2% | 94.2% |
-| `/fr/team` | 112.4 KB | 46.2% | 90.3% |
+| `/fr/` | 115.3 KB | 46.2% | 83.5% |
+| `/fr/about` | 114.9 KB | 46.2% | 86.4% |
+| `/fr/blog` | 114.8 KB | 46.2% | 87.4% |
+| `/fr/careers` | 115.4 KB | 46.2% | 87.4% |
+| `/fr/contact` | 115.1 KB | 46.2% | 99.0% |
+| `/fr/faq` | 114.7 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 115.1 KB | 46.2% | 91.3% |
+| `/fr/products` | 114.8 KB | 46.2% | 90.3% |
+| `/fr/settings` | 116.5 KB | 46.2% | 94.2% |
+| `/fr/team` | 114.7 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-tolgee-static/bundle/rollup-visualizer.html)
 
@@ -1201,31 +1201,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 59.0 KB | 0.0% | 81.8% |
-| `/en/about` | 58.6 KB | 0.0% | 88.6% |
-| `/en/blog` | 58.5 KB | 0.0% | 85.2% |
-| `/en/careers` | 59.1 KB | 0.0% | 87.5% |
-| `/en/contact` | 58.8 KB | 0.0% | 98.9% |
-| `/en/faq` | 58.3 KB | 0.0% | 88.6% |
-| `/en/pricing` | 58.7 KB | 0.0% | 95.5% |
-| `/en/products` | 58.4 KB | 0.0% | 90.9% |
-| `/en/settings` | 60.2 KB | 0.0% | 94.3% |
-| `/en/team` | 58.4 KB | 0.0% | 88.6% |
+| `/en/` | 61.1 KB | 0.0% | 81.8% |
+| `/en/about` | 60.6 KB | 0.0% | 88.6% |
+| `/en/blog` | 60.5 KB | 0.0% | 85.2% |
+| `/en/careers` | 61.1 KB | 0.0% | 87.5% |
+| `/en/contact` | 60.8 KB | 0.0% | 98.9% |
+| `/en/faq` | 60.4 KB | 0.0% | 88.6% |
+| `/en/pricing` | 60.8 KB | 0.0% | 95.5% |
+| `/en/products` | 60.5 KB | 0.0% | 90.9% |
+| `/en/settings` | 62.2 KB | 0.0% | 94.3% |
+| `/en/team` | 60.5 KB | 0.0% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 59.0 KB | 0.0% | 83.5% |
-| `/fr/about` | 58.5 KB | 0.0% | 86.4% |
-| `/fr/blog` | 58.4 KB | 0.0% | 87.4% |
-| `/fr/careers` | 59.0 KB | 0.0% | 87.4% |
-| `/fr/contact` | 58.7 KB | 0.0% | 99.0% |
-| `/fr/faq` | 58.3 KB | 0.0% | 90.3% |
-| `/fr/pricing` | 58.7 KB | 0.0% | 91.3% |
-| `/fr/products` | 58.4 KB | 0.0% | 90.3% |
-| `/fr/settings` | 60.1 KB | 0.0% | 94.2% |
-| `/fr/team` | 58.3 KB | 0.0% | 90.3% |
+| `/fr/` | 61.0 KB | 0.0% | 83.5% |
+| `/fr/about` | 60.6 KB | 0.0% | 86.4% |
+| `/fr/blog` | 60.5 KB | 0.0% | 87.4% |
+| `/fr/careers` | 61.1 KB | 0.0% | 87.4% |
+| `/fr/contact` | 60.8 KB | 0.0% | 99.0% |
+| `/fr/faq` | 60.3 KB | 0.0% | 90.3% |
+| `/fr/pricing` | 60.7 KB | 0.0% | 91.3% |
+| `/fr/products` | 60.5 KB | 0.0% | 90.3% |
+| `/fr/settings` | 62.2 KB | 0.0% | 94.2% |
+| `/fr/team` | 60.4 KB | 0.0% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-tolgee-dynamic/bundle/rollup-visualizer.html)
 
@@ -1258,31 +1258,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 113.1 KB | 53.8% | 81.8% |
-| `/en/about` | 112.6 KB | 53.8% | 88.6% |
-| `/en/blog` | 112.5 KB | 53.8% | 85.2% |
-| `/en/careers` | 113.1 KB | 53.8% | 87.5% |
-| `/en/contact` | 112.8 KB | 53.8% | 98.9% |
-| `/en/faq` | 112.4 KB | 53.8% | 88.6% |
-| `/en/pricing` | 112.8 KB | 53.8% | 95.5% |
-| `/en/products` | 112.5 KB | 53.8% | 90.9% |
-| `/en/settings` | 114.2 KB | 53.8% | 94.3% |
-| `/en/team` | 112.4 KB | 53.8% | 88.6% |
+| `/en/` | 115.3 KB | 53.8% | 81.8% |
+| `/en/about` | 114.9 KB | 53.8% | 88.6% |
+| `/en/blog` | 114.8 KB | 53.8% | 85.2% |
+| `/en/careers` | 115.4 KB | 53.8% | 87.5% |
+| `/en/contact` | 115.1 KB | 53.8% | 98.9% |
+| `/en/faq` | 114.7 KB | 53.8% | 88.6% |
+| `/en/pricing` | 115.1 KB | 53.8% | 95.5% |
+| `/en/products` | 114.8 KB | 53.8% | 90.9% |
+| `/en/settings` | 116.5 KB | 53.8% | 94.3% |
+| `/en/team` | 114.7 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 113.1 KB | 46.2% | 83.5% |
-| `/fr/about` | 112.6 KB | 46.2% | 86.4% |
-| `/fr/blog` | 112.5 KB | 46.2% | 87.4% |
-| `/fr/careers` | 113.1 KB | 46.2% | 87.4% |
-| `/fr/contact` | 112.8 KB | 46.2% | 99.0% |
-| `/fr/faq` | 112.4 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 112.8 KB | 46.2% | 91.3% |
-| `/fr/products` | 112.5 KB | 46.2% | 90.3% |
-| `/fr/settings` | 114.2 KB | 46.2% | 94.2% |
-| `/fr/team` | 112.4 KB | 46.2% | 90.3% |
+| `/fr/` | 115.3 KB | 46.2% | 83.5% |
+| `/fr/about` | 114.9 KB | 46.2% | 86.4% |
+| `/fr/blog` | 114.8 KB | 46.2% | 87.4% |
+| `/fr/careers` | 115.4 KB | 46.2% | 87.4% |
+| `/fr/contact` | 115.1 KB | 46.2% | 99.0% |
+| `/fr/faq` | 114.7 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 115.1 KB | 46.2% | 91.3% |
+| `/fr/products` | 114.8 KB | 46.2% | 90.3% |
+| `/fr/settings` | 116.5 KB | 46.2% | 94.2% |
+| `/fr/team` | 114.7 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-tolgee-static/bundle/rollup-visualizer.html)
 
@@ -1315,31 +1315,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 59.0 KB | 0.0% | 81.8% |
-| `/en/about` | 58.6 KB | 0.0% | 88.6% |
-| `/en/blog` | 58.5 KB | 0.0% | 85.2% |
-| `/en/careers` | 59.1 KB | 0.0% | 87.5% |
-| `/en/contact` | 58.8 KB | 0.0% | 98.9% |
-| `/en/faq` | 58.3 KB | 0.0% | 88.6% |
-| `/en/pricing` | 58.7 KB | 0.0% | 95.5% |
-| `/en/products` | 58.4 KB | 0.0% | 90.9% |
-| `/en/settings` | 60.2 KB | 0.0% | 94.3% |
-| `/en/team` | 58.4 KB | 0.0% | 88.6% |
+| `/en/` | 61.1 KB | 0.0% | 81.8% |
+| `/en/about` | 60.6 KB | 0.0% | 88.6% |
+| `/en/blog` | 60.5 KB | 0.0% | 85.2% |
+| `/en/careers` | 61.1 KB | 0.0% | 87.5% |
+| `/en/contact` | 60.8 KB | 0.0% | 98.9% |
+| `/en/faq` | 60.4 KB | 0.0% | 88.6% |
+| `/en/pricing` | 60.8 KB | 0.0% | 95.5% |
+| `/en/products` | 60.5 KB | 0.0% | 90.9% |
+| `/en/settings` | 62.2 KB | 0.0% | 94.3% |
+| `/en/team` | 60.5 KB | 0.0% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 59.0 KB | 0.0% | 83.5% |
-| `/fr/about` | 58.5 KB | 0.0% | 86.4% |
-| `/fr/blog` | 58.4 KB | 0.0% | 87.4% |
-| `/fr/careers` | 59.0 KB | 0.0% | 87.4% |
-| `/fr/contact` | 58.7 KB | 0.0% | 99.0% |
-| `/fr/faq` | 58.3 KB | 0.0% | 90.3% |
-| `/fr/pricing` | 58.7 KB | 0.0% | 91.3% |
-| `/fr/products` | 58.4 KB | 0.0% | 90.3% |
-| `/fr/settings` | 60.1 KB | 0.0% | 94.2% |
-| `/fr/team` | 58.3 KB | 0.0% | 90.3% |
+| `/fr/` | 61.0 KB | 0.0% | 83.5% |
+| `/fr/about` | 60.6 KB | 0.0% | 86.4% |
+| `/fr/blog` | 60.5 KB | 0.0% | 87.4% |
+| `/fr/careers` | 61.1 KB | 0.0% | 87.4% |
+| `/fr/contact` | 60.8 KB | 0.0% | 99.0% |
+| `/fr/faq` | 60.3 KB | 0.0% | 90.3% |
+| `/fr/pricing` | 60.7 KB | 0.0% | 91.3% |
+| `/fr/products` | 60.5 KB | 0.0% | 90.3% |
+| `/fr/settings` | 62.2 KB | 0.0% | 94.2% |
+| `/fr/team` | 60.4 KB | 0.0% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-tolgee-dynamic/bundle/rollup-visualizer.html)
 
@@ -1371,14 +1371,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 11.4.0 | 24.1 KB | 82.5 KB |
+| 11.4.25 | 27.3 KB | 90.8 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 134.9 KB | 50.0% | 90.0% | 104.8 KB | 2.5 ms | — | 12.1 ms | 5.3 ms |
-| Dynamic | 🔶 | 78.8 KB | 0.0% | 90.0% | 24.6 KB | — | — | — | — |
-| Scoped Static | 🔶 | 99.3 KB | 50.0% | 60.3% | 30.3 KB | — | — | — | — |
-| Scoped Dynamic | 🔶 | 76.0 KB | 0.0% | 0.0% | 24.6 KB | — | — | — | — |
+| Static | ✅ | 123.8 KB | 50.0% | 90.0% | 107.8 KB | 2.5 ms | — | 12.1 ms | 5.3 ms |
+| Dynamic | 🔶 | 67.9 KB | 0.0% | 90.0% | 27.9 KB | — | — | — | — |
+| Scoped Static | 🔶 | 88.9 KB | 50.0% | 60.3% | 33.7 KB | — | — | — | — |
+| Scoped Dynamic | 🔶 | 65.3 KB | 0.0% | 0.0% | 27.9 KB | — | — | — | — |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -1387,31 +1387,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 135.1 KB | 53.8% | 81.8% |
-| `/en/about` | 134.7 KB | 53.8% | 88.6% |
-| `/en/blog` | 134.6 KB | 53.8% | 85.2% |
-| `/en/careers` | 135.2 KB | 53.8% | 87.5% |
-| `/en/contact` | 134.9 KB | 53.8% | 98.9% |
-| `/en/faq` | 134.4 KB | 53.8% | 88.6% |
-| `/en/pricing` | 134.8 KB | 53.8% | 95.5% |
-| `/en/products` | 134.6 KB | 53.8% | 90.9% |
-| `/en/settings` | 136.3 KB | 53.8% | 94.3% |
-| `/en/team` | 134.5 KB | 53.8% | 88.6% |
+| `/en/` | 124.0 KB | 53.8% | 81.8% |
+| `/en/about` | 123.6 KB | 53.8% | 88.6% |
+| `/en/blog` | 123.5 KB | 53.8% | 85.2% |
+| `/en/careers` | 124.1 KB | 53.8% | 87.5% |
+| `/en/contact` | 123.8 KB | 53.8% | 98.9% |
+| `/en/faq` | 123.4 KB | 53.8% | 88.6% |
+| `/en/pricing` | 123.8 KB | 53.8% | 95.5% |
+| `/en/products` | 123.5 KB | 53.8% | 90.9% |
+| `/en/settings` | 125.2 KB | 53.8% | 94.3% |
+| `/en/team` | 123.4 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 135.1 KB | 46.2% | 83.5% |
-| `/fr/about` | 134.7 KB | 46.2% | 86.4% |
-| `/fr/blog` | 134.6 KB | 46.2% | 87.4% |
-| `/fr/careers` | 135.2 KB | 46.2% | 87.4% |
-| `/fr/contact` | 134.9 KB | 46.2% | 99.0% |
-| `/fr/faq` | 134.4 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 134.8 KB | 46.2% | 91.3% |
-| `/fr/products` | 134.6 KB | 46.2% | 90.3% |
-| `/fr/settings` | 136.3 KB | 46.2% | 94.2% |
-| `/fr/team` | 134.5 KB | 46.2% | 90.3% |
+| `/fr/` | 124.0 KB | 46.2% | 83.5% |
+| `/fr/about` | 123.6 KB | 46.2% | 86.4% |
+| `/fr/blog` | 123.5 KB | 46.2% | 87.4% |
+| `/fr/careers` | 124.1 KB | 46.2% | 87.4% |
+| `/fr/contact` | 123.8 KB | 46.2% | 99.0% |
+| `/fr/faq` | 123.4 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 123.8 KB | 46.2% | 91.3% |
+| `/fr/products` | 123.5 KB | 46.2% | 90.3% |
+| `/fr/settings` | 125.2 KB | 46.2% | 94.2% |
+| `/fr/team` | 123.4 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-i18n-static/bundle/rollup-visualizer.html)
 
@@ -1444,31 +1444,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 79.1 KB | 0.0% | 81.8% |
-| `/en/about` | 78.6 KB | 0.0% | 88.6% |
-| `/en/blog` | 78.5 KB | 0.0% | 85.2% |
-| `/en/careers` | 79.1 KB | 0.0% | 87.5% |
-| `/en/contact` | 78.8 KB | 0.0% | 98.9% |
-| `/en/faq` | 78.4 KB | 0.0% | 88.6% |
-| `/en/pricing` | 78.8 KB | 0.0% | 95.5% |
-| `/en/products` | 78.5 KB | 0.0% | 90.9% |
-| `/en/settings` | 80.2 KB | 0.0% | 94.3% |
-| `/en/team` | 78.5 KB | 0.0% | 88.6% |
+| `/en/` | 68.2 KB | 0.0% | 81.8% |
+| `/en/about` | 67.7 KB | 0.0% | 88.6% |
+| `/en/blog` | 67.7 KB | 0.0% | 85.2% |
+| `/en/careers` | 68.2 KB | 0.0% | 87.5% |
+| `/en/contact` | 68.0 KB | 0.0% | 98.9% |
+| `/en/faq` | 67.5 KB | 0.0% | 88.6% |
+| `/en/pricing` | 67.9 KB | 0.0% | 95.5% |
+| `/en/products` | 67.6 KB | 0.0% | 90.9% |
+| `/en/settings` | 69.3 KB | 0.0% | 94.3% |
+| `/en/team` | 67.6 KB | 0.0% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 79.0 KB | 0.0% | 83.5% |
-| `/fr/about` | 78.6 KB | 0.0% | 86.4% |
-| `/fr/blog` | 78.5 KB | 0.0% | 87.4% |
-| `/fr/careers` | 79.1 KB | 0.0% | 87.4% |
-| `/fr/contact` | 78.8 KB | 0.0% | 99.0% |
-| `/fr/faq` | 78.3 KB | 0.0% | 90.3% |
-| `/fr/pricing` | 78.7 KB | 0.0% | 91.3% |
-| `/fr/products` | 78.5 KB | 0.0% | 90.3% |
-| `/fr/settings` | 80.2 KB | 0.0% | 94.2% |
-| `/fr/team` | 78.4 KB | 0.0% | 90.3% |
+| `/fr/` | 68.1 KB | 0.0% | 83.5% |
+| `/fr/about` | 67.7 KB | 0.0% | 86.4% |
+| `/fr/blog` | 67.6 KB | 0.0% | 87.4% |
+| `/fr/careers` | 68.2 KB | 0.0% | 87.4% |
+| `/fr/contact` | 67.9 KB | 0.0% | 99.0% |
+| `/fr/faq` | 67.5 KB | 0.0% | 90.3% |
+| `/fr/pricing` | 67.9 KB | 0.0% | 91.3% |
+| `/fr/products` | 67.6 KB | 0.0% | 90.3% |
+| `/fr/settings` | 69.3 KB | 0.0% | 94.2% |
+| `/fr/team` | 67.5 KB | 0.0% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-i18n-dynamic/bundle/rollup-visualizer.html)
 
@@ -1481,31 +1481,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 93.9 KB | 51.3% | 0.0% |
-| `/en/about` | 105.3 KB | 54.0% | 61.5% |
-| `/en/blog` | 100.2 KB | 50.8% | 55.2% |
-| `/en/careers` | 100.9 KB | 52.4% | 59.3% |
-| `/en/contact` | 96.1 KB | 51.2% | 94.1% |
-| `/en/faq` | 103.4 KB | 50.8% | 61.5% |
-| `/en/pricing` | 97.6 KB | 55.8% | 80.0% |
-| `/en/products` | 98.6 KB | 52.6% | 66.7% |
-| `/en/settings` | 98.8 KB | 52.0% | 76.2% |
-| `/en/team` | 98.7 KB | 50.8% | 61.5% |
+| `/en/` | 83.4 KB | 51.3% | 0.0% |
+| `/en/about` | 94.8 KB | 54.0% | 61.5% |
+| `/en/blog` | 89.7 KB | 50.8% | 55.2% |
+| `/en/careers` | 90.4 KB | 52.4% | 59.3% |
+| `/en/contact` | 85.6 KB | 51.2% | 94.1% |
+| `/en/faq` | 92.9 KB | 50.8% | 61.5% |
+| `/en/pricing` | 87.1 KB | 55.8% | 80.0% |
+| `/en/products` | 88.1 KB | 52.6% | 66.7% |
+| `/en/settings` | 88.3 KB | 52.0% | 76.2% |
+| `/en/team` | 88.2 KB | 50.8% | 61.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 93.9 KB | 48.7% | 0.0% |
-| `/fr/about` | 105.3 KB | 46.0% | 54.8% |
-| `/fr/blog` | 100.2 KB | 49.2% | 56.7% |
-| `/fr/careers` | 100.9 KB | 47.6% | 56.7% |
-| `/fr/contact` | 96.1 KB | 48.8% | 94.4% |
-| `/fr/faq` | 103.4 KB | 49.2% | 63.0% |
-| `/fr/pricing` | 97.6 KB | 44.2% | 65.4% |
-| `/fr/products` | 98.6 KB | 47.4% | 63.0% |
-| `/fr/settings` | 98.8 KB | 48.0% | 73.9% |
-| `/fr/team` | 98.7 KB | 49.2% | 63.0% |
+| `/fr/` | 83.4 KB | 48.7% | 0.0% |
+| `/fr/about` | 94.8 KB | 46.0% | 54.8% |
+| `/fr/blog` | 89.7 KB | 49.2% | 56.7% |
+| `/fr/careers` | 90.4 KB | 47.6% | 56.7% |
+| `/fr/contact` | 85.6 KB | 48.8% | 94.4% |
+| `/fr/faq` | 92.9 KB | 49.2% | 63.0% |
+| `/fr/pricing` | 87.1 KB | 44.2% | 65.4% |
+| `/fr/products` | 88.1 KB | 47.4% | 63.0% |
+| `/fr/settings` | 88.3 KB | 48.0% | 73.9% |
+| `/fr/team` | 88.2 KB | 49.2% | 63.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-i18n-scoped-static/bundle/rollup-visualizer.html)
 
@@ -1518,31 +1518,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 77.0 KB | 0.0% | 0.0% |
-| `/en/about` | 76.1 KB | 0.0% | 0.0% |
-| `/en/blog` | 75.6 KB | 0.0% | 0.0% |
-| `/en/careers` | 76.2 KB | 0.0% | 0.0% |
-| `/en/contact` | 75.4 KB | 0.0% | 0.0% |
-| `/en/faq` | 75.7 KB | 0.0% | 0.0% |
-| `/en/pricing` | 75.6 KB | 0.0% | 0.0% |
-| `/en/products` | 75.4 KB | 0.0% | 0.0% |
-| `/en/settings` | 77.0 KB | 0.0% | 0.0% |
-| `/en/team` | 75.4 KB | 0.0% | 0.0% |
+| `/en/` | 66.3 KB | 0.0% | 0.0% |
+| `/en/about` | 65.3 KB | 0.0% | 0.0% |
+| `/en/blog` | 64.9 KB | 0.0% | 0.0% |
+| `/en/careers` | 65.4 KB | 0.0% | 0.0% |
+| `/en/contact` | 64.7 KB | 0.0% | 0.0% |
+| `/en/faq` | 65.0 KB | 0.0% | 0.0% |
+| `/en/pricing` | 64.8 KB | 0.0% | 0.0% |
+| `/en/products` | 64.7 KB | 0.0% | 0.0% |
+| `/en/settings` | 66.2 KB | 0.0% | 0.0% |
+| `/en/team` | 64.7 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 77.3 KB | 0.0% | 0.0% |
-| `/fr/about` | 76.2 KB | 0.0% | 0.0% |
-| `/fr/blog` | 75.7 KB | 0.0% | 0.0% |
-| `/fr/careers` | 76.3 KB | 0.0% | 0.0% |
-| `/fr/contact` | 75.6 KB | 0.0% | 0.0% |
-| `/fr/faq` | 75.6 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 75.8 KB | 0.0% | 0.0% |
-| `/fr/products` | 75.5 KB | 0.0% | 0.0% |
-| `/fr/settings` | 77.2 KB | 0.0% | 0.0% |
-| `/fr/team` | 75.5 KB | 0.0% | 0.0% |
+| `/fr/` | 66.6 KB | 0.0% | 0.0% |
+| `/fr/about` | 65.5 KB | 0.0% | 0.0% |
+| `/fr/blog` | 65.0 KB | 0.0% | 0.0% |
+| `/fr/careers` | 65.6 KB | 0.0% | 0.0% |
+| `/fr/contact` | 64.9 KB | 0.0% | 0.0% |
+| `/fr/faq` | 64.9 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 65.0 KB | 0.0% | 0.0% |
+| `/fr/products` | 64.8 KB | 0.0% | 0.0% |
+| `/fr/settings` | 66.5 KB | 0.0% | 0.0% |
+| `/fr/team` | 64.8 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-vue-i18n-scoped-dynamic/bundle/rollup-visualizer.html)
 

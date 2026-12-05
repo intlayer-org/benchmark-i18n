@@ -6,14 +6,14 @@
   "versions": [
     {
       "version": "3.2.0",
-      "updatedAt": "2026-12-05T04:31:39.253Z",
+      "updatedAt": "2026-12-05T19:25:51.671Z",
       "inferred": false,
       "global": {
         "version": "3.2.0",
         "libSize": {
           "status": "ok",
-          "gzip": 3309,
-          "minified": 9380,
+          "gzip": 3306,
+          "minified": 9329,
           "unminified": 13762
         }
       },
@@ -24,10 +24,10 @@
           "byLocale": {
             "en": {
               "jsGzip": {
-                "avg": 146584.1,
-                "median": 146485,
-                "min": 146368,
-                "max": 147131
+                "avg": 149901,
+                "median": 149803.5,
+                "min": 149676,
+                "max": 150438
               },
               "localeLeakPct": {
                 "avg": 0,
@@ -50,10 +50,10 @@
             },
             "fr": {
               "jsGzip": {
-                "avg": 146584.1,
-                "median": 146485,
-                "min": 146368,
-                "max": 147131
+                "avg": 149901,
+                "median": 149803.5,
+                "min": 149676,
+                "max": 150438
               },
               "localeLeakPct": {
                 "avg": 0,
@@ -75,18 +75,18 @@
               }
             }
           },
-          "jsGzipMin": 146368,
-          "jsGzipAvg": 146584.1,
-          "jsGzipMax": 147131,
+          "jsGzipMin": 149676,
+          "jsGzipAvg": 149901,
+          "jsGzipMax": 150438,
           "localeLeakAvgPct": 0,
           "pageLeakAvgPct": 89.7924990857499,
           "otherPageContentLeakAvgPct": 89.7924990857499
         },
         "components": {
           "status": "ok",
-          "gzipMin": 70229,
-          "gzipAvg": 70734.5294117647,
-          "gzipMax": 72932,
+          "gzipMin": 70214,
+          "gzipAvg": 70722.67647058824,
+          "gzipMax": 72914,
           "count": 34
         }
       },
@@ -97,10 +97,10 @@
           "byLocale": {
             "en": {
               "jsGzip": {
-                "avg": 146589,
-                "median": 146487.5,
-                "min": 146373,
-                "max": 147139
+                "avg": 149900.2,
+                "median": 149801,
+                "min": 149674,
+                "max": 150440
               },
               "localeLeakPct": {
                 "avg": 0,
@@ -123,10 +123,10 @@
             },
             "fr": {
               "jsGzip": {
-                "avg": 146589,
-                "median": 146487.5,
-                "min": 146373,
-                "max": 147139
+                "avg": 149900.2,
+                "median": 149801,
+                "min": 149674,
+                "max": 150440
               },
               "localeLeakPct": {
                 "avg": 0,
@@ -148,18 +148,18 @@
               }
             }
           },
-          "jsGzipMin": 146373,
-          "jsGzipAvg": 146589,
-          "jsGzipMax": 147139,
+          "jsGzipMin": 149674,
+          "jsGzipAvg": 149900.2,
+          "jsGzipMax": 150440,
           "localeLeakAvgPct": 0,
           "pageLeakAvgPct": 89.7924990857499,
           "otherPageContentLeakAvgPct": 89.7924990857499
         },
         "components": {
           "status": "ok",
-          "gzipMin": 11056,
-          "gzipAvg": 11485.176470588236,
-          "gzipMax": 13490,
+          "gzipMin": 11049,
+          "gzipAvg": 11478,
+          "gzipMax": 13472,
           "count": 34
         }
       },
@@ -170,10 +170,10 @@
           "byLocale": {
             "en": {
               "jsGzip": {
-                "avg": 146584.8,
-                "median": 146485.5,
-                "min": 146366,
-                "max": 147132
+                "avg": 149903.1,
+                "median": 149805,
+                "min": 149674,
+                "max": 150441
               },
               "localeLeakPct": {
                 "avg": 0,
@@ -196,10 +196,10 @@
             },
             "fr": {
               "jsGzip": {
-                "avg": 146584.8,
-                "median": 146485.5,
-                "min": 146366,
-                "max": 147132
+                "avg": 149903.1,
+                "median": 149805,
+                "min": 149674,
+                "max": 150441
               },
               "localeLeakPct": {
                 "avg": 0,
@@ -221,18 +221,18 @@
               }
             }
           },
-          "jsGzipMin": 146366,
-          "jsGzipAvg": 146584.8,
-          "jsGzipMax": 147132,
+          "jsGzipMin": 149674,
+          "jsGzipAvg": 149903.1,
+          "jsGzipMax": 150441,
           "localeLeakAvgPct": 0,
           "pageLeakAvgPct": 89.7924990857499,
           "otherPageContentLeakAvgPct": 89.7924990857499
         },
         "components": {
           "status": "ok",
-          "gzipMin": 69832,
-          "gzipAvg": 70346.44117647059,
-          "gzipMax": 72510,
+          "gzipMin": 69825,
+          "gzipAvg": 70334.58823529411,
+          "gzipMax": 72488,
           "count": 34
         }
       },
@@ -243,10 +243,10 @@
           "byLocale": {
             "en": {
               "jsGzip": {
-                "avg": 146559,
-                "median": 146461.5,
-                "min": 146339,
-                "max": 147109
+                "avg": 149879.4,
+                "median": 149783,
+                "min": 149653,
+                "max": 150425
               },
               "localeLeakPct": {
                 "avg": 0,
@@ -269,10 +269,10 @@
             },
             "fr": {
               "jsGzip": {
-                "avg": 146559,
-                "median": 146461.5,
-                "min": 146339,
-                "max": 147109
+                "avg": 149879.4,
+                "median": 149783,
+                "min": 149653,
+                "max": 150425
               },
               "localeLeakPct": {
                 "avg": 0,
@@ -294,18 +294,18 @@
               }
             }
           },
-          "jsGzipMin": 146339,
-          "jsGzipAvg": 146559,
-          "jsGzipMax": 147109,
+          "jsGzipMin": 149653,
+          "jsGzipAvg": 149879.4,
+          "jsGzipMax": 150425,
           "localeLeakAvgPct": 0,
           "pageLeakAvgPct": 58.71864901917202,
           "otherPageContentLeakAvgPct": 58.71864901917202
         },
         "components": {
           "status": "ok",
-          "gzipMin": 12165,
-          "gzipAvg": 12606.5,
-          "gzipMax": 14603,
+          "gzipMin": 12158,
+          "gzipAvg": 12600.382352941177,
+          "gzipMax": 14583,
           "count": 34
         }
       }

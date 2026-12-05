@@ -1,38 +1,38 @@
 {
-  "timestamp": "2026-12-05T04:40:04.397Z",
+  "timestamp": "2026-12-05T19:30:08.590Z",
   "packageName": "vite-svelte-tolgee-static",
   "packages": {
-    "@playwright/test": "1.63.0",
-    "@sveltejs/vite-plugin-svelte": "7.3.0",
+    "@playwright/test": "1.65.2",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
     "@tailwindcss/typography": "0.5.20",
-    "@tailwindcss/vite": "4.3.3",
-    "@tolgee/svelte": "7.2.1",
-    "@tolgee/web": "7.2.1",
-    "@tsconfig/svelte": "5.0.8",
-    "@types/node": "26.4.1",
-    "bun": "1.4.2",
+    "@tailwindcss/vite": "4.3.5",
+    "@tolgee/svelte": "7.4.0",
+    "@tolgee/web": "7.4.0",
+    "@tsconfig/svelte": "5.0.9",
+    "@types/node": "26.6.11",
+    "bun": "1.4.5",
     "lucide-svelte": "1.0.1",
-    "svelte": "5.57.0",
-    "svelte-check": "4.7.6",
-    "tailwindcss": "4.3.3",
+    "svelte": "5.60.2",
+    "svelte-check": "4.7.9",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2"
+    "vite": "8.4.1"
   },
   "framework": "svelte",
   "summary": {
     "totalComponents": 1,
-    "totalUnminifiedBytes": 65382,
-    "totalMinifiedBytes": 42265,
-    "totalGzipBytes": 13383
+    "totalUnminifiedBytes": 65376,
+    "totalMinifiedBytes": 42097,
+    "totalGzipBytes": 13288
   },
   "components": [
     {
       "name": "EmptyComponent.svelte",
       "category": "Synthetic",
-      "unminifiedBytes": 65382,
-      "unminifiedGzipBytes": 16988,
-      "minifiedBytes": 42265,
-      "minifiedGzipBytes": 13383
+      "unminifiedBytes": 65376,
+      "unminifiedGzipBytes": 16953,
+      "minifiedBytes": 42097,
+      "minifiedGzipBytes": 13288
     }
   ]
 }

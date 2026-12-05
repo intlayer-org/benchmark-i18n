@@ -1,508 +1,508 @@
 {
-  "timestamp": "2026-12-05T04:39:29.638Z",
+  "timestamp": "2026-12-05T19:30:02.748Z",
   "packageName": "vite-vue-tolgee-static",
   "packages": {
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.65.2",
     "@tailwindcss/typography": "0.5.20",
-    "@tailwindcss/vite": "4.3.3",
-    "@tolgee/vue": "7.2.1",
-    "@types/node": "26.4.1",
-    "@vitejs/plugin-vue": "6.0.8",
+    "@tailwindcss/vite": "4.3.5",
+    "@tolgee/vue": "7.4.0",
+    "@types/node": "26.6.11",
+    "@vitejs/plugin-vue": "6.1.1",
     "@vue/tsconfig": "0.9.1",
     "lucide-vue-next": "1.0.0",
-    "rollup-plugin-visualizer": "7.1.1",
-    "tailwindcss": "4.3.3",
+    "rollup-plugin-visualizer": "7.3.0",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2",
-    "vue": "3.5.42",
-    "vue-router": "5.3.1"
+    "vite": "8.4.1",
+    "vue": "3.5.47",
+    "vue-router": "5.6.1"
   },
   "summary": {
     "totalComponents": 60,
-    "totalUnminifiedBytes": 17466294,
-    "totalMinifiedBytes": 15601310,
-    "totalGzipBytes": 4670057
+    "totalUnminifiedBytes": 17463414,
+    "totalMinifiedBytes": 15588707,
+    "totalGzipBytes": 4664301
   },
   "components": [
     {
       "name": "Layout.vue",
       "category": "Shared",
-      "unminifiedBytes": 304557,
-      "unminifiedGzipBytes": 85051,
-      "minifiedBytes": 269611,
-      "minifiedGzipBytes": 81271
+      "unminifiedBytes": 304509,
+      "unminifiedGzipBytes": 85040,
+      "minifiedBytes": 269398,
+      "minifiedGzipBytes": 81175
     },
     {
       "name": "Header.vue",
       "category": "Shared",
-      "unminifiedBytes": 299621,
-      "unminifiedGzipBytes": 84115,
-      "minifiedBytes": 266223,
-      "minifiedGzipBytes": 80435
+      "unminifiedBytes": 299573,
+      "unminifiedGzipBytes": 84096,
+      "minifiedBytes": 266013,
+      "minifiedGzipBytes": 80357
     },
     {
       "name": "UnderstandingImpact.vue",
       "category": "pages",
-      "unminifiedBytes": 292901,
-      "unminifiedGzipBytes": 81720,
-      "minifiedBytes": 261194,
-      "minifiedGzipBytes": 77905
+      "unminifiedBytes": 292853,
+      "unminifiedGzipBytes": 81705,
+      "minifiedBytes": 260984,
+      "minifiedGzipBytes": 77811
     },
     {
       "name": "UnderstandingImpact.vue",
       "category": "home",
-      "unminifiedBytes": 292901,
-      "unminifiedGzipBytes": 81720,
-      "minifiedBytes": 261194,
-      "minifiedGzipBytes": 77905
+      "unminifiedBytes": 292853,
+      "unminifiedGzipBytes": 81705,
+      "minifiedBytes": 260984,
+      "minifiedGzipBytes": 77811
     },
     {
       "name": "ContactForm.vue",
       "category": "pages",
-      "unminifiedBytes": 292291,
-      "unminifiedGzipBytes": 81832,
-      "minifiedBytes": 261025,
-      "minifiedGzipBytes": 78046
+      "unminifiedBytes": 292243,
+      "unminifiedGzipBytes": 81812,
+      "minifiedBytes": 260815,
+      "minifiedGzipBytes": 77942
     },
     {
       "name": "ContactForm.vue",
       "category": "contact",
-      "unminifiedBytes": 292291,
-      "unminifiedGzipBytes": 81832,
-      "minifiedBytes": 261025,
-      "minifiedGzipBytes": 78046
+      "unminifiedBytes": 292243,
+      "unminifiedGzipBytes": 81812,
+      "minifiedBytes": 260815,
+      "minifiedGzipBytes": 77942
     },
     {
       "name": "PreferencesSection.vue",
       "category": "pages",
-      "unminifiedBytes": 292527,
-      "unminifiedGzipBytes": 81786,
-      "minifiedBytes": 260988,
-      "minifiedGzipBytes": 78012
+      "unminifiedBytes": 292479,
+      "unminifiedGzipBytes": 81764,
+      "minifiedBytes": 260778,
+      "minifiedGzipBytes": 77916
     },
     {
       "name": "PreferencesSection.vue",
       "category": "settings",
-      "unminifiedBytes": 292527,
-      "unminifiedGzipBytes": 81786,
-      "minifiedBytes": 260988,
-      "minifiedGzipBytes": 78012
+      "unminifiedBytes": 292479,
+      "unminifiedGzipBytes": 81764,
+      "minifiedBytes": 260778,
+      "minifiedGzipBytes": 77916
     },
     {
       "name": "PricingTiers.vue",
       "category": "pages",
-      "unminifiedBytes": 291979,
-      "unminifiedGzipBytes": 81895,
-      "minifiedBytes": 260834,
-      "minifiedGzipBytes": 78147
+      "unminifiedBytes": 291931,
+      "unminifiedGzipBytes": 81880,
+      "minifiedBytes": 260624,
+      "minifiedGzipBytes": 78058
     },
     {
       "name": "PricingTiers.vue",
       "category": "pricing",
-      "unminifiedBytes": 291979,
-      "unminifiedGzipBytes": 81895,
-      "minifiedBytes": 260834,
-      "minifiedGzipBytes": 78147
+      "unminifiedBytes": 291931,
+      "unminifiedGzipBytes": 81880,
+      "minifiedBytes": 260624,
+      "minifiedGzipBytes": 78058
     },
     {
       "name": "ResultsTable.vue",
       "category": "pages",
-      "unminifiedBytes": 292196,
-      "unminifiedGzipBytes": 81813,
-      "minifiedBytes": 260804,
-      "minifiedGzipBytes": 77982
+      "unminifiedBytes": 292148,
+      "unminifiedGzipBytes": 81786,
+      "minifiedBytes": 260594,
+      "minifiedGzipBytes": 77888
     },
     {
       "name": "ResultsTable.vue",
       "category": "home",
-      "unminifiedBytes": 292196,
-      "unminifiedGzipBytes": 81813,
-      "minifiedBytes": 260804,
-      "minifiedGzipBytes": 77982
+      "unminifiedBytes": 292148,
+      "unminifiedGzipBytes": 81786,
+      "minifiedBytes": 260594,
+      "minifiedGzipBytes": 77888
     },
     {
       "name": "OpenPositions.vue",
       "category": "pages",
-      "unminifiedBytes": 291908,
-      "unminifiedGzipBytes": 81781,
-      "minifiedBytes": 260774,
-      "minifiedGzipBytes": 78005
+      "unminifiedBytes": 291860,
+      "unminifiedGzipBytes": 81761,
+      "minifiedBytes": 260564,
+      "minifiedGzipBytes": 77908
     },
     {
       "name": "OpenPositions.vue",
       "category": "careers",
-      "unminifiedBytes": 291908,
-      "unminifiedGzipBytes": 81781,
-      "minifiedBytes": 260774,
-      "minifiedGzipBytes": 78005
+      "unminifiedBytes": 291860,
+      "unminifiedGzipBytes": 81761,
+      "minifiedBytes": 260564,
+      "minifiedGzipBytes": 77908
     },
     {
       "name": "Footer.vue",
       "category": "Shared",
-      "unminifiedBytes": 292047,
-      "unminifiedGzipBytes": 81915,
-      "minifiedBytes": 260663,
-      "minifiedGzipBytes": 78096
+      "unminifiedBytes": 291999,
+      "unminifiedGzipBytes": 81882,
+      "minifiedBytes": 260453,
+      "minifiedGzipBytes": 77990
     },
     {
       "name": "ThemeToggle.vue",
       "category": "Shared",
-      "unminifiedBytes": 291485,
-      "unminifiedGzipBytes": 81830,
-      "minifiedBytes": 260330,
-      "minifiedGzipBytes": 77988
+      "unminifiedBytes": 291437,
+      "unminifiedGzipBytes": 81802,
+      "minifiedBytes": 260120,
+      "minifiedGzipBytes": 77893
     },
     {
       "name": "WhatWeMeasure.vue",
       "category": "pages",
-      "unminifiedBytes": 291097,
-      "unminifiedGzipBytes": 81644,
-      "minifiedBytes": 260132,
-      "minifiedGzipBytes": 77820
+      "unminifiedBytes": 291049,
+      "unminifiedGzipBytes": 81622,
+      "minifiedBytes": 259922,
+      "minifiedGzipBytes": 77727
     },
     {
       "name": "WhatWeMeasure.vue",
       "category": "about",
-      "unminifiedBytes": 291097,
-      "unminifiedGzipBytes": 81644,
-      "minifiedBytes": 260132,
-      "minifiedGzipBytes": 77820
+      "unminifiedBytes": 291049,
+      "unminifiedGzipBytes": 81622,
+      "minifiedBytes": 259922,
+      "minifiedGzipBytes": 77727
     },
     {
       "name": "WhyItMatters.vue",
       "category": "pages",
-      "unminifiedBytes": 291333,
-      "unminifiedGzipBytes": 81564,
-      "minifiedBytes": 260126,
-      "minifiedGzipBytes": 77734
+      "unminifiedBytes": 291285,
+      "unminifiedGzipBytes": 81539,
+      "minifiedBytes": 259916,
+      "minifiedGzipBytes": 77640
     },
     {
       "name": "WhyItMatters.vue",
       "category": "home",
-      "unminifiedBytes": 291333,
-      "unminifiedGzipBytes": 81564,
-      "minifiedBytes": 260126,
-      "minifiedGzipBytes": 77734
+      "unminifiedBytes": 291285,
+      "unminifiedGzipBytes": 81539,
+      "minifiedBytes": 259916,
+      "minifiedGzipBytes": 77640
     },
     {
       "name": "Hero.vue",
       "category": "pages",
-      "unminifiedBytes": 290607,
-      "unminifiedGzipBytes": 81595,
-      "minifiedBytes": 259713,
-      "minifiedGzipBytes": 77797
+      "unminifiedBytes": 290559,
+      "unminifiedGzipBytes": 81580,
+      "minifiedBytes": 259503,
+      "minifiedGzipBytes": 77704
     },
     {
       "name": "Hero.vue",
       "category": "home",
-      "unminifiedBytes": 290607,
-      "unminifiedGzipBytes": 81595,
-      "minifiedBytes": 259713,
-      "minifiedGzipBytes": 77797
+      "unminifiedBytes": 290559,
+      "unminifiedGzipBytes": 81580,
+      "minifiedBytes": 259503,
+      "minifiedGzipBytes": 77704
     },
     {
       "name": "BlogList.vue",
       "category": "pages",
-      "unminifiedBytes": 290664,
-      "unminifiedGzipBytes": 81652,
-      "minifiedBytes": 259686,
-      "minifiedGzipBytes": 77859
+      "unminifiedBytes": 290616,
+      "unminifiedGzipBytes": 81634,
+      "minifiedBytes": 259476,
+      "minifiedGzipBytes": 77765
     },
     {
       "name": "BlogList.vue",
       "category": "blog",
-      "unminifiedBytes": 290664,
-      "unminifiedGzipBytes": 81652,
-      "minifiedBytes": 259686,
-      "minifiedGzipBytes": 77859
+      "unminifiedBytes": 290616,
+      "unminifiedGzipBytes": 81634,
+      "minifiedBytes": 259476,
+      "minifiedGzipBytes": 77765
     },
     {
       "name": "ProfileSection.vue",
       "category": "pages",
-      "unminifiedBytes": 290509,
-      "unminifiedGzipBytes": 81476,
-      "minifiedBytes": 259625,
-      "minifiedGzipBytes": 77679
+      "unminifiedBytes": 290461,
+      "unminifiedGzipBytes": 81456,
+      "minifiedBytes": 259415,
+      "minifiedGzipBytes": 77581
     },
     {
       "name": "ProfileSection.vue",
       "category": "settings",
-      "unminifiedBytes": 290509,
-      "unminifiedGzipBytes": 81476,
-      "minifiedBytes": 259625,
-      "minifiedGzipBytes": 77679
+      "unminifiedBytes": 290461,
+      "unminifiedGzipBytes": 81456,
+      "minifiedBytes": 259415,
+      "minifiedGzipBytes": 77581
     },
     {
       "name": "AboutGrid.vue",
       "category": "pages",
-      "unminifiedBytes": 290551,
-      "unminifiedGzipBytes": 81479,
-      "minifiedBytes": 259605,
-      "minifiedGzipBytes": 77651
+      "unminifiedBytes": 290503,
+      "unminifiedGzipBytes": 81450,
+      "minifiedBytes": 259395,
+      "minifiedGzipBytes": 77559
     },
     {
       "name": "AboutGrid.vue",
       "category": "about",
-      "unminifiedBytes": 290551,
-      "unminifiedGzipBytes": 81479,
-      "minifiedBytes": 259605,
-      "minifiedGzipBytes": 77651
+      "unminifiedBytes": 290503,
+      "unminifiedGzipBytes": 81450,
+      "minifiedBytes": 259395,
+      "minifiedGzipBytes": 77559
     },
     {
       "name": "ProductsGrid.vue",
       "category": "pages",
-      "unminifiedBytes": 290490,
-      "unminifiedGzipBytes": 81581,
-      "minifiedBytes": 259565,
-      "minifiedGzipBytes": 77793
+      "unminifiedBytes": 290442,
+      "unminifiedGzipBytes": 81560,
+      "minifiedBytes": 259355,
+      "minifiedGzipBytes": 77700
     },
     {
       "name": "ProductsGrid.vue",
       "category": "products",
-      "unminifiedBytes": 290490,
-      "unminifiedGzipBytes": 81581,
-      "minifiedBytes": 259565,
-      "minifiedGzipBytes": 77793
+      "unminifiedBytes": 290442,
+      "unminifiedGzipBytes": 81560,
+      "minifiedBytes": 259355,
+      "minifiedGzipBytes": 77700
     },
     {
       "name": "ApiAccessSection.vue",
       "category": "pages",
-      "unminifiedBytes": 290449,
-      "unminifiedGzipBytes": 81539,
-      "minifiedBytes": 259553,
-      "minifiedGzipBytes": 77738
+      "unminifiedBytes": 290401,
+      "unminifiedGzipBytes": 81510,
+      "minifiedBytes": 259343,
+      "minifiedGzipBytes": 77642
     },
     {
       "name": "ApiAccessSection.vue",
       "category": "settings",
-      "unminifiedBytes": 290449,
-      "unminifiedGzipBytes": 81539,
-      "minifiedBytes": 259553,
-      "minifiedGzipBytes": 77738
+      "unminifiedBytes": 290401,
+      "unminifiedGzipBytes": 81510,
+      "minifiedBytes": 259343,
+      "minifiedGzipBytes": 77642
     },
     {
       "name": "TeamGrid.vue",
       "category": "pages",
-      "unminifiedBytes": 290379,
-      "unminifiedGzipBytes": 81575,
-      "minifiedBytes": 259470,
-      "minifiedGzipBytes": 77758
+      "unminifiedBytes": 290331,
+      "unminifiedGzipBytes": 81555,
+      "minifiedBytes": 259260,
+      "minifiedGzipBytes": 77663
     },
     {
       "name": "TeamGrid.vue",
       "category": "team",
-      "unminifiedBytes": 290379,
-      "unminifiedGzipBytes": 81575,
-      "minifiedBytes": 259470,
-      "minifiedGzipBytes": 77758
+      "unminifiedBytes": 290331,
+      "unminifiedGzipBytes": 81555,
+      "minifiedBytes": 259260,
+      "minifiedGzipBytes": 77663
     },
     {
       "name": "LocaleSwitcher.vue",
       "category": "Shared",
-      "unminifiedBytes": 290247,
-      "unminifiedGzipBytes": 81227,
-      "minifiedBytes": 259357,
-      "minifiedGzipBytes": 77597
+      "unminifiedBytes": 290199,
+      "unminifiedGzipBytes": 81225,
+      "minifiedBytes": 259147,
+      "minifiedGzipBytes": 77499
     },
     {
       "name": "ContactHeader.vue",
       "category": "pages",
-      "unminifiedBytes": 290253,
-      "unminifiedGzipBytes": 81443,
-      "minifiedBytes": 259346,
-      "minifiedGzipBytes": 77637
+      "unminifiedBytes": 290205,
+      "unminifiedGzipBytes": 81417,
+      "minifiedBytes": 259136,
+      "minifiedGzipBytes": 77543
     },
     {
       "name": "ContactHeader.vue",
       "category": "contact",
-      "unminifiedBytes": 290253,
-      "unminifiedGzipBytes": 81443,
-      "minifiedBytes": 259346,
-      "minifiedGzipBytes": 77637
+      "unminifiedBytes": 290205,
+      "unminifiedGzipBytes": 81417,
+      "minifiedBytes": 259136,
+      "minifiedGzipBytes": 77543
     },
     {
       "name": "CareersBenefits.vue",
       "category": "pages",
-      "unminifiedBytes": 290102,
-      "unminifiedGzipBytes": 81410,
-      "minifiedBytes": 259329,
-      "minifiedGzipBytes": 77589
+      "unminifiedBytes": 290054,
+      "unminifiedGzipBytes": 81386,
+      "minifiedBytes": 259119,
+      "minifiedGzipBytes": 77491
     },
     {
       "name": "CareersBenefits.vue",
       "category": "careers",
-      "unminifiedBytes": 290102,
-      "unminifiedGzipBytes": 81410,
-      "minifiedBytes": 259329,
-      "minifiedGzipBytes": 77589
+      "unminifiedBytes": 290054,
+      "unminifiedGzipBytes": 81386,
+      "minifiedBytes": 259119,
+      "minifiedGzipBytes": 77491
     },
     {
       "name": "AboutHeader.vue",
       "category": "pages",
-      "unminifiedBytes": 289951,
-      "unminifiedGzipBytes": 81384,
-      "minifiedBytes": 259201,
-      "minifiedGzipBytes": 77542
+      "unminifiedBytes": 289903,
+      "unminifiedGzipBytes": 81365,
+      "minifiedBytes": 258991,
+      "minifiedGzipBytes": 77452
     },
     {
       "name": "AboutHeader.vue",
       "category": "about",
-      "unminifiedBytes": 289951,
-      "unminifiedGzipBytes": 81384,
-      "minifiedBytes": 259201,
-      "minifiedGzipBytes": 77542
+      "unminifiedBytes": 289903,
+      "unminifiedGzipBytes": 81365,
+      "minifiedBytes": 258991,
+      "minifiedGzipBytes": 77452
     },
     {
       "name": "FAQList.vue",
       "category": "pages",
-      "unminifiedBytes": 289936,
-      "unminifiedGzipBytes": 81496,
-      "minifiedBytes": 259195,
-      "minifiedGzipBytes": 77694
+      "unminifiedBytes": 289888,
+      "unminifiedGzipBytes": 81473,
+      "minifiedBytes": 258985,
+      "minifiedGzipBytes": 77597
     },
     {
       "name": "FAQList.vue",
       "category": "faq",
-      "unminifiedBytes": 289936,
-      "unminifiedGzipBytes": 81496,
-      "minifiedBytes": 259195,
-      "minifiedGzipBytes": 77694
+      "unminifiedBytes": 289888,
+      "unminifiedGzipBytes": 81473,
+      "minifiedBytes": 258985,
+      "minifiedGzipBytes": 77597
     },
     {
       "name": "PricingHeader.vue",
       "category": "pages",
-      "unminifiedBytes": 290015,
-      "unminifiedGzipBytes": 81337,
-      "minifiedBytes": 259171,
-      "minifiedGzipBytes": 77544
+      "unminifiedBytes": 289967,
+      "unminifiedGzipBytes": 81309,
+      "minifiedBytes": 258961,
+      "minifiedGzipBytes": 77445
     },
     {
       "name": "PricingHeader.vue",
       "category": "pricing",
-      "unminifiedBytes": 290015,
-      "unminifiedGzipBytes": 81337,
-      "minifiedBytes": 259171,
-      "minifiedGzipBytes": 77544
+      "unminifiedBytes": 289967,
+      "unminifiedGzipBytes": 81309,
+      "minifiedBytes": 258961,
+      "minifiedGzipBytes": 77445
     },
     {
       "name": "ProductsHeader.vue",
       "category": "pages",
-      "unminifiedBytes": 289955,
-      "unminifiedGzipBytes": 81324,
-      "minifiedBytes": 259140,
-      "minifiedGzipBytes": 77531
+      "unminifiedBytes": 289907,
+      "unminifiedGzipBytes": 81295,
+      "minifiedBytes": 258930,
+      "minifiedGzipBytes": 77431
     },
     {
       "name": "ProductsHeader.vue",
       "category": "products",
-      "unminifiedBytes": 289955,
-      "unminifiedGzipBytes": 81324,
-      "minifiedBytes": 259140,
-      "minifiedGzipBytes": 77531
+      "unminifiedBytes": 289907,
+      "unminifiedGzipBytes": 81295,
+      "minifiedBytes": 258930,
+      "minifiedGzipBytes": 77431
     },
     {
       "name": "SettingsHeader.vue",
       "category": "pages",
-      "unminifiedBytes": 289954,
-      "unminifiedGzipBytes": 81322,
-      "minifiedBytes": 259139,
-      "minifiedGzipBytes": 77528
+      "unminifiedBytes": 289906,
+      "unminifiedGzipBytes": 81295,
+      "minifiedBytes": 258929,
+      "minifiedGzipBytes": 77430
     },
     {
       "name": "SettingsHeader.vue",
       "category": "settings",
-      "unminifiedBytes": 289954,
-      "unminifiedGzipBytes": 81322,
-      "minifiedBytes": 259139,
-      "minifiedGzipBytes": 77528
+      "unminifiedBytes": 289906,
+      "unminifiedGzipBytes": 81295,
+      "minifiedBytes": 258929,
+      "minifiedGzipBytes": 77430
     },
     {
       "name": "CareersHeader.vue",
       "category": "pages",
-      "unminifiedBytes": 289947,
-      "unminifiedGzipBytes": 81323,
-      "minifiedBytes": 259136,
-      "minifiedGzipBytes": 77529
+      "unminifiedBytes": 289899,
+      "unminifiedGzipBytes": 81295,
+      "minifiedBytes": 258926,
+      "minifiedGzipBytes": 77429
     },
     {
       "name": "CareersHeader.vue",
       "category": "careers",
-      "unminifiedBytes": 289947,
-      "unminifiedGzipBytes": 81323,
-      "minifiedBytes": 259136,
-      "minifiedGzipBytes": 77529
-    },
-    {
-      "name": "BlogHeader.vue",
-      "category": "pages",
-      "unminifiedBytes": 289927,
-      "unminifiedGzipBytes": 81328,
-      "minifiedBytes": 259128,
-      "minifiedGzipBytes": 77533
+      "unminifiedBytes": 289899,
+      "unminifiedGzipBytes": 81295,
+      "minifiedBytes": 258926,
+      "minifiedGzipBytes": 77429
     },
     {
       "name": "TeamHeader.vue",
       "category": "pages",
-      "unminifiedBytes": 289927,
-      "unminifiedGzipBytes": 81327,
-      "minifiedBytes": 259128,
-      "minifiedGzipBytes": 77530
+      "unminifiedBytes": 289879,
+      "unminifiedGzipBytes": 81296,
+      "minifiedBytes": 258918,
+      "minifiedGzipBytes": 77431
     },
     {
       "name": "BlogHeader.vue",
-      "category": "blog",
-      "unminifiedBytes": 289927,
-      "unminifiedGzipBytes": 81328,
-      "minifiedBytes": 259128,
-      "minifiedGzipBytes": 77533
+      "category": "pages",
+      "unminifiedBytes": 289879,
+      "unminifiedGzipBytes": 81297,
+      "minifiedBytes": 258918,
+      "minifiedGzipBytes": 77432
     },
     {
       "name": "TeamHeader.vue",
       "category": "team",
-      "unminifiedBytes": 289927,
-      "unminifiedGzipBytes": 81327,
-      "minifiedBytes": 259128,
-      "minifiedGzipBytes": 77530
+      "unminifiedBytes": 289879,
+      "unminifiedGzipBytes": 81296,
+      "minifiedBytes": 258918,
+      "minifiedGzipBytes": 77431
+    },
+    {
+      "name": "BlogHeader.vue",
+      "category": "blog",
+      "unminifiedBytes": 289879,
+      "unminifiedGzipBytes": 81297,
+      "minifiedBytes": 258918,
+      "minifiedGzipBytes": 77432
     },
     {
       "name": "FAQHeader.vue",
       "category": "pages",
-      "unminifiedBytes": 289920,
-      "unminifiedGzipBytes": 81324,
-      "minifiedBytes": 259125,
-      "minifiedGzipBytes": 77531
+      "unminifiedBytes": 289872,
+      "unminifiedGzipBytes": 81296,
+      "minifiedBytes": 258915,
+      "minifiedGzipBytes": 77432
     },
     {
       "name": "FAQHeader.vue",
       "category": "faq",
-      "unminifiedBytes": 289920,
-      "unminifiedGzipBytes": 81324,
-      "minifiedBytes": 259125,
-      "minifiedGzipBytes": 77531
+      "unminifiedBytes": 289872,
+      "unminifiedGzipBytes": 81296,
+      "minifiedBytes": 258915,
+      "minifiedGzipBytes": 77432
     },
     {
       "name": "SettingsFooter.vue",
       "category": "pages",
-      "unminifiedBytes": 289749,
-      "unminifiedGzipBytes": 81347,
-      "minifiedBytes": 259069,
-      "minifiedGzipBytes": 77541
+      "unminifiedBytes": 289701,
+      "unminifiedGzipBytes": 81319,
+      "minifiedBytes": 258859,
+      "minifiedGzipBytes": 77444
     },
     {
       "name": "SettingsFooter.vue",
       "category": "settings",
-      "unminifiedBytes": 289749,
-      "unminifiedGzipBytes": 81347,
-      "minifiedBytes": 259069,
-      "minifiedGzipBytes": 77541
+      "unminifiedBytes": 289701,
+      "unminifiedGzipBytes": 81319,
+      "minifiedBytes": 258859,
+      "minifiedGzipBytes": 77444
     },
     {
       "name": "MockBanner.vue",
       "category": "Shared",
-      "unminifiedBytes": 289303,
-      "unminifiedGzipBytes": 81173,
-      "minifiedBytes": 258724,
-      "minifiedGzipBytes": 77360
+      "unminifiedBytes": 289255,
+      "unminifiedGzipBytes": 81140,
+      "minifiedBytes": 258514,
+      "minifiedGzipBytes": 77265
     }
   ]
 }

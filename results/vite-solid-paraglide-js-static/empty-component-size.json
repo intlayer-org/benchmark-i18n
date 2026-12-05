@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-05T04:42:05.105Z",
+  "timestamp": "2026-12-05T19:30:45.117Z",
   "packageName": "vite-solid-paraglide-js-static",
   "packages": {
-    "@inlang/paraglide-js": "2.25.1",
+    "@inlang/paraglide-js": "3.5.0",
     "@inlang/paraglide-vite": "1.4.0",
-    "@inlang/plugin-message-format": "4.4.0",
-    "@playwright/test": "1.63.0",
-    "@solidjs/router": "1.0.0",
+    "@inlang/plugin-message-format": "4.6.3",
+    "@playwright/test": "1.65.2",
+    "@solidjs/router": "1.0.3",
     "@tailwindcss/typography": "0.5.20",
-    "@tailwindcss/vite": "4.3.3",
-    "@types/node": "26.4.1",
-    "bun": "1.4.2",
-    "solid-js": "1.9.15",
-    "tailwindcss": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "26.6.11",
+    "bun": "1.4.5",
+    "solid-js": "1.9.20",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2",
-    "vite-plugin-solid": "2.11.14"
+    "vite": "8.4.1",
+    "vite-plugin-solid": "2.11.17"
   },
   "summary": {
     "totalComponents": 1,
-    "totalUnminifiedBytes": 7186,
-    "totalMinifiedBytes": 3863,
-    "totalGzipBytes": 1680
+    "totalUnminifiedBytes": 7559,
+    "totalMinifiedBytes": 4069,
+    "totalGzipBytes": 1775
   },
   "components": [
     {
       "name": "EmptyComponent.tsx",
       "category": "Synthetic",
-      "unminifiedBytes": 7186,
-      "unminifiedGzipBytes": 2316,
-      "minifiedBytes": 3863,
-      "minifiedGzipBytes": 1680
+      "unminifiedBytes": 7559,
+      "unminifiedGzipBytes": 2466,
+      "minifiedBytes": 4069,
+      "minifiedGzipBytes": 1775
     }
   ]
 }

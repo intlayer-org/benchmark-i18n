@@ -1,37 +1,37 @@
 {
   "app": "tanstack-dynamic-wuchale-app",
   "locale": "fr",
-  "timestamp": "2026-12-05T04:31:23.004Z",
+  "timestamp": "2026-12-05T19:25:36.059Z",
   "packages": {
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.65.2",
     "@tailwindcss/typography": "0.5.20",
-    "@tailwindcss/vite": "4.3.3",
-    "@tanstack/react-router": "1.170.33",
-    "@tanstack/react-router-ssr-query": "1.167.2",
-    "@tanstack/react-start": "1.168.50",
-    "@tanstack/router-plugin": "1.168.36",
-    "@testing-library/dom": "10.4.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router-ssr-query": "1.167.3",
+    "@tanstack/react-start": "1.170.0",
+    "@tanstack/router-plugin": "1.170.0",
+    "@testing-library/dom": "10.4.2",
     "@testing-library/react": "16.3.3",
-    "@types/node": "26.4.1",
-    "@types/react": "19.3.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.1",
+    "@vitejs/plugin-react": "6.3.1",
     "@wuchale/jsx": "0.13.0",
-    "bun": "1.4.2",
-    "jsdom": "30.0.1",
-    "lucide-react": "1.43.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "rollup-plugin-visualizer": "7.1.1",
-    "tailwindcss": "4.3.3",
+    "bun": "1.4.5",
+    "jsdom": "31.0.1",
+    "lucide-react": "1.88.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "rollup-plugin-visualizer": "7.3.0",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2",
-    "wuchale": "0.26.6"
+    "vite": "8.4.1",
+    "wuchale": "0.26.7"
   },
   "fingerprintCounts": {
     "locale": {
       "en": 93,
-      "fr": 109
+      "fr": 99
     },
     "page": {
       "home": 24,
@@ -43,7 +43,7 @@
       "pricing": 9,
       "products": 10,
       "settings": 7,
-      "team": 11
+      "team": 1
     }
   },
   "results": [
@@ -51,45 +51,45 @@
       "path": "/fr/",
       "page": "home",
       "locale": "fr",
-      "totalSize": 436429,
-      "totalGzipSize": 136853,
-      "jsSize": 403023,
-      "jsGzipSize": 128773,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 9724,
-      "htmlGzipSize": 3070,
+      "totalSize": 432218,
+      "totalGzipSize": 136403,
+      "jsSize": 398576,
+      "jsGzipSize": 128243,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 9941,
+      "htmlGzipSize": 3145,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/fr",
-          "size": 9724,
-          "gzipSize": 3070,
+          "size": 9941,
+          "gzipSize": 3145,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/_locale-DLUpnzB0.js",
+          "url": "/assets/_locale-BY0eQBQo.js",
           "size": 1240,
-          "gzipSize": 465,
+          "gzipSize": 468,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -99,25 +99,25 @@
           "type": "js"
         },
         {
-          "url": "/assets/Hero-DJyDBEpG.js",
+          "url": "/assets/Hero-BdAbf9Lq.js",
           "size": 803,
           "gzipSize": 398,
           "type": "js"
         },
         {
-          "url": "/assets/WhyItMatters-D7hsNLMY.js",
+          "url": "/assets/WhyItMatters-DigCTTw_.js",
           "size": 1061,
           "gzipSize": 317,
           "type": "js"
         },
         {
-          "url": "/assets/UnderstandingImpact-DDYHDBD4.js",
+          "url": "/assets/UnderstandingImpact-7W5hJwT8.js",
           "size": 1733,
-          "gzipSize": 430,
+          "gzipSize": 429,
           "type": "js"
         },
         {
-          "url": "/assets/ResultsTable-4hYNssX3.js",
+          "url": "/assets/ResultsTable-BHZN4El-.js",
           "size": 1521,
           "gzipSize": 485,
           "type": "js"
@@ -129,7 +129,7 @@
           "found": []
         },
         "fr": {
-          "count": 104,
+          "count": 94,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -224,17 +224,7 @@
             "utiliser le schéma de couleurs sombres",
             "utilisez cette clé pour accéder à l'api de benchmarking par programmation.",
             "enregistrer les modifications",
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
@@ -377,67 +367,57 @@
           ]
         },
         "team": {
-          "count": 11,
+          "count": 1,
           "found": [
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
-      "pageLeakagePercent": 84.31372549019608
+      "pageLeakagePercent": 82.6086956521739
     },
     {
       "path": "/fr/about",
       "page": "about",
       "locale": "fr",
-      "totalSize": 430740,
-      "totalGzipSize": 135805,
-      "jsSize": 399380,
-      "jsGzipSize": 127986,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 7678,
-      "htmlGzipSize": 2809,
+      "totalSize": 426529,
+      "totalGzipSize": 135357,
+      "jsSize": 394933,
+      "jsGzipSize": 127452,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 7895,
+      "htmlGzipSize": 2890,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/fr/about",
-          "size": 7678,
-          "gzipSize": 2809,
+          "size": 7895,
+          "gzipSize": 2890,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/about-CAZd9j55.js",
-          "size": 997,
-          "gzipSize": 431,
-          "type": "js"
-        },
-        {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/about-BV500fYo.js",
+          "size": 997,
+          "gzipSize": 430,
+          "type": "js"
+        },
+        {
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -447,21 +427,21 @@
           "type": "js"
         },
         {
-          "url": "/assets/AboutHeader-DtWGQ_wK.js",
+          "url": "/assets/AboutHeader-bnu8W_2u.js",
           "size": 326,
           "gzipSize": 239,
           "type": "js"
         },
         {
-          "url": "/assets/AboutGrid-CFdqOVBl.js",
+          "url": "/assets/AboutGrid-6jQAkcnH.js",
           "size": 673,
           "gzipSize": 278,
           "type": "js"
         },
         {
-          "url": "/assets/WhatWeMeasure-DrErSFCF.js",
+          "url": "/assets/WhatWeMeasure-CRKCyy7Y.js",
           "size": 719,
-          "gzipSize": 360,
+          "gzipSize": 359,
           "type": "js"
         }
       ],
@@ -471,7 +451,7 @@
           "found": []
         },
         "fr": {
-          "count": 104,
+          "count": 94,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -566,17 +546,7 @@
             "utiliser le schéma de couleurs sombres",
             "utilisez cette clé pour accéder à l'api de benchmarking par programmation.",
             "enregistrer les modifications",
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
@@ -719,67 +689,57 @@
           ]
         },
         "team": {
-          "count": 11,
+          "count": 1,
           "found": [
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
-      "pageLeakagePercent": 86.27450980392157
+      "pageLeakagePercent": 84.78260869565217
     },
     {
       "path": "/fr/blog",
       "page": "blog",
       "locale": "fr",
-      "totalSize": 432063,
-      "totalGzipSize": 135862,
-      "jsSize": 399250,
-      "jsGzipSize": 128035,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 9131,
-      "htmlGzipSize": 2817,
+      "totalSize": 427852,
+      "totalGzipSize": 135413,
+      "jsSize": 394803,
+      "jsGzipSize": 127505,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 9348,
+      "htmlGzipSize": 2893,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/fr/blog",
-          "size": 9131,
-          "gzipSize": 2817,
+          "size": 9348,
+          "gzipSize": 2893,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/blog-D285LWZH.js",
+          "url": "/assets/blog-hyve0Dyh.js",
           "size": 786,
-          "gzipSize": 402,
+          "gzipSize": 405,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -789,21 +749,21 @@
           "type": "js"
         },
         {
-          "url": "/assets/BlogHeader-CqfnepAd.js",
+          "url": "/assets/BlogHeader-zO3MGb0o.js",
           "size": 361,
-          "gzipSize": 253,
+          "gzipSize": 255,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-CW-_aDty.js",
+          "url": "/assets/MockBanner-BOF0eR6_.js",
           "size": 239,
-          "gzipSize": 200,
+          "gzipSize": 199,
           "type": "js"
         },
         {
-          "url": "/assets/BlogList-DCO9sukn.js",
+          "url": "/assets/BlogList-DZ4LHK-0.js",
           "size": 1199,
-          "gzipSize": 502,
+          "gzipSize": 500,
           "type": "js"
         }
       ],
@@ -813,7 +773,7 @@
           "found": []
         },
         "fr": {
-          "count": 104,
+          "count": 94,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -908,17 +868,7 @@
             "utiliser le schéma de couleurs sombres",
             "utilisez cette clé pour accéder à l'api de benchmarking par programmation.",
             "enregistrer les modifications",
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
@@ -1061,67 +1011,57 @@
           ]
         },
         "team": {
-          "count": 11,
+          "count": 1,
           "found": [
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
-      "pageLeakagePercent": 87.25490196078431
+      "pageLeakagePercent": 85.86956521739131
     },
     {
       "path": "/fr/careers",
       "page": "careers",
       "locale": "fr",
-      "totalSize": 434540,
-      "totalGzipSize": 136438,
-      "jsSize": 400437,
-      "jsGzipSize": 128488,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 10421,
-      "htmlGzipSize": 2940,
+      "totalSize": 430329,
+      "totalGzipSize": 135990,
+      "jsSize": 395990,
+      "jsGzipSize": 127956,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 10638,
+      "htmlGzipSize": 3019,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/fr/careers",
-          "size": 10421,
-          "gzipSize": 2940,
+          "size": 10638,
+          "gzipSize": 3019,
           "type": "html"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
+          "type": "css"
+        },
+        {
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
-          "type": "css"
-        },
-        {
-          "url": "/assets/careers-aQLAsKt1.js",
+          "url": "/assets/careers-DhitLG4b.js",
           "size": 1052,
           "gzipSize": 454,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -1131,27 +1071,27 @@
           "type": "js"
         },
         {
-          "url": "/assets/CareersHeader-DIP5VYSp.js",
+          "url": "/assets/CareersHeader-ayO7pFXg.js",
           "size": 360,
-          "gzipSize": 252,
+          "gzipSize": 254,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-CW-_aDty.js",
+          "url": "/assets/MockBanner-BOF0eR6_.js",
           "size": 239,
-          "gzipSize": 200,
+          "gzipSize": 199,
           "type": "js"
         },
         {
-          "url": "/assets/CareersBenefits-BVSEdIK7.js",
+          "url": "/assets/CareersBenefits-DREu7wek.js",
           "size": 565,
           "gzipSize": 334,
           "type": "js"
         },
         {
-          "url": "/assets/OpenPositions-BlosSsKa.js",
+          "url": "/assets/OpenPositions-CLCs3H46.js",
           "size": 1556,
-          "gzipSize": 570,
+          "gzipSize": 569,
           "type": "js"
         }
       ],
@@ -1161,7 +1101,7 @@
           "found": []
         },
         "fr": {
-          "count": 104,
+          "count": 94,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -1256,17 +1196,7 @@
             "utiliser le schéma de couleurs sombres",
             "utilisez cette clé pour accéder à l'api de benchmarking par programmation.",
             "enregistrer les modifications",
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
@@ -1410,91 +1340,81 @@
           ]
         },
         "team": {
-          "count": 11,
+          "count": 1,
           "found": [
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
-      "pageLeakagePercent": 87.37864077669903
+      "pageLeakagePercent": 86.02150537634408
     },
     {
       "path": "/fr/contact",
       "page": "contact",
       "locale": "fr",
-      "totalSize": 432052,
-      "totalGzipSize": 136188,
-      "jsSize": 400423,
-      "jsGzipSize": 128223,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 7947,
-      "htmlGzipSize": 2955,
+      "totalSize": 427836,
+      "totalGzipSize": 135735,
+      "jsSize": 395971,
+      "jsGzipSize": 127694,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 8164,
+      "htmlGzipSize": 3026,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/fr/contact",
-          "size": 7947,
-          "gzipSize": 2955,
+          "size": 8164,
+          "gzipSize": 3026,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/contact-FvESoH92.js",
-          "size": 856,
-          "gzipSize": 419,
-          "type": "js"
-        },
-        {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/contact-DiotXSKw.js",
+          "size": 856,
+          "gzipSize": 423,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-CW-_aDty.js",
-          "size": 239,
-          "gzipSize": 200,
-          "type": "js"
-        },
-        {
-          "url": "/assets/ContactHeader-BH2nh2s2.js",
-          "size": 515,
-          "gzipSize": 335,
-          "type": "js"
-        },
-        {
-          "url": "/assets/ContactForm-DIwkdXSa.js",
-          "size": 2148,
-          "gzipSize": 591,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
           "url": "/assets/main.0.fr.compiled-BnGHV1ee.js",
           "size": 15437,
           "gzipSize": 6161,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ContactHeader-CgJ0Liuj.js",
+          "size": 510,
+          "gzipSize": 334,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-BOF0eR6_.js",
+          "size": 239,
+          "gzipSize": 199,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ContactForm-Bc3iY8Mh.js",
+          "size": 2148,
+          "gzipSize": 592,
           "type": "js"
         }
       ],
@@ -1504,7 +1424,7 @@
           "found": []
         },
         "fr": {
-          "count": 104,
+          "count": 94,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -1599,17 +1519,7 @@
             "utiliser le schéma de couleurs sombres",
             "utilisez cette clé pour accéder à l'api de benchmarking par programmation.",
             "enregistrer les modifications",
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
@@ -1752,67 +1662,57 @@
           ]
         },
         "team": {
-          "count": 11,
+          "count": 1,
           "found": [
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
-      "pageLeakagePercent": 98.0392156862745
+      "pageLeakagePercent": 97.82608695652173
     },
     {
       "path": "/fr/faq",
       "page": "faq",
       "locale": "fr",
-      "totalSize": 431161,
-      "totalGzipSize": 135956,
-      "jsSize": 398923,
-      "jsGzipSize": 128042,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 8556,
-      "htmlGzipSize": 2904,
+      "totalSize": 426950,
+      "totalGzipSize": 135511,
+      "jsSize": 394476,
+      "jsGzipSize": 127511,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 8773,
+      "htmlGzipSize": 2985,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/fr/faq",
-          "size": 8556,
-          "gzipSize": 2904,
+          "size": 8773,
+          "gzipSize": 2985,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/faq-Bk1MzdAZ.js",
+          "url": "/assets/faq-DlTQSUYI.js",
           "size": 782,
-          "gzipSize": 406,
+          "gzipSize": 405,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -1822,21 +1722,21 @@
           "type": "js"
         },
         {
-          "url": "/assets/FAQHeader-BK7kUaxf.js",
-          "size": 361,
-          "gzipSize": 252,
-          "type": "js"
-        },
-        {
-          "url": "/assets/MockBanner-CW-_aDty.js",
+          "url": "/assets/MockBanner-BOF0eR6_.js",
           "size": 239,
-          "gzipSize": 200,
+          "gzipSize": 199,
           "type": "js"
         },
         {
-          "url": "/assets/FAQList-NRT6_b1a.js",
+          "url": "/assets/FAQHeader-DpQQLA32.js",
+          "size": 361,
+          "gzipSize": 254,
+          "type": "js"
+        },
+        {
+          "url": "/assets/FAQList-BjLCeicK.js",
           "size": 876,
-          "gzipSize": 506,
+          "gzipSize": 507,
           "type": "js"
         }
       ],
@@ -1846,7 +1746,7 @@
           "found": []
         },
         "fr": {
-          "count": 104,
+          "count": 94,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -1941,17 +1841,7 @@
             "utiliser le schéma de couleurs sombres",
             "utilisez cette clé pour accéder à l'api de benchmarking par programmation.",
             "enregistrer les modifications",
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
@@ -2094,67 +1984,57 @@
           ]
         },
         "team": {
-          "count": 11,
+          "count": 1,
           "found": [
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
-      "pageLeakagePercent": 91.17647058823529
+      "pageLeakagePercent": 90.21739130434783
     },
     {
       "path": "/fr/pricing",
       "page": "pricing",
       "locale": "fr",
-      "totalSize": 433062,
-      "totalGzipSize": 136194,
-      "jsSize": 399623,
-      "jsGzipSize": 128224,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 9757,
-      "htmlGzipSize": 2960,
+      "totalSize": 428851,
+      "totalGzipSize": 135750,
+      "jsSize": 395176,
+      "jsGzipSize": 127694,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 9974,
+      "htmlGzipSize": 3041,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/fr/pricing",
-          "size": 9757,
-          "gzipSize": 2960,
+          "size": 9974,
+          "gzipSize": 3041,
           "type": "html"
         },
         {
-          "url": "/assets/pricing-MxlL8vLQ.js",
-          "size": 800,
-          "gzipSize": 407,
-          "type": "js"
-        },
-        {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/pricing-BdE3lg0p.js",
+          "size": 800,
+          "gzipSize": 407,
+          "type": "js"
+        },
+        {
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -2164,21 +2044,21 @@
           "type": "js"
         },
         {
-          "url": "/assets/PricingHeader-CxrT6TuG.js",
+          "url": "/assets/PricingHeader-Do_Rqz23.js",
           "size": 418,
-          "gzipSize": 267,
+          "gzipSize": 268,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-CW-_aDty.js",
+          "url": "/assets/MockBanner-BOF0eR6_.js",
           "size": 239,
-          "gzipSize": 200,
+          "gzipSize": 199,
           "type": "js"
         },
         {
-          "url": "/assets/PricingTiers-CUasnoYz.js",
+          "url": "/assets/PricingTiers-DOaUQtIa.js",
           "size": 1501,
-          "gzipSize": 672,
+          "gzipSize": 674,
           "type": "js"
         }
       ],
@@ -2188,7 +2068,7 @@
           "found": []
         },
         "fr": {
-          "count": 104,
+          "count": 94,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -2283,17 +2163,7 @@
             "utiliser le schéma de couleurs sombres",
             "utilisez cette clé pour accéder à l'api de benchmarking par programmation.",
             "enregistrer les modifications",
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
@@ -2437,67 +2307,57 @@
           ]
         },
         "team": {
-          "count": 11,
+          "count": 1,
           "found": [
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
-      "pageLeakagePercent": 91.2621359223301
+      "pageLeakagePercent": 90.32258064516128
     },
     {
       "path": "/fr/products",
       "page": "products",
       "locale": "fr",
-      "totalSize": 432071,
-      "totalGzipSize": 135898,
-      "jsSize": 399175,
-      "jsGzipSize": 128045,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 9214,
-      "htmlGzipSize": 2843,
+      "totalSize": 427860,
+      "totalGzipSize": 135450,
+      "jsSize": 394728,
+      "jsGzipSize": 127510,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 9431,
+      "htmlGzipSize": 2925,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/fr/products",
-          "size": 9214,
-          "gzipSize": 2843,
+          "size": 9431,
+          "gzipSize": 2925,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/products-CTpz1hz6.js",
-          "size": 802,
-          "gzipSize": 410,
-          "type": "js"
-        },
-        {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/products-Cf_ISjIU.js",
+          "size": 802,
+          "gzipSize": 407,
+          "type": "js"
+        },
+        {
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -2507,21 +2367,21 @@
           "type": "js"
         },
         {
-          "url": "/assets/ProductsHeader-6IqP_M8b.js",
+          "url": "/assets/ProductsHeader-Dgo-Yu-4.js",
           "size": 362,
-          "gzipSize": 252,
+          "gzipSize": 254,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-CW-_aDty.js",
+          "url": "/assets/MockBanner-BOF0eR6_.js",
           "size": 239,
-          "gzipSize": 200,
+          "gzipSize": 199,
           "type": "js"
         },
         {
-          "url": "/assets/ProductsGrid-BTPpdARZ.js",
+          "url": "/assets/ProductsGrid-zRkicFfK.js",
           "size": 1107,
-          "gzipSize": 505,
+          "gzipSize": 504,
           "type": "js"
         }
       ],
@@ -2531,7 +2391,7 @@
           "found": []
         },
         "fr": {
-          "count": 104,
+          "count": 94,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -2626,17 +2486,7 @@
             "utiliser le schéma de couleurs sombres",
             "utilisez cette clé pour accéder à l'api de benchmarking par programmation.",
             "enregistrer les modifications",
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
@@ -2779,67 +2629,57 @@
           ]
         },
         "team": {
-          "count": 11,
+          "count": 1,
           "found": [
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
-      "pageLeakagePercent": 90.19607843137256
+      "pageLeakagePercent": 89.13043478260869
     },
     {
       "path": "/fr/settings",
       "page": "settings",
       "locale": "fr",
-      "totalSize": 436544,
-      "totalGzipSize": 137601,
-      "jsSize": 403462,
-      "jsGzipSize": 129468,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 9400,
-      "htmlGzipSize": 3123,
+      "totalSize": 432333,
+      "totalGzipSize": 137164,
+      "jsSize": 399015,
+      "jsGzipSize": 128939,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 9617,
+      "htmlGzipSize": 3210,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/fr/settings",
-          "size": 9400,
-          "gzipSize": 3123,
+          "size": 9617,
+          "gzipSize": 3210,
           "type": "html"
         },
         {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
+          "type": "css"
+        },
+        {
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
-          "type": "css"
-        },
-        {
-          "url": "/assets/settings-B_zT-H-w.js",
+          "url": "/assets/settings-BKzWkjUU.js",
           "size": 1669,
-          "gzipSize": 555,
+          "gzipSize": 557,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -2849,39 +2689,39 @@
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-CW-_aDty.js",
-          "size": 239,
-          "gzipSize": 200,
-          "type": "js"
-        },
-        {
-          "url": "/assets/SettingsHeader-Dg1h1LQF.js",
+          "url": "/assets/SettingsHeader-zn4WOB2m.js",
           "size": 361,
-          "gzipSize": 252,
+          "gzipSize": 254,
           "type": "js"
         },
         {
-          "url": "/assets/SettingsFooter-DZqk1cxg.js",
-          "size": 525,
-          "gzipSize": 306,
+          "url": "/assets/MockBanner-BOF0eR6_.js",
+          "size": 239,
+          "gzipSize": 199,
           "type": "js"
         },
         {
-          "url": "/assets/ApiAccessSection-BDUZVfmE.js",
-          "size": 957,
-          "gzipSize": 458,
-          "type": "js"
-        },
-        {
-          "url": "/assets/ProfileSection-BsOkDHwV.js",
+          "url": "/assets/ProfileSection-BEkjmk5R.js",
           "size": 1066,
           "gzipSize": 429,
           "type": "js"
         },
         {
-          "url": "/assets/PreferencesSection-BcDfXCO0.js",
+          "url": "/assets/PreferencesSection-ZQTLLDc8.js",
           "size": 1980,
-          "gzipSize": 590,
+          "gzipSize": 591,
+          "type": "js"
+        },
+        {
+          "url": "/assets/SettingsFooter-DPG_UU4h.js",
+          "size": 525,
+          "gzipSize": 305,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ApiAccessSection-62LuBWRs.js",
+          "size": 957,
+          "gzipSize": 458,
           "type": "js"
         }
       ],
@@ -2891,7 +2731,7 @@
           "found": []
         },
         "fr": {
-          "count": 104,
+          "count": 94,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -2986,17 +2826,7 @@
             "utiliser le schéma de couleurs sombres",
             "utilisez cette clé pour accéder à l'api de benchmarking par programmation.",
             "enregistrer les modifications",
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
@@ -3139,67 +2969,57 @@
           ]
         },
         "team": {
-          "count": 11,
+          "count": 1,
           "found": [
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
-      "pageLeakagePercent": 93.13725490196079
+      "pageLeakagePercent": 92.3913043478261
     },
     {
       "path": "/fr/team",
       "page": "team",
       "locale": "fr",
-      "totalSize": 431266,
-      "totalGzipSize": 135801,
-      "jsSize": 399026,
-      "jsGzipSize": 127994,
-      "cssSize": 23682,
-      "cssGzipSize": 5010,
-      "htmlSize": 8558,
-      "htmlGzipSize": 2797,
+      "totalSize": 427055,
+      "totalGzipSize": 135350,
+      "jsSize": 394579,
+      "jsGzipSize": 127460,
+      "cssSize": 23701,
+      "cssGzipSize": 5015,
+      "htmlSize": 8775,
+      "htmlGzipSize": 2875,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/fr/team",
-          "size": 8558,
-          "gzipSize": 2797,
+          "size": 8775,
+          "gzipSize": 2875,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
+          "url": "/assets/styles-Da-4biMG.css",
+          "size": 23701,
+          "gzipSize": 5015,
           "type": "css"
         },
         {
-          "url": "/assets/team-D_3bjcte.js",
-          "size": 786,
-          "gzipSize": 404,
-          "type": "js"
-        },
-        {
-          "url": "/assets/route-BvKiZQUe.js",
+          "url": "/assets/route-DvkrdUP0.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/index-CSLrgefW.js",
-          "size": 381157,
-          "gzipSize": 120431,
+          "url": "/assets/team-D6plXSzr.js",
+          "size": 786,
+          "gzipSize": 402,
+          "type": "js"
+        },
+        {
+          "url": "/assets/index-C_OWtPvp.js",
+          "size": 376710,
+          "gzipSize": 119899,
           "type": "js"
         },
         {
@@ -3209,21 +3029,21 @@
           "type": "js"
         },
         {
-          "url": "/assets/TeamHeader-CkNtZjGJ.js",
+          "url": "/assets/TeamHeader-ByJrSLa7.js",
           "size": 363,
-          "gzipSize": 253,
+          "gzipSize": 255,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-CW-_aDty.js",
+          "url": "/assets/MockBanner-BOF0eR6_.js",
           "size": 239,
-          "gzipSize": 200,
+          "gzipSize": 199,
           "type": "js"
         },
         {
-          "url": "/assets/TeamGrid-CZMvw6Bd.js",
+          "url": "/assets/TeamGrid-Blur_cw2.js",
           "size": 973,
-          "gzipSize": 459,
+          "gzipSize": 458,
           "type": "js"
         }
       ],
@@ -3233,7 +3053,7 @@
           "found": []
         },
         "fr": {
-          "count": 104,
+          "count": 94,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -3328,17 +3148,7 @@
             "utiliser le schéma de couleurs sombres",
             "utilisez cette clé pour accéder à l'api de benchmarking par programmation.",
             "enregistrer les modifications",
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
@@ -3481,23 +3291,13 @@
           ]
         },
         "team": {
-          "count": 11,
+          "count": 1,
           "found": [
-            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement.",
-            "fondatrice & ingénieure principale",
-            "ancienne ingénieure google avec 10 ans d'expérience dans la construction de systèmes d'internationalisation à grande échelle.",
-            "ingénieur performance",
-            "spécialisé dans l'optimisation des performances javascript et la méthodologie de benchmarking. auparavant chez vercel.",
-            "passionnée par l'expérience développeur et l'éducation. conférencière à react conf, jsconf et i18nnext.",
-            "développeur full-stack",
-            "maintient l'infrastructure de benchmarking et le pipeline ci/cd. contributeur open source à lingui.",
-            "assure la rigueur statistique dans tous les résultats de benchmark. doctorat en statistiques appliquées du mit.",
-            "gestionnaire de communauté",
-            "gère les contributions de la communauté, les partenariats et les événements. expérience en gouvernance open source."
+            "rencontrez les personnes derrière i18n benchmark. une équipe diversifiée unie par une passion commune pour les excellents outils de développement."
           ]
         }
       },
-      "pageLeakagePercent": 89.2156862745098
+      "pageLeakagePercent": 98.91304347826086
     }
   ]
 }

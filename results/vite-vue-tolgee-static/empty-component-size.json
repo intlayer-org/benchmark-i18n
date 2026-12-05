@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-05T04:39:30.041Z",
+  "timestamp": "2026-12-05T19:30:03.251Z",
   "packageName": "vite-vue-tolgee-static",
   "packages": {
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.65.2",
     "@tailwindcss/typography": "0.5.20",
-    "@tailwindcss/vite": "4.3.3",
-    "@tolgee/vue": "7.2.1",
-    "@types/node": "26.4.1",
-    "@vitejs/plugin-vue": "6.0.8",
+    "@tailwindcss/vite": "4.3.5",
+    "@tolgee/vue": "7.4.0",
+    "@types/node": "26.6.11",
+    "@vitejs/plugin-vue": "6.1.1",
     "@vue/tsconfig": "0.9.1",
     "lucide-vue-next": "1.0.0",
-    "rollup-plugin-visualizer": "7.1.1",
-    "tailwindcss": "4.3.3",
+    "rollup-plugin-visualizer": "7.3.0",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2",
-    "vue": "3.5.42",
-    "vue-router": "5.3.1"
+    "vite": "8.4.1",
+    "vue": "3.5.47",
+    "vue-router": "5.6.1"
   },
   "summary": {
     "totalComponents": 1,
-    "totalUnminifiedBytes": 69742,
-    "totalMinifiedBytes": 44999,
-    "totalGzipBytes": 14142
+    "totalUnminifiedBytes": 69694,
+    "totalMinifiedBytes": 44789,
+    "totalGzipBytes": 14037
   },
   "components": [
     {
       "name": "EmptyComponent.vue",
       "category": "Synthetic",
-      "unminifiedBytes": 69742,
-      "unminifiedGzipBytes": 18011,
-      "minifiedBytes": 44999,
-      "minifiedGzipBytes": 14142
+      "unminifiedBytes": 69694,
+      "unminifiedGzipBytes": 17961,
+      "minifiedBytes": 44789,
+      "minifiedGzipBytes": 14037
     }
   ]
 }

@@ -2,8 +2,314 @@
   "library": "next-i18next",
   "package": "next-i18next",
   "framework": "nextjs",
-  "totalVersions": 1,
+  "totalVersions": 2,
   "versions": [
+    {
+      "version": "16.5.2",
+      "updatedAt": "2026-12-05T19:29:58.430Z",
+      "inferred": false,
+      "global": {
+        "version": "16.5.2",
+        "libSize": {
+          "status": "ok",
+          "gzip": 21783,
+          "minified": 73692,
+          "unminified": 104531
+        }
+      },
+      "static": {
+        "overallStatus": "partial",
+        "pageBundle": {
+          "status": "ok",
+          "byLocale": {
+            "en": {
+              "jsGzip": {
+                "avg": 235933.1,
+                "median": 235835.5,
+                "min": 235709,
+                "max": 236469
+              },
+              "localeLeakPct": {
+                "avg": 53.846153846153854,
+                "median": 53.84615384615385,
+                "min": 53.84615384615385,
+                "max": 53.84615384615385
+              },
+              "pageLeakPct": {
+                "avg": 89.77925809822361,
+                "median": 88.50574712643679,
+                "min": 81.60919540229885,
+                "max": 97.72727272727273
+              },
+              "otherPageContentLeakPct": {
+                "avg": 89.77925809822361,
+                "median": 88.50574712643679,
+                "min": 81.60919540229885,
+                "max": 97.72727272727273
+              }
+            },
+            "fr": {
+              "jsGzip": {
+                "avg": 235933.1,
+                "median": 235835.5,
+                "min": 235709,
+                "max": 236469
+              },
+              "localeLeakPct": {
+                "avg": 46.153846153846146,
+                "median": 46.15384615384615,
+                "min": 46.15384615384615,
+                "max": 46.15384615384615
+              },
+              "pageLeakPct": {
+                "avg": 89.81248810203694,
+                "median": 89.70588235294119,
+                "min": 84.31372549019608,
+                "max": 98.05825242718447
+              },
+              "otherPageContentLeakPct": {
+                "avg": 89.81248810203694,
+                "median": 89.70588235294119,
+                "min": 84.31372549019608,
+                "max": 98.05825242718447
+              }
+            }
+          },
+          "jsGzipMin": 235709,
+          "jsGzipAvg": 235933.1,
+          "jsGzipMax": 236469,
+          "localeLeakAvgPct": 50.00000000000002,
+          "pageLeakAvgPct": 89.79587310013028,
+          "otherPageContentLeakAvgPct": 89.79587310013028
+        },
+        "components": {
+          "status": "ok",
+          "gzipMin": 87896,
+          "gzipAvg": 90181.94117647059,
+          "gzipMax": 92247,
+          "count": 34
+        }
+      },
+      "dynamic": {
+        "overallStatus": "partial",
+        "pageBundle": {
+          "status": "ok",
+          "byLocale": {
+            "en": {
+              "jsGzip": {
+                "avg": 174973.1,
+                "median": 174880,
+                "min": 174753,
+                "max": 175516
+              },
+              "localeLeakPct": {
+                "avg": 0,
+                "median": 0,
+                "min": 0,
+                "max": 0
+              },
+              "pageLeakPct": {
+                "avg": 89.77925809822361,
+                "median": 88.50574712643679,
+                "min": 81.60919540229885,
+                "max": 97.72727272727273
+              },
+              "otherPageContentLeakPct": {
+                "avg": 89.77925809822361,
+                "median": 88.50574712643679,
+                "min": 81.60919540229885,
+                "max": 97.72727272727273
+              }
+            },
+            "fr": {
+              "jsGzip": {
+                "avg": 183650.1,
+                "median": 183557,
+                "min": 183430,
+                "max": 184193
+              },
+              "localeLeakPct": {
+                "avg": 46.153846153846146,
+                "median": 46.15384615384615,
+                "min": 46.15384615384615,
+                "max": 46.15384615384615
+              },
+              "pageLeakPct": {
+                "avg": 89.81248810203694,
+                "median": 89.70588235294119,
+                "min": 84.31372549019608,
+                "max": 98.05825242718447
+              },
+              "otherPageContentLeakPct": {
+                "avg": 89.81248810203694,
+                "median": 89.70588235294119,
+                "min": 84.31372549019608,
+                "max": 98.05825242718447
+              }
+            }
+          },
+          "jsGzipMin": 174753,
+          "jsGzipAvg": 179311.6,
+          "jsGzipMax": 184193,
+          "localeLeakAvgPct": 23.076923076923073,
+          "pageLeakAvgPct": 89.79587310013028,
+          "otherPageContentLeakAvgPct": 89.79587310013028
+        },
+        "components": {
+          "status": "ok",
+          "gzipMin": 26520,
+          "gzipAvg": 29025.941176470587,
+          "gzipMax": 31213,
+          "count": 34
+        }
+      },
+      "scoped-static": {
+        "overallStatus": "partial",
+        "pageBundle": {
+          "status": "ok",
+          "byLocale": {
+            "en": {
+              "jsGzip": {
+                "avg": 237327.2,
+                "median": 237228.5,
+                "min": 237100,
+                "max": 237888
+              },
+              "localeLeakPct": {
+                "avg": 53.846153846153854,
+                "median": 53.84615384615385,
+                "min": 53.84615384615385,
+                "max": 53.84615384615385
+              },
+              "pageLeakPct": {
+                "avg": 89.77925809822361,
+                "median": 88.50574712643679,
+                "min": 81.60919540229885,
+                "max": 97.72727272727273
+              },
+              "otherPageContentLeakPct": {
+                "avg": 89.77925809822361,
+                "median": 88.50574712643679,
+                "min": 81.60919540229885,
+                "max": 97.72727272727273
+              }
+            },
+            "fr": {
+              "jsGzip": {
+                "avg": 237327.2,
+                "median": 237228.5,
+                "min": 237100,
+                "max": 237888
+              },
+              "localeLeakPct": {
+                "avg": 46.153846153846146,
+                "median": 46.15384615384615,
+                "min": 46.15384615384615,
+                "max": 46.15384615384615
+              },
+              "pageLeakPct": {
+                "avg": 89.81248810203694,
+                "median": 89.70588235294119,
+                "min": 84.31372549019608,
+                "max": 98.05825242718447
+              },
+              "otherPageContentLeakPct": {
+                "avg": 89.81248810203694,
+                "median": 89.70588235294119,
+                "min": 84.31372549019608,
+                "max": 98.05825242718447
+              }
+            }
+          },
+          "jsGzipMin": 237100,
+          "jsGzipAvg": 237327.2,
+          "jsGzipMax": 237888,
+          "localeLeakAvgPct": 50.00000000000002,
+          "pageLeakAvgPct": 89.79587310013028,
+          "otherPageContentLeakAvgPct": 89.79587310013028
+        },
+        "components": {
+          "status": "ok",
+          "gzipMin": 87801,
+          "gzipAvg": 90034.91176470589,
+          "gzipMax": 92032,
+          "count": 34
+        }
+      },
+      "scoped-dynamic": {
+        "overallStatus": "partial",
+        "pageBundle": {
+          "status": "ok",
+          "byLocale": {
+            "en": {
+              "jsGzip": {
+                "avg": 171371.2,
+                "median": 171273.5,
+                "min": 171142,
+                "max": 171934
+              },
+              "localeLeakPct": {
+                "avg": 0,
+                "median": 0,
+                "min": 0,
+                "max": 0
+              },
+              "pageLeakPct": {
+                "avg": 0,
+                "median": 0,
+                "min": 0,
+                "max": 0
+              },
+              "otherPageContentLeakPct": {
+                "avg": 0,
+                "median": 0,
+                "min": 0,
+                "max": 0
+              }
+            },
+            "fr": {
+              "jsGzip": {
+                "avg": 171371.2,
+                "median": 171273.5,
+                "min": 171142,
+                "max": 171934
+              },
+              "localeLeakPct": {
+                "avg": 0,
+                "median": 0,
+                "min": 0,
+                "max": 0
+              },
+              "pageLeakPct": {
+                "avg": 0,
+                "median": 0,
+                "min": 0,
+                "max": 0
+              },
+              "otherPageContentLeakPct": {
+                "avg": 0,
+                "median": 0,
+                "min": 0,
+                "max": 0
+              }
+            }
+          },
+          "jsGzipMin": 171142,
+          "jsGzipAvg": 171371.2,
+          "jsGzipMax": 171934,
+          "localeLeakAvgPct": 0,
+          "pageLeakAvgPct": 0,
+          "otherPageContentLeakAvgPct": 0
+        },
+        "components": {
+          "status": "ok",
+          "gzipMin": 27612,
+          "gzipAvg": 30130.735294117647,
+          "gzipMax": 32306,
+          "count": 34
+        }
+      }
+    },
     {
       "version": "16.3.0",
       "updatedAt": "2026-12-05T04:31:30.318Z",

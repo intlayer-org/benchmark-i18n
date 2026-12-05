@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-12-05T04:36:09.637Z",
+  "timestamp": "2026-12-05T19:35:04.591Z",
   "packageName": "vite-svelte-i18n-dynamic",
   "packages": {
-    "@playwright/test": "1.63.0",
-    "@sveltejs/vite-plugin-svelte": "7.3.0",
+    "@playwright/test": "1.65.2",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
     "@tailwindcss/typography": "0.5.20",
-    "@tailwindcss/vite": "4.3.3",
-    "@tsconfig/svelte": "5.0.8",
-    "@types/node": "26.4.1",
-    "bun": "1.4.2",
+    "@tailwindcss/vite": "4.3.5",
+    "@tsconfig/svelte": "5.0.9",
+    "@types/node": "26.6.11",
+    "bun": "1.4.5",
     "lucide-svelte": "1.0.1",
-    "svelte": "5.57.0",
-    "svelte-check": "4.7.6",
+    "svelte": "5.60.2",
+    "svelte-check": "4.7.9",
     "svelte-i18n": "4.0.1",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2"
+    "vite": "8.4.1"
   },
   "framework": "svelte",
   "summary": {
     "totalComponents": 1,
-    "totalUnminifiedBytes": 90538,
-    "totalMinifiedBytes": 65867,
-    "totalGzipBytes": 17000
+    "totalUnminifiedBytes": 90564,
+    "totalMinifiedBytes": 65669,
+    "totalGzipBytes": 16985
   },
   "components": [
     {
       "name": "EmptyComponent.svelte",
       "category": "Synthetic",
-      "unminifiedBytes": 90538,
-      "unminifiedGzipBytes": 20459,
-      "minifiedBytes": 65867,
-      "minifiedGzipBytes": 17000
+      "unminifiedBytes": 90564,
+      "unminifiedGzipBytes": 20455,
+      "minifiedBytes": 65669,
+      "minifiedGzipBytes": 16985
     }
   ]
 }

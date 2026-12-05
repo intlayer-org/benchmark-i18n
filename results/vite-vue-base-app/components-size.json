@@ -1,26 +1,26 @@
 {
-  "timestamp": "2026-12-05T04:38:54.124Z",
+  "timestamp": "2026-12-05T19:36:08.423Z",
   "packageName": "vite-vue-base-app",
   "packages": {
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.65.2",
     "@tailwindcss/typography": "0.5.20",
-    "@tailwindcss/vite": "4.3.3",
-    "@types/node": "26.4.1",
-    "@vitejs/plugin-vue": "6.0.8",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "26.6.11",
+    "@vitejs/plugin-vue": "6.1.1",
     "@vue/tsconfig": "0.9.1",
     "lucide-vue-next": "1.0.0",
-    "rollup-plugin-visualizer": "7.1.1",
-    "tailwindcss": "4.3.3",
+    "rollup-plugin-visualizer": "7.3.0",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2",
-    "vue": "3.5.42",
-    "vue-router": "5.3.1"
+    "vite": "8.4.1",
+    "vue": "3.5.47",
+    "vue-router": "5.6.1"
   },
   "summary": {
     "totalComponents": 60,
     "totalUnminifiedBytes": 138649,
-    "totalMinifiedBytes": 109169,
-    "totalGzipBytes": 52407
+    "totalMinifiedBytes": 109166,
+    "totalGzipBytes": 52404
   },
   "components": [
     {
@@ -28,8 +28,8 @@
       "category": "Shared",
       "unminifiedBytes": 15165,
       "unminifiedGzipBytes": 4342,
-      "minifiedBytes": 10980,
-      "minifiedGzipBytes": 3949
+      "minifiedBytes": 10977,
+      "minifiedGzipBytes": 3946
     },
     {
       "name": "Header.vue",

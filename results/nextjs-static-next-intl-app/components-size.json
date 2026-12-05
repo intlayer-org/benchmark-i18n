@@ -1,304 +1,304 @@
 {
-  "timestamp": "2026-12-05T04:33:34.035Z",
+  "timestamp": "2026-12-05T19:29:52.779Z",
   "packageName": "nextjs-static-next-intl-app",
   "packages": {
-    "@playwright/test": "1.63.0",
-    "@tailwindcss/postcss": "4.2.4",
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/postcss": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
-    "@types/node": "26.4.1",
-    "@types/react": "19.3.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.1",
-    "bun": "1.4.2",
-    "eslint": "10.10.0",
-    "eslint-config-next": "16.3.4",
-    "lucide-react": "1.43.0",
-    "next": "16.3.4",
-    "next-intl": "4.14.2",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "tailwindcss": "4.3.3",
+    "@vitejs/plugin-react": "6.3.1",
+    "bun": "1.4.5",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.0",
+    "lucide-react": "1.88.0",
+    "next": "16.5.0",
+    "next-intl": "4.16.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2"
+    "vite": "8.4.1"
   },
   "summary": {
     "totalComponents": 34,
-    "totalUnminifiedBytes": 3204183,
-    "totalMinifiedBytes": 2719541,
-    "totalGzipBytes": 713729
+    "totalUnminifiedBytes": 3162643,
+    "totalMinifiedBytes": 2690561,
+    "totalGzipBytes": 713204
   },
   "components": [
     {
       "name": "Header.tsx",
       "category": "Shared",
-      "unminifiedBytes": 106743,
-      "unminifiedGzipBytes": 26382,
-      "minifiedBytes": 89885,
-      "minifiedGzipBytes": 24008
+      "unminifiedBytes": 105406,
+      "unminifiedGzipBytes": 26341,
+      "minifiedBytes": 88935,
+      "minifiedGzipBytes": 23983
     },
     {
       "name": "UnderstandingImpact.tsx",
       "category": "pages",
-      "unminifiedBytes": 101005,
-      "unminifiedGzipBytes": 24187,
-      "minifiedBytes": 85626,
-      "minifiedGzipBytes": 22154
+      "unminifiedBytes": 99668,
+      "unminifiedGzipBytes": 24145,
+      "minifiedBytes": 84694,
+      "minifiedGzipBytes": 22142
     },
     {
       "name": "PreferencesSection.tsx",
       "category": "pages",
-      "unminifiedBytes": 101007,
-      "unminifiedGzipBytes": 24214,
-      "minifiedBytes": 85592,
-      "minifiedGzipBytes": 22203
+      "unminifiedBytes": 99670,
+      "unminifiedGzipBytes": 24173,
+      "minifiedBytes": 84662,
+      "minifiedGzipBytes": 22180
     },
     {
       "name": "PricingTiers.tsx",
       "category": "pages",
-      "unminifiedBytes": 100965,
-      "unminifiedGzipBytes": 24367,
-      "minifiedBytes": 85586,
-      "minifiedGzipBytes": 22330
+      "unminifiedBytes": 99628,
+      "unminifiedGzipBytes": 24323,
+      "minifiedBytes": 84654,
+      "minifiedGzipBytes": 22321
     },
     {
       "name": "OpenPositions.tsx",
       "category": "pages",
-      "unminifiedBytes": 100791,
-      "unminifiedGzipBytes": 24225,
-      "minifiedBytes": 85426,
-      "minifiedGzipBytes": 22217
+      "unminifiedBytes": 99454,
+      "unminifiedGzipBytes": 24185,
+      "minifiedBytes": 84496,
+      "minifiedGzipBytes": 22196
     },
     {
       "name": "ContactForm.tsx",
       "category": "pages",
-      "unminifiedBytes": 100752,
-      "unminifiedGzipBytes": 24214,
-      "minifiedBytes": 85263,
-      "minifiedGzipBytes": 22181
+      "unminifiedBytes": 99415,
+      "unminifiedGzipBytes": 24166,
+      "minifiedBytes": 84333,
+      "minifiedGzipBytes": 22150
     },
     {
       "name": "Footer.tsx",
       "category": "Shared",
-      "unminifiedBytes": 100918,
-      "unminifiedGzipBytes": 24399,
-      "minifiedBytes": 85238,
-      "minifiedGzipBytes": 22305
+      "unminifiedBytes": 99581,
+      "unminifiedGzipBytes": 24358,
+      "minifiedBytes": 84307,
+      "minifiedGzipBytes": 22309
     },
     {
       "name": "BlogList.tsx",
       "category": "pages",
-      "unminifiedBytes": 100293,
-      "unminifiedGzipBytes": 24147,
-      "minifiedBytes": 84956,
-      "minifiedGzipBytes": 22109
+      "unminifiedBytes": 98956,
+      "unminifiedGzipBytes": 24105,
+      "minifiedBytes": 84024,
+      "minifiedGzipBytes": 22098
     },
     {
       "name": "ProductsGrid.tsx",
       "category": "pages",
-      "unminifiedBytes": 100171,
-      "unminifiedGzipBytes": 24136,
-      "minifiedBytes": 84819,
-      "minifiedGzipBytes": 22111
+      "unminifiedBytes": 98834,
+      "unminifiedGzipBytes": 24093,
+      "minifiedBytes": 83887,
+      "minifiedGzipBytes": 22100
     },
     {
       "name": "ResultsTable.tsx",
       "category": "pages",
-      "unminifiedBytes": 100133,
-      "unminifiedGzipBytes": 24100,
-      "minifiedBytes": 84785,
-      "minifiedGzipBytes": 22060
+      "unminifiedBytes": 98796,
+      "unminifiedGzipBytes": 24057,
+      "minifiedBytes": 83853,
+      "minifiedGzipBytes": 22048
     },
     {
       "name": "TeamGrid.tsx",
       "category": "pages",
-      "unminifiedBytes": 99964,
-      "unminifiedGzipBytes": 24107,
-      "minifiedBytes": 84628,
-      "minifiedGzipBytes": 22068
+      "unminifiedBytes": 98627,
+      "unminifiedGzipBytes": 24063,
+      "minifiedBytes": 83696,
+      "minifiedGzipBytes": 22063
     },
     {
       "name": "ThemeToggle.tsx",
       "category": "Shared",
-      "unminifiedBytes": 100156,
-      "unminifiedGzipBytes": 24230,
-      "minifiedBytes": 84406,
-      "minifiedGzipBytes": 22083
+      "unminifiedBytes": 98819,
+      "unminifiedGzipBytes": 24188,
+      "minifiedBytes": 83476,
+      "minifiedGzipBytes": 22067
     },
     {
       "name": "WhyItMatters.tsx",
       "category": "pages",
-      "unminifiedBytes": 99618,
-      "unminifiedGzipBytes": 23939,
-      "minifiedBytes": 84277,
-      "minifiedGzipBytes": 21912
+      "unminifiedBytes": 98281,
+      "unminifiedGzipBytes": 23899,
+      "minifiedBytes": 83345,
+      "minifiedGzipBytes": 21904
     },
     {
       "name": "FAQList.tsx",
       "category": "pages",
-      "unminifiedBytes": 99473,
-      "unminifiedGzipBytes": 23996,
-      "minifiedBytes": 84149,
-      "minifiedGzipBytes": 21947
+      "unminifiedBytes": 98136,
+      "unminifiedGzipBytes": 23959,
+      "minifiedBytes": 83217,
+      "minifiedGzipBytes": 21939
     },
     {
       "name": "Hero.tsx",
       "category": "pages",
-      "unminifiedBytes": 99515,
-      "unminifiedGzipBytes": 24057,
-      "minifiedBytes": 84086,
-      "minifiedGzipBytes": 22017
+      "unminifiedBytes": 98178,
+      "unminifiedGzipBytes": 24014,
+      "minifiedBytes": 83154,
+      "minifiedGzipBytes": 21998
     },
     {
       "name": "WhatWeMeasure.tsx",
       "category": "pages",
-      "unminifiedBytes": 99392,
-      "unminifiedGzipBytes": 23962,
-      "minifiedBytes": 84045,
-      "minifiedGzipBytes": 21940
+      "unminifiedBytes": 98055,
+      "unminifiedGzipBytes": 23922,
+      "minifiedBytes": 83113,
+      "minifiedGzipBytes": 21929
     },
     {
       "name": "ProfileSection.tsx",
       "category": "pages",
-      "unminifiedBytes": 99405,
-      "unminifiedGzipBytes": 23973,
-      "minifiedBytes": 83996,
-      "minifiedGzipBytes": 21949
+      "unminifiedBytes": 98068,
+      "unminifiedGzipBytes": 23930,
+      "minifiedBytes": 83066,
+      "minifiedGzipBytes": 21923
     },
     {
       "name": "ApiAccessSection.tsx",
       "category": "pages",
-      "unminifiedBytes": 99331,
-      "unminifiedGzipBytes": 24027,
-      "minifiedBytes": 83963,
-      "minifiedGzipBytes": 22006
+      "unminifiedBytes": 97994,
+      "unminifiedGzipBytes": 23985,
+      "minifiedBytes": 83033,
+      "minifiedGzipBytes": 21983
     },
     {
       "name": "CareersBenefits.tsx",
       "category": "pages",
-      "unminifiedBytes": 98966,
-      "unminifiedGzipBytes": 23895,
-      "minifiedBytes": 83618,
-      "minifiedGzipBytes": 21860
+      "unminifiedBytes": 97629,
+      "unminifiedGzipBytes": 23857,
+      "minifiedBytes": 82686,
+      "minifiedGzipBytes": 21848
     },
     {
       "name": "AboutGrid.tsx",
       "category": "pages",
-      "unminifiedBytes": 98935,
-      "unminifiedGzipBytes": 23848,
-      "minifiedBytes": 83612,
-      "minifiedGzipBytes": 21821
+      "unminifiedBytes": 97598,
+      "unminifiedGzipBytes": 23811,
+      "minifiedBytes": 82680,
+      "minifiedGzipBytes": 21810
     },
     {
       "name": "ContactHeader.tsx",
       "category": "pages",
-      "unminifiedBytes": 98901,
-      "unminifiedGzipBytes": 23920,
-      "minifiedBytes": 83554,
-      "minifiedGzipBytes": 21903
+      "unminifiedBytes": 97564,
+      "unminifiedGzipBytes": 23885,
+      "minifiedBytes": 82624,
+      "minifiedGzipBytes": 21888
     },
     {
       "name": "AboutHeader.tsx",
       "category": "pages",
-      "unminifiedBytes": 98925,
-      "unminifiedGzipBytes": 23858,
-      "minifiedBytes": 83506,
-      "minifiedGzipBytes": 21821
+      "unminifiedBytes": 97588,
+      "unminifiedGzipBytes": 23821,
+      "minifiedBytes": 82575,
+      "minifiedGzipBytes": 21807
     },
     {
       "name": "PricingHeader.tsx",
       "category": "pages",
-      "unminifiedBytes": 98805,
-      "unminifiedGzipBytes": 23855,
-      "minifiedBytes": 83458,
-      "minifiedGzipBytes": 21839
+      "unminifiedBytes": 97468,
+      "unminifiedGzipBytes": 23820,
+      "minifiedBytes": 82528,
+      "minifiedGzipBytes": 21825
     },
     {
       "name": "SettingsHeader.tsx",
       "category": "pages",
-      "unminifiedBytes": 98780,
-      "unminifiedGzipBytes": 23864,
-      "minifiedBytes": 83399,
-      "minifiedGzipBytes": 21835
+      "unminifiedBytes": 97443,
+      "unminifiedGzipBytes": 23831,
+      "minifiedBytes": 82469,
+      "minifiedGzipBytes": 21825
     },
     {
       "name": "SettingsFooter.tsx",
       "category": "pages",
-      "unminifiedBytes": 98722,
-      "unminifiedGzipBytes": 23847,
-      "minifiedBytes": 83399,
-      "minifiedGzipBytes": 21827
+      "unminifiedBytes": 97385,
+      "unminifiedGzipBytes": 23810,
+      "minifiedBytes": 82467,
+      "minifiedGzipBytes": 21812
     },
     {
       "name": "ProductsHeader.tsx",
       "category": "pages",
-      "unminifiedBytes": 98778,
-      "unminifiedGzipBytes": 23870,
-      "minifiedBytes": 83397,
-      "minifiedGzipBytes": 21840
+      "unminifiedBytes": 97441,
+      "unminifiedGzipBytes": 23837,
+      "minifiedBytes": 82467,
+      "minifiedGzipBytes": 21831
     },
     {
       "name": "FAQHeader.tsx",
       "category": "pages",
-      "unminifiedBytes": 98726,
-      "unminifiedGzipBytes": 23845,
-      "minifiedBytes": 83390,
-      "minifiedGzipBytes": 21826
+      "unminifiedBytes": 97389,
+      "unminifiedGzipBytes": 23810,
+      "minifiedBytes": 82460,
+      "minifiedGzipBytes": 21810
     },
     {
       "name": "BlogHeader.tsx",
       "category": "pages",
-      "unminifiedBytes": 98749,
-      "unminifiedGzipBytes": 23860,
-      "minifiedBytes": 83384,
-      "minifiedGzipBytes": 21835
+      "unminifiedBytes": 97412,
+      "unminifiedGzipBytes": 23825,
+      "minifiedBytes": 82454,
+      "minifiedGzipBytes": 21825
     },
     {
       "name": "TeamHeader.tsx",
       "category": "pages",
-      "unminifiedBytes": 98721,
-      "unminifiedGzipBytes": 23850,
-      "minifiedBytes": 83383,
-      "minifiedGzipBytes": 21831
+      "unminifiedBytes": 97384,
+      "unminifiedGzipBytes": 23815,
+      "minifiedBytes": 82453,
+      "minifiedGzipBytes": 21815
     },
     {
       "name": "CareersHeader.tsx",
       "category": "pages",
-      "unminifiedBytes": 98720,
-      "unminifiedGzipBytes": 23839,
-      "minifiedBytes": 83376,
-      "minifiedGzipBytes": 21823
+      "unminifiedBytes": 97383,
+      "unminifiedGzipBytes": 23805,
+      "minifiedBytes": 82446,
+      "minifiedGzipBytes": 21807
     },
     {
       "name": "MockBanner.tsx",
       "category": "Shared",
-      "unminifiedBytes": 98354,
-      "unminifiedGzipBytes": 23749,
-      "minifiedBytes": 83035,
-      "minifiedGzipBytes": 21724
+      "unminifiedBytes": 97017,
+      "unminifiedGzipBytes": 23707,
+      "minifiedBytes": 82105,
+      "minifiedGzipBytes": 21709
     },
     {
       "name": "LocaleSwitcher.tsx",
       "category": "Shared",
-      "unminifiedBytes": 37302,
-      "unminifiedGzipBytes": 10597,
-      "minifiedBytes": 35180,
-      "minifiedGzipBytes": 10331
+      "unminifiedBytes": 37271,
+      "unminifiedGzipBytes": 10570,
+      "minifiedBytes": 35146,
+      "minifiedGzipBytes": 10302
     },
     {
       "name": "Link.tsx",
       "category": "Shared",
-      "unminifiedBytes": 36974,
-      "unminifiedGzipBytes": 10380,
-      "minifiedBytes": 34816,
-      "minifiedGzipBytes": 10117
+      "unminifiedBytes": 36943,
+      "unminifiedGzipBytes": 10352,
+      "minifiedBytes": 34782,
+      "minifiedGzipBytes": 10089
     },
     {
       "name": "AppProviders.tsx",
       "category": "Shared",
-      "unminifiedBytes": 36193,
-      "unminifiedGzipBytes": 10117,
-      "minifiedBytes": 34308,
-      "minifiedGzipBytes": 9896
+      "unminifiedBytes": 36162,
+      "unminifiedGzipBytes": 10089,
+      "minifiedBytes": 34274,
+      "minifiedGzipBytes": 9868
     }
   ]
 }

@@ -1,42 +1,42 @@
 {
-  "timestamp": "2026-12-05T04:39:04.675Z",
+  "timestamp": "2026-12-05T19:34:04.339Z",
   "packageName": "vite-react-use-intl-static",
   "packages": {
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.65.2",
     "@tailwindcss/typography": "0.5.20",
-    "@tailwindcss/vite": "4.3.3",
-    "@testing-library/dom": "10.4.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@testing-library/dom": "10.4.2",
     "@testing-library/react": "16.3.3",
-    "@types/node": "26.4.1",
-    "@types/react": "19.3.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.1",
-    "bun": "1.4.2",
-    "jsdom": "30.0.1",
-    "lucide-react": "1.43.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "react-router-dom": "7.14.2",
-    "rollup-plugin-visualizer": "7.1.1",
-    "tailwindcss": "4.3.3",
+    "@vitejs/plugin-react": "6.3.1",
+    "bun": "1.4.5",
+    "jsdom": "31.0.1",
+    "lucide-react": "1.88.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.7",
+    "rollup-plugin-visualizer": "7.3.0",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "use-intl": "4.14.2",
-    "vite": "8.2.2"
+    "use-intl": "4.15.1",
+    "vite": "8.4.1"
   },
   "summary": {
     "totalComponents": 1,
-    "totalUnminifiedBytes": 67306,
-    "totalMinifiedBytes": 52818,
-    "totalGzipBytes": 13305
+    "totalUnminifiedBytes": 65938,
+    "totalMinifiedBytes": 51856,
+    "totalGzipBytes": 13262
   },
   "components": [
     {
       "name": "EmptyComponent.tsx",
       "category": "Synthetic",
-      "unminifiedBytes": 67306,
-      "unminifiedGzipBytes": 15267,
-      "minifiedBytes": 52818,
-      "minifiedGzipBytes": 13305
+      "unminifiedBytes": 65938,
+      "unminifiedGzipBytes": 15200,
+      "minifiedBytes": 51856,
+      "minifiedGzipBytes": 13262
     }
   ]
 }

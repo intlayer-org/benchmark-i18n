@@ -1,42 +1,42 @@
 {
-  "timestamp": "2026-12-05T04:32:07.943Z",
+  "timestamp": "2026-12-05T19:25:49.079Z",
   "packageName": "nextjs-static-next-intlayer-app",
   "packages": {
-    "@intlayer/swc": "9.8.3",
-    "@playwright/test": "1.63.0",
-    "@tailwindcss/postcss": "4.2.4",
+    "@intlayer/swc": "9.10.0",
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/postcss": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
-    "@types/node": "26.4.1",
-    "@types/react": "19.3.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "bun": "1.4.2",
-    "eslint": "10.10.0",
-    "eslint-config-next": "16.3.4",
-    "intlayer": "9.8.3",
-    "lucide-react": "1.43.0",
-    "next": "16.3.4",
-    "next-intlayer": "9.8.3",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "tailwindcss": "4.3.3",
+    "bun": "1.4.5",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.0",
+    "intlayer": "9.10.0",
+    "lucide-react": "1.88.0",
+    "next": "16.5.0",
+    "next-intlayer": "9.10.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2",
-    "vite-intlayer": "9.8.3"
+    "vite": "8.4.1",
+    "vite-intlayer": "9.10.0"
   },
   "summary": {
     "totalComponents": 1,
-    "totalUnminifiedBytes": 26670,
-    "totalMinifiedBytes": 15319,
-    "totalGzipBytes": 5211
+    "totalUnminifiedBytes": 27333,
+    "totalMinifiedBytes": 15574,
+    "totalGzipBytes": 5303
   },
   "components": [
     {
       "name": "EmptyComponent.tsx",
       "category": "Synthetic",
-      "unminifiedBytes": 26670,
-      "unminifiedGzipBytes": 6901,
-      "minifiedBytes": 15319,
-      "minifiedGzipBytes": 5211
+      "unminifiedBytes": 27333,
+      "unminifiedGzipBytes": 7085,
+      "minifiedBytes": 15574,
+      "minifiedGzipBytes": 5303
     }
   ]
 }

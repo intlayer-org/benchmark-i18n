@@ -1,43 +1,43 @@
 {
-  "timestamp": "2026-12-05T04:35:20.064Z",
+  "timestamp": "2026-12-05T19:26:22.439Z",
   "packageName": "nextjs-static-lingui-app",
   "packages": {
-    "@lingui/cli": "6.6.0",
-    "@lingui/core": "6.6.0",
-    "@lingui/format-json": "6.6.0",
-    "@lingui/react": "6.6.0",
-    "@playwright/test": "1.63.0",
-    "@tailwindcss/postcss": "4.2.4",
+    "@lingui/cli": "6.12.0",
+    "@lingui/core": "6.12.0",
+    "@lingui/format-json": "6.12.0",
+    "@lingui/react": "6.12.0",
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/postcss": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
-    "@types/node": "26.4.1",
-    "@types/react": "19.3.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.1",
-    "bun": "1.4.2",
-    "eslint": "10.10.0",
-    "eslint-config-next": "16.3.4",
-    "lucide-react": "1.43.0",
-    "next": "16.3.4",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "tailwindcss": "4.3.3",
+    "@vitejs/plugin-react": "6.3.1",
+    "bun": "1.4.5",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.0",
+    "lucide-react": "1.88.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2"
+    "vite": "8.4.1"
   },
   "summary": {
     "totalComponents": 1,
-    "totalUnminifiedBytes": 52348,
-    "totalMinifiedBytes": 38195,
-    "totalGzipBytes": 11952
+    "totalUnminifiedBytes": 55077,
+    "totalMinifiedBytes": 39985,
+    "totalGzipBytes": 12486
   },
   "components": [
     {
       "name": "EmptyComponent.tsx",
       "category": "Synthetic",
-      "unminifiedBytes": 52348,
-      "unminifiedGzipBytes": 14154,
-      "minifiedBytes": 38195,
-      "minifiedGzipBytes": 11952
+      "unminifiedBytes": 55077,
+      "unminifiedGzipBytes": 14823,
+      "minifiedBytes": 39985,
+      "minifiedGzipBytes": 12486
     }
   ]
 }

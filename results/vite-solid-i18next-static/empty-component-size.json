@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-05T04:38:15.751Z",
+  "timestamp": "2026-12-05T19:33:00.931Z",
   "packageName": "vite-solid-i18next-static",
   "packages": {
     "@mbarzda/solid-i18next": "1.4.1",
-    "@playwright/test": "1.63.0",
-    "@solidjs/router": "1.0.0",
+    "@playwright/test": "1.65.2",
+    "@solidjs/router": "1.0.3",
     "@tailwindcss/typography": "0.5.20",
-    "@tailwindcss/vite": "4.3.3",
-    "@types/node": "26.4.1",
-    "bun": "1.4.2",
-    "i18next": "26.4.2",
-    "i18next-browser-languagedetector": "8.2.1",
-    "solid-js": "1.9.15",
-    "tailwindcss": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "26.6.11",
+    "bun": "1.4.5",
+    "i18next": "27.2.11",
+    "i18next-browser-languagedetector": "8.3.1",
+    "solid-js": "1.9.20",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2",
-    "vite-plugin-solid": "2.11.14"
+    "vite": "8.4.1",
+    "vite-plugin-solid": "2.11.17"
   },
   "summary": {
     "totalComponents": 1,
-    "totalUnminifiedBytes": 75352,
-    "totalMinifiedBytes": 53487,
-    "totalGzipBytes": 15257
+    "totalUnminifiedBytes": 87824,
+    "totalMinifiedBytes": 62398,
+    "totalGzipBytes": 17872
   },
   "components": [
     {
       "name": "EmptyComponent.tsx",
       "category": "Synthetic",
-      "unminifiedBytes": 75352,
-      "unminifiedGzipBytes": 18662,
-      "minifiedBytes": 53487,
-      "minifiedGzipBytes": 15257
+      "unminifiedBytes": 87824,
+      "unminifiedGzipBytes": 21981,
+      "minifiedBytes": 62398,
+      "minifiedGzipBytes": 17872
     }
   ]
 }

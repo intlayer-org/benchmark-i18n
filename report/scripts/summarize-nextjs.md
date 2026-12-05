@@ -40,14 +40,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 9.8.3 | 11.6 KB | 37.1 KB |
+| 9.10.0 | 11.7 KB | 37.6 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 222.7 KB | 50.0% | 90.0% | 85.0 KB | 14.0 ms | 3.7 ms | 15.9 ms | 11.1 ms |
-| Dynamic | ✅ | 222.7 KB | 50.0% | 90.0% | 12.3 KB | 15.5 ms | 4.0 ms | 16.9 ms | 11.8 ms |
-| Scoped Static | ↳ Static | 222.7 KB | 50.0% | 90.0% | 85.0 KB | 14.0 ms | 3.7 ms | 15.9 ms | 11.1 ms |
-| Scoped Dynamic | ↳ Dynamic | 222.7 KB | 50.0% | 90.0% | 12.3 KB | 15.5 ms | 4.0 ms | 16.9 ms | 11.8 ms |
+| Static | ✅ | 226.1 KB | 50.0% | 90.0% | 88.0 KB | 14.0 ms | 3.7 ms | 15.9 ms | 11.1 ms |
+| Dynamic | ✅ | 226.1 KB | 50.0% | 90.0% | 12.5 KB | 15.5 ms | 4.0 ms | 16.9 ms | 11.8 ms |
+| Scoped Static | ↳ Static | 226.1 KB | 50.0% | 90.0% | 88.0 KB | 14.0 ms | 3.7 ms | 15.9 ms | 11.1 ms |
+| Scoped Dynamic | ↳ Dynamic | 226.1 KB | 50.0% | 90.0% | 12.5 KB | 15.5 ms | 4.0 ms | 16.9 ms | 11.8 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -56,31 +56,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 224.0 KB | 54.4% | 80.0% |
-| `/en/about` | 222.6 KB | 54.4% | 87.5% |
-| `/en/blog` | 222.3 KB | 54.4% | 83.8% |
-| `/en/careers` | 222.4 KB | 54.4% | 95.0% |
-| `/en/contact` | 222.2 KB | 54.4% | 98.8% |
-| `/en/faq` | 223.0 KB | 54.4% | 87.5% |
-| `/en/pricing` | 222.6 KB | 54.4% | 95.0% |
-| `/en/products` | 222.5 KB | 54.4% | 90.0% |
-| `/en/settings` | 222.7 KB | 54.4% | 95.0% |
-| `/en/team` | 222.5 KB | 54.4% | 87.5% |
+| `/en/` | 227.5 KB | 54.4% | 80.0% |
+| `/en/about` | 226.1 KB | 54.4% | 87.5% |
+| `/en/blog` | 225.7 KB | 54.4% | 83.8% |
+| `/en/careers` | 225.9 KB | 54.4% | 95.0% |
+| `/en/contact` | 225.6 KB | 54.4% | 98.8% |
+| `/en/faq` | 226.4 KB | 54.4% | 87.5% |
+| `/en/pricing` | 226.0 KB | 54.4% | 95.0% |
+| `/en/products` | 225.9 KB | 54.4% | 90.0% |
+| `/en/settings` | 226.1 KB | 54.4% | 95.0% |
+| `/en/team` | 226.0 KB | 54.4% | 87.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 224.0 KB | 45.6% | 83.3% |
-| `/fr/about` | 222.6 KB | 45.6% | 85.4% |
-| `/fr/blog` | 222.3 KB | 45.6% | 86.5% |
-| `/fr/careers` | 222.4 KB | 45.6% | 93.8% |
-| `/fr/contact` | 222.2 KB | 45.6% | 97.9% |
-| `/fr/faq` | 223.0 KB | 45.6% | 90.6% |
-| `/fr/pricing` | 222.6 KB | 45.6% | 90.6% |
-| `/fr/products` | 222.5 KB | 45.6% | 89.6% |
-| `/fr/settings` | 222.7 KB | 45.6% | 93.8% |
-| `/fr/team` | 222.5 KB | 45.6% | 88.5% |
+| `/fr/` | 227.5 KB | 45.6% | 83.3% |
+| `/fr/about` | 226.1 KB | 45.6% | 85.4% |
+| `/fr/blog` | 225.7 KB | 45.6% | 86.5% |
+| `/fr/careers` | 225.9 KB | 45.6% | 93.8% |
+| `/fr/contact` | 225.6 KB | 45.6% | 97.9% |
+| `/fr/faq` | 226.4 KB | 45.6% | 90.6% |
+| `/fr/pricing` | 226.0 KB | 45.6% | 90.6% |
+| `/fr/products` | 225.9 KB | 45.6% | 89.6% |
+| `/fr/settings` | 226.1 KB | 45.6% | 93.8% |
+| `/fr/team` | 226.0 KB | 45.6% | 88.5% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-intlayer-compat-lingui-app/bundle/rollup-visualizer.html)
 
@@ -113,31 +113,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 224.0 KB | 54.4% | 80.0% |
-| `/en/about` | 222.6 KB | 54.4% | 87.5% |
-| `/en/blog` | 222.3 KB | 54.4% | 83.8% |
-| `/en/careers` | 222.4 KB | 54.4% | 95.0% |
-| `/en/contact` | 222.1 KB | 54.4% | 98.8% |
-| `/en/faq` | 222.9 KB | 54.4% | 87.5% |
-| `/en/pricing` | 222.5 KB | 54.4% | 95.0% |
-| `/en/products` | 222.4 KB | 54.4% | 90.0% |
-| `/en/settings` | 222.7 KB | 54.4% | 95.0% |
-| `/en/team` | 222.5 KB | 54.4% | 87.5% |
+| `/en/` | 227.4 KB | 54.4% | 80.0% |
+| `/en/about` | 226.1 KB | 54.4% | 87.5% |
+| `/en/blog` | 225.7 KB | 54.4% | 83.8% |
+| `/en/careers` | 225.9 KB | 54.4% | 95.0% |
+| `/en/contact` | 225.6 KB | 54.4% | 98.8% |
+| `/en/faq` | 226.4 KB | 54.4% | 87.5% |
+| `/en/pricing` | 226.0 KB | 54.4% | 95.0% |
+| `/en/products` | 225.9 KB | 54.4% | 90.0% |
+| `/en/settings` | 226.1 KB | 54.4% | 95.0% |
+| `/en/team` | 226.0 KB | 54.4% | 87.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 224.0 KB | 45.6% | 83.3% |
-| `/fr/about` | 222.6 KB | 45.6% | 85.4% |
-| `/fr/blog` | 222.3 KB | 45.6% | 86.5% |
-| `/fr/careers` | 222.4 KB | 45.6% | 93.8% |
-| `/fr/contact` | 222.1 KB | 45.6% | 97.9% |
-| `/fr/faq` | 222.9 KB | 45.6% | 90.6% |
-| `/fr/pricing` | 222.5 KB | 45.6% | 90.6% |
-| `/fr/products` | 222.4 KB | 45.6% | 89.6% |
-| `/fr/settings` | 222.7 KB | 45.6% | 93.8% |
-| `/fr/team` | 222.5 KB | 45.6% | 88.5% |
+| `/fr/` | 227.4 KB | 45.6% | 83.3% |
+| `/fr/about` | 226.1 KB | 45.6% | 85.4% |
+| `/fr/blog` | 225.7 KB | 45.6% | 86.5% |
+| `/fr/careers` | 225.9 KB | 45.6% | 93.8% |
+| `/fr/contact` | 225.6 KB | 45.6% | 97.9% |
+| `/fr/faq` | 226.4 KB | 45.6% | 90.6% |
+| `/fr/pricing` | 226.0 KB | 45.6% | 90.6% |
+| `/fr/products` | 225.9 KB | 45.6% | 89.6% |
+| `/fr/settings` | 226.1 KB | 45.6% | 93.8% |
+| `/fr/team` | 226.0 KB | 45.6% | 88.5% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-intlayer-compat-lingui-app/bundle/rollup-visualizer.html)
 
@@ -170,31 +170,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 224.0 KB | 54.4% | 80.0% |
-| `/en/about` | 222.6 KB | 54.4% | 87.5% |
-| `/en/blog` | 222.3 KB | 54.4% | 83.8% |
-| `/en/careers` | 222.4 KB | 54.4% | 95.0% |
-| `/en/contact` | 222.2 KB | 54.4% | 98.8% |
-| `/en/faq` | 223.0 KB | 54.4% | 87.5% |
-| `/en/pricing` | 222.6 KB | 54.4% | 95.0% |
-| `/en/products` | 222.5 KB | 54.4% | 90.0% |
-| `/en/settings` | 222.7 KB | 54.4% | 95.0% |
-| `/en/team` | 222.5 KB | 54.4% | 87.5% |
+| `/en/` | 227.5 KB | 54.4% | 80.0% |
+| `/en/about` | 226.1 KB | 54.4% | 87.5% |
+| `/en/blog` | 225.7 KB | 54.4% | 83.8% |
+| `/en/careers` | 225.9 KB | 54.4% | 95.0% |
+| `/en/contact` | 225.6 KB | 54.4% | 98.8% |
+| `/en/faq` | 226.4 KB | 54.4% | 87.5% |
+| `/en/pricing` | 226.0 KB | 54.4% | 95.0% |
+| `/en/products` | 225.9 KB | 54.4% | 90.0% |
+| `/en/settings` | 226.1 KB | 54.4% | 95.0% |
+| `/en/team` | 226.0 KB | 54.4% | 87.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 224.0 KB | 45.6% | 83.3% |
-| `/fr/about` | 222.6 KB | 45.6% | 85.4% |
-| `/fr/blog` | 222.3 KB | 45.6% | 86.5% |
-| `/fr/careers` | 222.4 KB | 45.6% | 93.8% |
-| `/fr/contact` | 222.2 KB | 45.6% | 97.9% |
-| `/fr/faq` | 223.0 KB | 45.6% | 90.6% |
-| `/fr/pricing` | 222.6 KB | 45.6% | 90.6% |
-| `/fr/products` | 222.5 KB | 45.6% | 89.6% |
-| `/fr/settings` | 222.7 KB | 45.6% | 93.8% |
-| `/fr/team` | 222.5 KB | 45.6% | 88.5% |
+| `/fr/` | 227.5 KB | 45.6% | 83.3% |
+| `/fr/about` | 226.1 KB | 45.6% | 85.4% |
+| `/fr/blog` | 225.7 KB | 45.6% | 86.5% |
+| `/fr/careers` | 225.9 KB | 45.6% | 93.8% |
+| `/fr/contact` | 225.6 KB | 45.6% | 97.9% |
+| `/fr/faq` | 226.4 KB | 45.6% | 90.6% |
+| `/fr/pricing` | 226.0 KB | 45.6% | 90.6% |
+| `/fr/products` | 225.9 KB | 45.6% | 89.6% |
+| `/fr/settings` | 226.1 KB | 45.6% | 93.8% |
+| `/fr/team` | 226.0 KB | 45.6% | 88.5% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-intlayer-compat-lingui-app/bundle/rollup-visualizer.html)
 
@@ -227,31 +227,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 224.0 KB | 54.4% | 80.0% |
-| `/en/about` | 222.6 KB | 54.4% | 87.5% |
-| `/en/blog` | 222.3 KB | 54.4% | 83.8% |
-| `/en/careers` | 222.4 KB | 54.4% | 95.0% |
-| `/en/contact` | 222.1 KB | 54.4% | 98.8% |
-| `/en/faq` | 222.9 KB | 54.4% | 87.5% |
-| `/en/pricing` | 222.5 KB | 54.4% | 95.0% |
-| `/en/products` | 222.4 KB | 54.4% | 90.0% |
-| `/en/settings` | 222.7 KB | 54.4% | 95.0% |
-| `/en/team` | 222.5 KB | 54.4% | 87.5% |
+| `/en/` | 227.4 KB | 54.4% | 80.0% |
+| `/en/about` | 226.1 KB | 54.4% | 87.5% |
+| `/en/blog` | 225.7 KB | 54.4% | 83.8% |
+| `/en/careers` | 225.9 KB | 54.4% | 95.0% |
+| `/en/contact` | 225.6 KB | 54.4% | 98.8% |
+| `/en/faq` | 226.4 KB | 54.4% | 87.5% |
+| `/en/pricing` | 226.0 KB | 54.4% | 95.0% |
+| `/en/products` | 225.9 KB | 54.4% | 90.0% |
+| `/en/settings` | 226.1 KB | 54.4% | 95.0% |
+| `/en/team` | 226.0 KB | 54.4% | 87.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 224.0 KB | 45.6% | 83.3% |
-| `/fr/about` | 222.6 KB | 45.6% | 85.4% |
-| `/fr/blog` | 222.3 KB | 45.6% | 86.5% |
-| `/fr/careers` | 222.4 KB | 45.6% | 93.8% |
-| `/fr/contact` | 222.1 KB | 45.6% | 97.9% |
-| `/fr/faq` | 222.9 KB | 45.6% | 90.6% |
-| `/fr/pricing` | 222.5 KB | 45.6% | 90.6% |
-| `/fr/products` | 222.4 KB | 45.6% | 89.6% |
-| `/fr/settings` | 222.7 KB | 45.6% | 93.8% |
-| `/fr/team` | 222.5 KB | 45.6% | 88.5% |
+| `/fr/` | 227.4 KB | 45.6% | 83.3% |
+| `/fr/about` | 226.1 KB | 45.6% | 85.4% |
+| `/fr/blog` | 225.7 KB | 45.6% | 86.5% |
+| `/fr/careers` | 225.9 KB | 45.6% | 93.8% |
+| `/fr/contact` | 225.6 KB | 45.6% | 97.9% |
+| `/fr/faq` | 226.4 KB | 45.6% | 90.6% |
+| `/fr/pricing` | 226.0 KB | 45.6% | 90.6% |
+| `/fr/products` | 225.9 KB | 45.6% | 89.6% |
+| `/fr/settings` | 226.1 KB | 45.6% | 93.8% |
+| `/fr/team` | 226.0 KB | 45.6% | 88.5% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-intlayer-compat-lingui-app/bundle/rollup-visualizer.html)
 
@@ -283,14 +283,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 9.8.3 | 9.0 KB | 26.5 KB |
+| 9.10.0 | 10.9 KB | 32.2 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 216.5 KB | 50.0% | 89.8% | 76.0 KB | 17.1 ms | 3.8 ms | 15.1 ms | 22.8 ms |
-| Dynamic | ✅ | 216.5 KB | 50.0% | 89.8% | 9.4 KB | 16.8 ms | 4.0 ms | 15.6 ms | 21.3 ms |
-| Scoped Static | ↳ Static | 216.5 KB | 50.0% | 89.8% | 76.0 KB | 17.1 ms | 3.8 ms | 15.1 ms | 22.8 ms |
-| Scoped Dynamic | ↳ Dynamic | 216.5 KB | 50.0% | 89.8% | 9.4 KB | 16.8 ms | 4.0 ms | 15.6 ms | 21.3 ms |
+| Static | ✅ | 219.7 KB | 50.0% | 89.8% | 77.6 KB | 17.1 ms | 3.8 ms | 15.1 ms | 22.8 ms |
+| Dynamic | ✅ | 219.7 KB | 50.0% | 89.8% | 11.3 KB | 16.8 ms | 4.0 ms | 15.6 ms | 21.3 ms |
+| Scoped Static | ↳ Static | 219.7 KB | 50.0% | 89.8% | 77.6 KB | 17.1 ms | 3.8 ms | 15.1 ms | 22.8 ms |
+| Scoped Dynamic | ↳ Dynamic | 219.7 KB | 50.0% | 89.8% | 11.3 KB | 16.8 ms | 4.0 ms | 15.6 ms | 21.3 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -299,31 +299,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 217.0 KB | 53.8% | 81.6% |
-| `/en/about` | 216.2 KB | 53.8% | 88.5% |
-| `/en/blog` | 216.4 KB | 53.8% | 85.1% |
-| `/en/careers` | 216.6 KB | 53.8% | 87.4% |
-| `/en/contact` | 216.3 KB | 53.8% | 97.7% |
-| `/en/faq` | 216.3 KB | 53.8% | 88.5% |
-| `/en/pricing` | 216.5 KB | 53.8% | 95.4% |
-| `/en/products` | 216.3 KB | 53.8% | 90.8% |
-| `/en/settings` | 216.7 KB | 53.8% | 94.3% |
-| `/en/team` | 216.3 KB | 53.8% | 88.5% |
+| `/en/` | 220.2 KB | 53.8% | 81.6% |
+| `/en/about` | 219.5 KB | 53.8% | 88.5% |
+| `/en/blog` | 219.6 KB | 53.8% | 85.1% |
+| `/en/careers` | 219.8 KB | 53.8% | 87.4% |
+| `/en/contact` | 219.6 KB | 53.8% | 97.7% |
+| `/en/faq` | 219.5 KB | 53.8% | 88.5% |
+| `/en/pricing` | 219.7 KB | 53.8% | 95.4% |
+| `/en/products` | 219.5 KB | 53.8% | 90.8% |
+| `/en/settings` | 219.9 KB | 53.8% | 94.3% |
+| `/en/team` | 219.6 KB | 53.8% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 217.0 KB | 46.2% | 84.3% |
-| `/fr/about` | 216.2 KB | 46.2% | 86.3% |
-| `/fr/blog` | 216.4 KB | 46.2% | 87.3% |
-| `/fr/careers` | 216.6 KB | 46.2% | 87.3% |
-| `/fr/contact` | 216.3 KB | 46.2% | 98.1% |
-| `/fr/faq` | 216.3 KB | 46.2% | 91.2% |
-| `/fr/pricing` | 216.5 KB | 46.2% | 91.2% |
-| `/fr/products` | 216.3 KB | 46.2% | 90.2% |
-| `/fr/settings` | 216.7 KB | 46.2% | 93.2% |
-| `/fr/team` | 216.3 KB | 46.2% | 89.2% |
+| `/fr/` | 220.2 KB | 46.2% | 84.3% |
+| `/fr/about` | 219.5 KB | 46.2% | 86.3% |
+| `/fr/blog` | 219.6 KB | 46.2% | 87.3% |
+| `/fr/careers` | 219.8 KB | 46.2% | 87.3% |
+| `/fr/contact` | 219.6 KB | 46.2% | 98.1% |
+| `/fr/faq` | 219.5 KB | 46.2% | 91.2% |
+| `/fr/pricing` | 219.7 KB | 46.2% | 91.2% |
+| `/fr/products` | 219.5 KB | 46.2% | 90.2% |
+| `/fr/settings` | 219.9 KB | 46.2% | 93.2% |
+| `/fr/team` | 219.6 KB | 46.2% | 89.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-intlayer-compat-next-i18next-app/bundle/rollup-visualizer.html)
 
@@ -356,31 +356,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 217.0 KB | 53.8% | 81.6% |
-| `/en/about` | 216.2 KB | 53.8% | 88.5% |
-| `/en/blog` | 216.4 KB | 53.8% | 85.1% |
-| `/en/careers` | 216.5 KB | 53.8% | 87.4% |
-| `/en/contact` | 216.3 KB | 53.8% | 97.7% |
-| `/en/faq` | 216.3 KB | 53.8% | 88.5% |
-| `/en/pricing` | 216.5 KB | 53.8% | 95.4% |
-| `/en/products` | 216.3 KB | 53.8% | 90.8% |
-| `/en/settings` | 216.7 KB | 53.8% | 94.3% |
-| `/en/team` | 216.3 KB | 53.8% | 88.5% |
+| `/en/` | 220.2 KB | 53.8% | 81.6% |
+| `/en/about` | 219.5 KB | 53.8% | 88.5% |
+| `/en/blog` | 219.6 KB | 53.8% | 85.1% |
+| `/en/careers` | 219.8 KB | 53.8% | 87.4% |
+| `/en/contact` | 219.6 KB | 53.8% | 97.7% |
+| `/en/faq` | 219.5 KB | 53.8% | 88.5% |
+| `/en/pricing` | 219.7 KB | 53.8% | 95.4% |
+| `/en/products` | 219.5 KB | 53.8% | 90.8% |
+| `/en/settings` | 219.9 KB | 53.8% | 94.3% |
+| `/en/team` | 219.6 KB | 53.8% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 217.0 KB | 46.2% | 84.3% |
-| `/fr/about` | 216.2 KB | 46.2% | 86.3% |
-| `/fr/blog` | 216.4 KB | 46.2% | 87.3% |
-| `/fr/careers` | 216.5 KB | 46.2% | 87.3% |
-| `/fr/contact` | 216.3 KB | 46.2% | 98.1% |
-| `/fr/faq` | 216.3 KB | 46.2% | 91.2% |
-| `/fr/pricing` | 216.5 KB | 46.2% | 91.2% |
-| `/fr/products` | 216.3 KB | 46.2% | 90.2% |
-| `/fr/settings` | 216.7 KB | 46.2% | 93.2% |
-| `/fr/team` | 216.3 KB | 46.2% | 89.2% |
+| `/fr/` | 220.2 KB | 46.2% | 84.3% |
+| `/fr/about` | 219.5 KB | 46.2% | 86.3% |
+| `/fr/blog` | 219.6 KB | 46.2% | 87.3% |
+| `/fr/careers` | 219.8 KB | 46.2% | 87.3% |
+| `/fr/contact` | 219.6 KB | 46.2% | 98.1% |
+| `/fr/faq` | 219.5 KB | 46.2% | 91.2% |
+| `/fr/pricing` | 219.7 KB | 46.2% | 91.2% |
+| `/fr/products` | 219.5 KB | 46.2% | 90.2% |
+| `/fr/settings` | 219.9 KB | 46.2% | 93.2% |
+| `/fr/team` | 219.6 KB | 46.2% | 89.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-intlayer-compat-next-i18next-app/bundle/rollup-visualizer.html)
 
@@ -413,31 +413,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 217.0 KB | 53.8% | 81.6% |
-| `/en/about` | 216.2 KB | 53.8% | 88.5% |
-| `/en/blog` | 216.4 KB | 53.8% | 85.1% |
-| `/en/careers` | 216.6 KB | 53.8% | 87.4% |
-| `/en/contact` | 216.3 KB | 53.8% | 97.7% |
-| `/en/faq` | 216.3 KB | 53.8% | 88.5% |
-| `/en/pricing` | 216.5 KB | 53.8% | 95.4% |
-| `/en/products` | 216.3 KB | 53.8% | 90.8% |
-| `/en/settings` | 216.7 KB | 53.8% | 94.3% |
-| `/en/team` | 216.3 KB | 53.8% | 88.5% |
+| `/en/` | 220.2 KB | 53.8% | 81.6% |
+| `/en/about` | 219.5 KB | 53.8% | 88.5% |
+| `/en/blog` | 219.6 KB | 53.8% | 85.1% |
+| `/en/careers` | 219.8 KB | 53.8% | 87.4% |
+| `/en/contact` | 219.6 KB | 53.8% | 97.7% |
+| `/en/faq` | 219.5 KB | 53.8% | 88.5% |
+| `/en/pricing` | 219.7 KB | 53.8% | 95.4% |
+| `/en/products` | 219.5 KB | 53.8% | 90.8% |
+| `/en/settings` | 219.9 KB | 53.8% | 94.3% |
+| `/en/team` | 219.6 KB | 53.8% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 217.0 KB | 46.2% | 84.3% |
-| `/fr/about` | 216.2 KB | 46.2% | 86.3% |
-| `/fr/blog` | 216.4 KB | 46.2% | 87.3% |
-| `/fr/careers` | 216.6 KB | 46.2% | 87.3% |
-| `/fr/contact` | 216.3 KB | 46.2% | 98.1% |
-| `/fr/faq` | 216.3 KB | 46.2% | 91.2% |
-| `/fr/pricing` | 216.5 KB | 46.2% | 91.2% |
-| `/fr/products` | 216.3 KB | 46.2% | 90.2% |
-| `/fr/settings` | 216.7 KB | 46.2% | 93.2% |
-| `/fr/team` | 216.3 KB | 46.2% | 89.2% |
+| `/fr/` | 220.2 KB | 46.2% | 84.3% |
+| `/fr/about` | 219.5 KB | 46.2% | 86.3% |
+| `/fr/blog` | 219.6 KB | 46.2% | 87.3% |
+| `/fr/careers` | 219.8 KB | 46.2% | 87.3% |
+| `/fr/contact` | 219.6 KB | 46.2% | 98.1% |
+| `/fr/faq` | 219.5 KB | 46.2% | 91.2% |
+| `/fr/pricing` | 219.7 KB | 46.2% | 91.2% |
+| `/fr/products` | 219.5 KB | 46.2% | 90.2% |
+| `/fr/settings` | 219.9 KB | 46.2% | 93.2% |
+| `/fr/team` | 219.6 KB | 46.2% | 89.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-intlayer-compat-next-i18next-app/bundle/rollup-visualizer.html)
 
@@ -470,31 +470,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 217.0 KB | 53.8% | 81.6% |
-| `/en/about` | 216.2 KB | 53.8% | 88.5% |
-| `/en/blog` | 216.4 KB | 53.8% | 85.1% |
-| `/en/careers` | 216.5 KB | 53.8% | 87.4% |
-| `/en/contact` | 216.3 KB | 53.8% | 97.7% |
-| `/en/faq` | 216.3 KB | 53.8% | 88.5% |
-| `/en/pricing` | 216.5 KB | 53.8% | 95.4% |
-| `/en/products` | 216.3 KB | 53.8% | 90.8% |
-| `/en/settings` | 216.7 KB | 53.8% | 94.3% |
-| `/en/team` | 216.3 KB | 53.8% | 88.5% |
+| `/en/` | 220.2 KB | 53.8% | 81.6% |
+| `/en/about` | 219.5 KB | 53.8% | 88.5% |
+| `/en/blog` | 219.6 KB | 53.8% | 85.1% |
+| `/en/careers` | 219.8 KB | 53.8% | 87.4% |
+| `/en/contact` | 219.6 KB | 53.8% | 97.7% |
+| `/en/faq` | 219.5 KB | 53.8% | 88.5% |
+| `/en/pricing` | 219.7 KB | 53.8% | 95.4% |
+| `/en/products` | 219.5 KB | 53.8% | 90.8% |
+| `/en/settings` | 219.9 KB | 53.8% | 94.3% |
+| `/en/team` | 219.6 KB | 53.8% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 217.0 KB | 46.2% | 84.3% |
-| `/fr/about` | 216.2 KB | 46.2% | 86.3% |
-| `/fr/blog` | 216.4 KB | 46.2% | 87.3% |
-| `/fr/careers` | 216.5 KB | 46.2% | 87.3% |
-| `/fr/contact` | 216.3 KB | 46.2% | 98.1% |
-| `/fr/faq` | 216.3 KB | 46.2% | 91.2% |
-| `/fr/pricing` | 216.5 KB | 46.2% | 91.2% |
-| `/fr/products` | 216.3 KB | 46.2% | 90.2% |
-| `/fr/settings` | 216.7 KB | 46.2% | 93.2% |
-| `/fr/team` | 216.3 KB | 46.2% | 89.2% |
+| `/fr/` | 220.2 KB | 46.2% | 84.3% |
+| `/fr/about` | 219.5 KB | 46.2% | 86.3% |
+| `/fr/blog` | 219.6 KB | 46.2% | 87.3% |
+| `/fr/careers` | 219.8 KB | 46.2% | 87.3% |
+| `/fr/contact` | 219.6 KB | 46.2% | 98.1% |
+| `/fr/faq` | 219.5 KB | 46.2% | 91.2% |
+| `/fr/pricing` | 219.7 KB | 46.2% | 91.2% |
+| `/fr/products` | 219.5 KB | 46.2% | 90.2% |
+| `/fr/settings` | 219.9 KB | 46.2% | 93.2% |
+| `/fr/team` | 219.6 KB | 46.2% | 89.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-intlayer-compat-next-i18next-app/bundle/rollup-visualizer.html)
 
@@ -526,14 +526,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 9.8.3 | 8.3 KB | 24.7 KB |
+| 9.10.0 | 8.7 KB | 25.9 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 223.1 KB | 50.0% | 89.9% | 81.7 KB | 15.1 ms | 3.8 ms | 15.0 ms | 11.8 ms |
-| Dynamic | ✅ | 231.9 KB | 50.0% | 89.9% | 8.3 KB | 13.2 ms | 3.7 ms | 14.3 ms | 11.4 ms |
-| Scoped Static | ↳ Static | 223.1 KB | 50.0% | 89.9% | 81.7 KB | 15.1 ms | 3.8 ms | 15.0 ms | 11.8 ms |
-| Scoped Dynamic | ↳ Dynamic | 231.9 KB | 50.0% | 89.9% | 8.3 KB | 13.2 ms | 3.7 ms | 14.3 ms | 11.4 ms |
+| Static | ✅ | 225.0 KB | 50.0% | 89.9% | 82.0 KB | 15.1 ms | 3.8 ms | 15.0 ms | 11.8 ms |
+| Dynamic | ✅ | 233.7 KB | 50.0% | 89.9% | 8.6 KB | 13.2 ms | 3.7 ms | 14.3 ms | 11.4 ms |
+| Scoped Static | ↳ Static | 225.0 KB | 50.0% | 89.9% | 82.0 KB | 15.1 ms | 3.8 ms | 15.0 ms | 11.8 ms |
+| Scoped Dynamic | ↳ Dynamic | 233.7 KB | 50.0% | 89.9% | 8.6 KB | 13.2 ms | 3.7 ms | 14.3 ms | 11.4 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -542,31 +542,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 223.4 KB | 54.3% | 81.6% |
-| `/en/about` | 222.9 KB | 54.3% | 88.5% |
-| `/en/blog` | 223.3 KB | 54.3% | 85.1% |
-| `/en/careers` | 223.6 KB | 54.3% | 87.4% |
-| `/en/contact` | 223.3 KB | 54.3% | 98.9% |
-| `/en/faq` | 222.7 KB | 54.3% | 88.5% |
-| `/en/pricing` | 222.7 KB | 54.0% | 95.5% |
-| `/en/products` | 222.7 KB | 54.3% | 90.8% |
-| `/en/settings` | 223.6 KB | 54.3% | 94.3% |
-| `/en/team` | 222.7 KB | 54.3% | 88.5% |
+| `/en/` | 225.3 KB | 54.3% | 81.6% |
+| `/en/about` | 224.8 KB | 54.3% | 88.5% |
+| `/en/blog` | 225.2 KB | 54.3% | 85.1% |
+| `/en/careers` | 225.5 KB | 54.3% | 87.4% |
+| `/en/contact` | 225.1 KB | 54.3% | 98.9% |
+| `/en/faq` | 224.6 KB | 54.3% | 88.5% |
+| `/en/pricing` | 224.6 KB | 54.0% | 95.5% |
+| `/en/products` | 224.6 KB | 54.3% | 90.8% |
+| `/en/settings` | 225.4 KB | 54.3% | 94.3% |
+| `/en/team` | 224.6 KB | 54.3% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 223.4 KB | 45.7% | 84.6% |
-| `/fr/about` | 222.9 KB | 45.7% | 86.5% |
-| `/fr/blog` | 223.3 KB | 45.7% | 87.5% |
-| `/fr/careers` | 223.6 KB | 45.7% | 87.5% |
-| `/fr/contact` | 223.3 KB | 45.7% | 98.1% |
-| `/fr/faq` | 222.7 KB | 45.7% | 91.3% |
-| `/fr/pricing` | 222.7 KB | 45.5% | 90.5% |
-| `/fr/products` | 222.7 KB | 45.7% | 90.4% |
-| `/fr/settings` | 223.6 KB | 45.7% | 93.3% |
-| `/fr/team` | 222.7 KB | 45.7% | 89.4% |
+| `/fr/` | 225.3 KB | 45.7% | 84.6% |
+| `/fr/about` | 224.8 KB | 45.7% | 86.5% |
+| `/fr/blog` | 225.2 KB | 45.7% | 87.5% |
+| `/fr/careers` | 225.5 KB | 45.7% | 87.5% |
+| `/fr/contact` | 225.1 KB | 45.7% | 98.1% |
+| `/fr/faq` | 224.6 KB | 45.7% | 91.3% |
+| `/fr/pricing` | 224.6 KB | 45.5% | 90.5% |
+| `/fr/products` | 224.6 KB | 45.7% | 90.4% |
+| `/fr/settings` | 225.4 KB | 45.7% | 93.3% |
+| `/fr/team` | 224.6 KB | 45.7% | 89.4% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-intlayer-compat-next-intl-app/bundle/rollup-visualizer.html)
 
@@ -599,31 +599,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 232.5 KB | 54.3% | 81.6% |
-| `/en/about` | 231.7 KB | 54.3% | 88.5% |
-| `/en/blog` | 231.8 KB | 54.3% | 85.1% |
-| `/en/careers` | 232.0 KB | 54.3% | 87.4% |
-| `/en/contact` | 231.8 KB | 54.3% | 98.9% |
-| `/en/faq` | 231.7 KB | 54.3% | 88.5% |
-| `/en/pricing` | 231.9 KB | 54.0% | 95.5% |
-| `/en/products` | 231.8 KB | 54.3% | 90.8% |
-| `/en/settings` | 232.1 KB | 54.3% | 94.3% |
-| `/en/team` | 231.8 KB | 54.3% | 88.5% |
+| `/en/` | 234.2 KB | 54.3% | 81.6% |
+| `/en/about` | 233.5 KB | 54.3% | 88.5% |
+| `/en/blog` | 233.6 KB | 54.3% | 85.1% |
+| `/en/careers` | 233.8 KB | 54.3% | 87.4% |
+| `/en/contact` | 233.6 KB | 54.3% | 98.9% |
+| `/en/faq` | 233.5 KB | 54.3% | 88.5% |
+| `/en/pricing` | 233.7 KB | 54.0% | 95.5% |
+| `/en/products` | 233.6 KB | 54.3% | 90.8% |
+| `/en/settings` | 233.9 KB | 54.3% | 94.3% |
+| `/en/team` | 233.6 KB | 54.3% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 232.5 KB | 45.7% | 84.6% |
-| `/fr/about` | 231.7 KB | 45.7% | 86.5% |
-| `/fr/blog` | 231.8 KB | 45.7% | 87.5% |
-| `/fr/careers` | 232.0 KB | 45.7% | 87.5% |
-| `/fr/contact` | 231.8 KB | 45.7% | 98.1% |
-| `/fr/faq` | 231.7 KB | 45.7% | 91.3% |
-| `/fr/pricing` | 231.9 KB | 45.5% | 90.5% |
-| `/fr/products` | 231.8 KB | 45.7% | 90.4% |
-| `/fr/settings` | 232.1 KB | 45.7% | 93.3% |
-| `/fr/team` | 231.8 KB | 45.7% | 89.4% |
+| `/fr/` | 234.2 KB | 45.7% | 84.6% |
+| `/fr/about` | 233.5 KB | 45.7% | 86.5% |
+| `/fr/blog` | 233.6 KB | 45.7% | 87.5% |
+| `/fr/careers` | 233.8 KB | 45.7% | 87.5% |
+| `/fr/contact` | 233.6 KB | 45.7% | 98.1% |
+| `/fr/faq` | 233.5 KB | 45.7% | 91.3% |
+| `/fr/pricing` | 233.7 KB | 45.5% | 90.5% |
+| `/fr/products` | 233.6 KB | 45.7% | 90.4% |
+| `/fr/settings` | 233.9 KB | 45.7% | 93.3% |
+| `/fr/team` | 233.6 KB | 45.7% | 89.4% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-intlayer-compat-next-intl-app/bundle/rollup-visualizer.html)
 
@@ -656,31 +656,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 223.4 KB | 54.3% | 81.6% |
-| `/en/about` | 222.9 KB | 54.3% | 88.5% |
-| `/en/blog` | 223.3 KB | 54.3% | 85.1% |
-| `/en/careers` | 223.6 KB | 54.3% | 87.4% |
-| `/en/contact` | 223.3 KB | 54.3% | 98.9% |
-| `/en/faq` | 222.7 KB | 54.3% | 88.5% |
-| `/en/pricing` | 222.7 KB | 54.0% | 95.5% |
-| `/en/products` | 222.7 KB | 54.3% | 90.8% |
-| `/en/settings` | 223.6 KB | 54.3% | 94.3% |
-| `/en/team` | 222.7 KB | 54.3% | 88.5% |
+| `/en/` | 225.3 KB | 54.3% | 81.6% |
+| `/en/about` | 224.8 KB | 54.3% | 88.5% |
+| `/en/blog` | 225.2 KB | 54.3% | 85.1% |
+| `/en/careers` | 225.5 KB | 54.3% | 87.4% |
+| `/en/contact` | 225.1 KB | 54.3% | 98.9% |
+| `/en/faq` | 224.6 KB | 54.3% | 88.5% |
+| `/en/pricing` | 224.6 KB | 54.0% | 95.5% |
+| `/en/products` | 224.6 KB | 54.3% | 90.8% |
+| `/en/settings` | 225.4 KB | 54.3% | 94.3% |
+| `/en/team` | 224.6 KB | 54.3% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 223.4 KB | 45.7% | 84.6% |
-| `/fr/about` | 222.9 KB | 45.7% | 86.5% |
-| `/fr/blog` | 223.3 KB | 45.7% | 87.5% |
-| `/fr/careers` | 223.6 KB | 45.7% | 87.5% |
-| `/fr/contact` | 223.3 KB | 45.7% | 98.1% |
-| `/fr/faq` | 222.7 KB | 45.7% | 91.3% |
-| `/fr/pricing` | 222.7 KB | 45.5% | 90.5% |
-| `/fr/products` | 222.7 KB | 45.7% | 90.4% |
-| `/fr/settings` | 223.6 KB | 45.7% | 93.3% |
-| `/fr/team` | 222.7 KB | 45.7% | 89.4% |
+| `/fr/` | 225.3 KB | 45.7% | 84.6% |
+| `/fr/about` | 224.8 KB | 45.7% | 86.5% |
+| `/fr/blog` | 225.2 KB | 45.7% | 87.5% |
+| `/fr/careers` | 225.5 KB | 45.7% | 87.5% |
+| `/fr/contact` | 225.1 KB | 45.7% | 98.1% |
+| `/fr/faq` | 224.6 KB | 45.7% | 91.3% |
+| `/fr/pricing` | 224.6 KB | 45.5% | 90.5% |
+| `/fr/products` | 224.6 KB | 45.7% | 90.4% |
+| `/fr/settings` | 225.4 KB | 45.7% | 93.3% |
+| `/fr/team` | 224.6 KB | 45.7% | 89.4% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-intlayer-compat-next-intl-app/bundle/rollup-visualizer.html)
 
@@ -713,31 +713,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 232.5 KB | 54.3% | 81.6% |
-| `/en/about` | 231.7 KB | 54.3% | 88.5% |
-| `/en/blog` | 231.8 KB | 54.3% | 85.1% |
-| `/en/careers` | 232.0 KB | 54.3% | 87.4% |
-| `/en/contact` | 231.8 KB | 54.3% | 98.9% |
-| `/en/faq` | 231.7 KB | 54.3% | 88.5% |
-| `/en/pricing` | 231.9 KB | 54.0% | 95.5% |
-| `/en/products` | 231.8 KB | 54.3% | 90.8% |
-| `/en/settings` | 232.1 KB | 54.3% | 94.3% |
-| `/en/team` | 231.8 KB | 54.3% | 88.5% |
+| `/en/` | 234.2 KB | 54.3% | 81.6% |
+| `/en/about` | 233.5 KB | 54.3% | 88.5% |
+| `/en/blog` | 233.6 KB | 54.3% | 85.1% |
+| `/en/careers` | 233.8 KB | 54.3% | 87.4% |
+| `/en/contact` | 233.6 KB | 54.3% | 98.9% |
+| `/en/faq` | 233.5 KB | 54.3% | 88.5% |
+| `/en/pricing` | 233.7 KB | 54.0% | 95.5% |
+| `/en/products` | 233.6 KB | 54.3% | 90.8% |
+| `/en/settings` | 233.9 KB | 54.3% | 94.3% |
+| `/en/team` | 233.6 KB | 54.3% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 232.5 KB | 45.7% | 84.6% |
-| `/fr/about` | 231.7 KB | 45.7% | 86.5% |
-| `/fr/blog` | 231.8 KB | 45.7% | 87.5% |
-| `/fr/careers` | 232.0 KB | 45.7% | 87.5% |
-| `/fr/contact` | 231.8 KB | 45.7% | 98.1% |
-| `/fr/faq` | 231.7 KB | 45.7% | 91.3% |
-| `/fr/pricing` | 231.9 KB | 45.5% | 90.5% |
-| `/fr/products` | 231.8 KB | 45.7% | 90.4% |
-| `/fr/settings` | 232.1 KB | 45.7% | 93.3% |
-| `/fr/team` | 231.8 KB | 45.7% | 89.4% |
+| `/fr/` | 234.2 KB | 45.7% | 84.6% |
+| `/fr/about` | 233.5 KB | 45.7% | 86.5% |
+| `/fr/blog` | 233.6 KB | 45.7% | 87.5% |
+| `/fr/careers` | 233.8 KB | 45.7% | 87.5% |
+| `/fr/contact` | 233.6 KB | 45.7% | 98.1% |
+| `/fr/faq` | 233.5 KB | 45.7% | 91.3% |
+| `/fr/pricing` | 233.7 KB | 45.5% | 90.5% |
+| `/fr/products` | 233.6 KB | 45.7% | 90.4% |
+| `/fr/settings` | 233.9 KB | 45.7% | 93.3% |
+| `/fr/team` | 233.6 KB | 45.7% | 89.4% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-intlayer-compat-next-intl-app/bundle/rollup-visualizer.html)
 
@@ -773,10 +773,10 @@ _Generated: 2026-12-05_
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 141.0 KB | 0.0% | 0.0% | 0.7 KB | 10.8 ms | 3.3 ms | 11.6 ms (×0.77) | 5.8 ms |
-| Dynamic | ✅ | 141.0 KB | 0.0% | 0.0% | 0.7 KB | 10.8 ms | 3.3 ms | 11.6 ms (×0.77) | 5.8 ms |
-| Scoped Static | ✅ | 141.0 KB | 0.0% | 0.0% | 0.7 KB | 10.8 ms | 3.3 ms | 11.6 ms (×0.77) | 5.8 ms |
-| Scoped Dynamic | ✅ | 141.0 KB | 0.0% | 0.0% | 0.7 KB | 10.8 ms | 3.3 ms | 11.6 ms (×0.77) | 5.8 ms |
+| Static | ✅ | 144.3 KB | 0.0% | 0.0% | 0.7 KB | 10.8 ms | 3.3 ms | 11.6 ms (×0.77) | 5.8 ms |
+| Dynamic | ✅ | 144.3 KB | 0.0% | 0.0% | 0.7 KB | 10.8 ms | 3.3 ms | 11.6 ms (×0.77) | 5.8 ms |
+| Scoped Static | ✅ | 144.3 KB | 0.0% | 0.0% | 0.7 KB | 10.8 ms | 3.3 ms | 11.6 ms (×0.77) | 5.8 ms |
+| Scoped Dynamic | ✅ | 144.3 KB | 0.0% | 0.0% | 0.7 KB | 10.8 ms | 3.3 ms | 11.6 ms (×0.77) | 5.8 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -785,31 +785,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 140.7 KB | 0.0% | 0.0% |
-| `/en/about` | 142.1 KB | 0.0% | 0.0% |
-| `/en/blog` | 140.7 KB | 0.0% | 0.0% |
-| `/en/careers` | 140.7 KB | 0.0% | 0.0% |
-| `/en/contact` | 142.3 KB | 0.0% | 0.0% |
-| `/en/faq` | 140.7 KB | 0.0% | 0.0% |
-| `/en/pricing` | 140.7 KB | 0.0% | 0.0% |
-| `/en/products` | 140.7 KB | 0.0% | 0.0% |
-| `/en/settings` | 140.7 KB | 0.0% | 0.0% |
-| `/en/team` | 140.7 KB | 0.0% | 0.0% |
+| `/en/` | 144.0 KB | 0.0% | 0.0% |
+| `/en/about` | 145.5 KB | 0.0% | 0.0% |
+| `/en/blog` | 144.0 KB | 0.0% | 0.0% |
+| `/en/careers` | 144.0 KB | 0.0% | 0.0% |
+| `/en/contact` | 145.7 KB | 0.0% | 0.0% |
+| `/en/faq` | 144.0 KB | 0.0% | 0.0% |
+| `/en/pricing` | 144.0 KB | 0.0% | 0.0% |
+| `/en/products` | 144.0 KB | 0.0% | 0.0% |
+| `/en/settings` | 144.0 KB | 0.0% | 0.0% |
+| `/en/team` | 144.0 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/about` | 142.1 KB | 0.0% | 0.0% |
-| `/fr/blog` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/careers` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/contact` | 142.3 KB | 0.0% | 0.0% |
-| `/fr/faq` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/products` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/settings` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/team` | 140.7 KB | 0.0% | 0.0% |
+| `/fr/` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/about` | 145.5 KB | 0.0% | 0.0% |
+| `/fr/blog` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/careers` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/contact` | 145.7 KB | 0.0% | 0.0% |
+| `/fr/faq` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/products` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/settings` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/team` | 144.0 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-base-app/bundle/rollup-visualizer.html)
 
@@ -842,31 +842,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 140.7 KB | 0.0% | 0.0% |
-| `/en/about` | 142.1 KB | 0.0% | 0.0% |
-| `/en/blog` | 140.7 KB | 0.0% | 0.0% |
-| `/en/careers` | 140.7 KB | 0.0% | 0.0% |
-| `/en/contact` | 142.3 KB | 0.0% | 0.0% |
-| `/en/faq` | 140.7 KB | 0.0% | 0.0% |
-| `/en/pricing` | 140.7 KB | 0.0% | 0.0% |
-| `/en/products` | 140.7 KB | 0.0% | 0.0% |
-| `/en/settings` | 140.7 KB | 0.0% | 0.0% |
-| `/en/team` | 140.7 KB | 0.0% | 0.0% |
+| `/en/` | 144.0 KB | 0.0% | 0.0% |
+| `/en/about` | 145.5 KB | 0.0% | 0.0% |
+| `/en/blog` | 144.0 KB | 0.0% | 0.0% |
+| `/en/careers` | 144.0 KB | 0.0% | 0.0% |
+| `/en/contact` | 145.7 KB | 0.0% | 0.0% |
+| `/en/faq` | 144.0 KB | 0.0% | 0.0% |
+| `/en/pricing` | 144.0 KB | 0.0% | 0.0% |
+| `/en/products` | 144.0 KB | 0.0% | 0.0% |
+| `/en/settings` | 144.0 KB | 0.0% | 0.0% |
+| `/en/team` | 144.0 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/about` | 142.1 KB | 0.0% | 0.0% |
-| `/fr/blog` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/careers` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/contact` | 142.3 KB | 0.0% | 0.0% |
-| `/fr/faq` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/products` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/settings` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/team` | 140.7 KB | 0.0% | 0.0% |
+| `/fr/` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/about` | 145.5 KB | 0.0% | 0.0% |
+| `/fr/blog` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/careers` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/contact` | 145.7 KB | 0.0% | 0.0% |
+| `/fr/faq` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/products` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/settings` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/team` | 144.0 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-base-app/bundle/rollup-visualizer.html)
 
@@ -899,31 +899,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 140.7 KB | 0.0% | 0.0% |
-| `/en/about` | 142.1 KB | 0.0% | 0.0% |
-| `/en/blog` | 140.7 KB | 0.0% | 0.0% |
-| `/en/careers` | 140.7 KB | 0.0% | 0.0% |
-| `/en/contact` | 142.3 KB | 0.0% | 0.0% |
-| `/en/faq` | 140.7 KB | 0.0% | 0.0% |
-| `/en/pricing` | 140.7 KB | 0.0% | 0.0% |
-| `/en/products` | 140.7 KB | 0.0% | 0.0% |
-| `/en/settings` | 140.7 KB | 0.0% | 0.0% |
-| `/en/team` | 140.7 KB | 0.0% | 0.0% |
+| `/en/` | 144.0 KB | 0.0% | 0.0% |
+| `/en/about` | 145.5 KB | 0.0% | 0.0% |
+| `/en/blog` | 144.0 KB | 0.0% | 0.0% |
+| `/en/careers` | 144.0 KB | 0.0% | 0.0% |
+| `/en/contact` | 145.7 KB | 0.0% | 0.0% |
+| `/en/faq` | 144.0 KB | 0.0% | 0.0% |
+| `/en/pricing` | 144.0 KB | 0.0% | 0.0% |
+| `/en/products` | 144.0 KB | 0.0% | 0.0% |
+| `/en/settings` | 144.0 KB | 0.0% | 0.0% |
+| `/en/team` | 144.0 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/about` | 142.1 KB | 0.0% | 0.0% |
-| `/fr/blog` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/careers` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/contact` | 142.3 KB | 0.0% | 0.0% |
-| `/fr/faq` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/products` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/settings` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/team` | 140.7 KB | 0.0% | 0.0% |
+| `/fr/` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/about` | 145.5 KB | 0.0% | 0.0% |
+| `/fr/blog` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/careers` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/contact` | 145.7 KB | 0.0% | 0.0% |
+| `/fr/faq` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/products` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/settings` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/team` | 144.0 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-base-app/bundle/rollup-visualizer.html)
 
@@ -956,31 +956,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 140.7 KB | 0.0% | 0.0% |
-| `/en/about` | 142.1 KB | 0.0% | 0.0% |
-| `/en/blog` | 140.7 KB | 0.0% | 0.0% |
-| `/en/careers` | 140.7 KB | 0.0% | 0.0% |
-| `/en/contact` | 142.3 KB | 0.0% | 0.0% |
-| `/en/faq` | 140.7 KB | 0.0% | 0.0% |
-| `/en/pricing` | 140.7 KB | 0.0% | 0.0% |
-| `/en/products` | 140.7 KB | 0.0% | 0.0% |
-| `/en/settings` | 140.7 KB | 0.0% | 0.0% |
-| `/en/team` | 140.7 KB | 0.0% | 0.0% |
+| `/en/` | 144.0 KB | 0.0% | 0.0% |
+| `/en/about` | 145.5 KB | 0.0% | 0.0% |
+| `/en/blog` | 144.0 KB | 0.0% | 0.0% |
+| `/en/careers` | 144.0 KB | 0.0% | 0.0% |
+| `/en/contact` | 145.7 KB | 0.0% | 0.0% |
+| `/en/faq` | 144.0 KB | 0.0% | 0.0% |
+| `/en/pricing` | 144.0 KB | 0.0% | 0.0% |
+| `/en/products` | 144.0 KB | 0.0% | 0.0% |
+| `/en/settings` | 144.0 KB | 0.0% | 0.0% |
+| `/en/team` | 144.0 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/about` | 142.1 KB | 0.0% | 0.0% |
-| `/fr/blog` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/careers` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/contact` | 142.3 KB | 0.0% | 0.0% |
-| `/fr/faq` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/products` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/settings` | 140.7 KB | 0.0% | 0.0% |
-| `/fr/team` | 140.7 KB | 0.0% | 0.0% |
+| `/fr/` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/about` | 145.5 KB | 0.0% | 0.0% |
+| `/fr/blog` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/careers` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/contact` | 145.7 KB | 0.0% | 0.0% |
+| `/fr/faq` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/products` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/settings` | 144.0 KB | 0.0% | 0.0% |
+| `/fr/team` | 144.0 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-base-app/bundle/rollup-visualizer.html)
 
@@ -1012,14 +1012,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 11.1.24 | 37.4 KB | 131.1 KB |
+| 11.4.26 | 37.5 KB | 131.2 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 193.9 KB | — | 45.0% | — | 22.8 ms | 6.8 ms | 22.1 ms | 26.8 ms |
-| Dynamic | 🔶 | 193.9 KB | — | 45.0% | — | — | — | — | — |
-| Scoped Static | ✅ | 193.9 KB | — | 45.0% | — | 26.9 ms | 7.0 ms | 20.5 ms | 24.1 ms |
-| Scoped Dynamic | ✅ | 193.9 KB | — | 45.0% | — | 26.0 ms | 6.6 ms | 21.0 ms | 26.0 ms |
+| Static | ✅ | 199.6 KB | — | 45.0% | — | 22.8 ms | 6.8 ms | 22.1 ms | 26.8 ms |
+| Dynamic | 🔶 | 199.6 KB | — | 45.0% | — | — | — | — | — |
+| Scoped Static | ✅ | 199.6 KB | — | 45.0% | — | 26.9 ms | 7.0 ms | 20.5 ms | 24.1 ms |
+| Scoped Dynamic | ✅ | 199.6 KB | — | 45.0% | — | 26.0 ms | 6.6 ms | 21.0 ms | 26.0 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -1028,31 +1028,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 194.2 KB | — | 0.0% |
-| `/en/about` | 194.1 KB | — | 0.0% |
-| `/en/blog` | 193.8 KB | — | 0.0% |
-| `/en/careers` | 193.8 KB | — | 0.0% |
-| `/en/contact` | 193.8 KB | — | 0.0% |
-| `/en/faq` | 193.8 KB | — | 0.0% |
-| `/en/pricing` | 193.8 KB | — | 0.0% |
-| `/en/products` | 193.8 KB | — | 0.0% |
-| `/en/settings` | 193.8 KB | — | 0.0% |
-| `/en/team` | 193.8 KB | — | 0.0% |
+| `/en/` | 200.0 KB | — | 0.0% |
+| `/en/about` | 199.8 KB | — | 0.0% |
+| `/en/blog` | 199.5 KB | — | 0.0% |
+| `/en/careers` | 199.5 KB | — | 0.0% |
+| `/en/contact` | 199.5 KB | — | 0.0% |
+| `/en/faq` | 199.5 KB | — | 0.0% |
+| `/en/pricing` | 199.5 KB | — | 0.0% |
+| `/en/products` | 199.5 KB | — | 0.0% |
+| `/en/settings` | 199.5 KB | — | 0.0% |
+| `/en/team` | 199.5 KB | — | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 194.2 KB | — | 84.5% |
-| `/fr/about` | 194.1 KB | — | 86.4% |
-| `/fr/blog` | 193.8 KB | — | 87.4% |
-| `/fr/careers` | 193.8 KB | — | 87.4% |
-| `/fr/contact` | 193.8 KB | — | 98.1% |
-| `/fr/faq` | 193.8 KB | — | 91.3% |
-| `/fr/pricing` | 193.8 KB | — | 91.3% |
-| `/fr/products` | 193.8 KB | — | 90.3% |
-| `/fr/settings` | 193.8 KB | — | 93.2% |
-| `/fr/team` | 193.8 KB | — | 90.3% |
+| `/fr/` | 200.0 KB | — | 84.5% |
+| `/fr/about` | 199.8 KB | — | 86.4% |
+| `/fr/blog` | 199.5 KB | — | 87.4% |
+| `/fr/careers` | 199.5 KB | — | 87.4% |
+| `/fr/contact` | 199.5 KB | — | 98.1% |
+| `/fr/faq` | 199.5 KB | — | 91.3% |
+| `/fr/pricing` | 199.5 KB | — | 91.3% |
+| `/fr/products` | 199.5 KB | — | 90.3% |
+| `/fr/settings` | 199.5 KB | — | 93.2% |
+| `/fr/team` | 199.5 KB | — | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-gt-next-app/bundle/rollup-visualizer.html)
 
@@ -1085,31 +1085,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 194.3 KB | — | 0.0% |
-| `/en/about` | 194.1 KB | — | 0.0% |
-| `/en/blog` | 193.8 KB | — | 0.0% |
-| `/en/careers` | 193.8 KB | — | 0.0% |
-| `/en/contact` | 193.8 KB | — | 0.0% |
-| `/en/faq` | 193.8 KB | — | 0.0% |
-| `/en/pricing` | 193.8 KB | — | 0.0% |
-| `/en/products` | 193.8 KB | — | 0.0% |
-| `/en/settings` | 193.8 KB | — | 0.0% |
-| `/en/team` | 193.8 KB | — | 0.0% |
+| `/en/` | 200.0 KB | — | 0.0% |
+| `/en/about` | 199.9 KB | — | 0.0% |
+| `/en/blog` | 199.5 KB | — | 0.0% |
+| `/en/careers` | 199.5 KB | — | 0.0% |
+| `/en/contact` | 199.5 KB | — | 0.0% |
+| `/en/faq` | 199.5 KB | — | 0.0% |
+| `/en/pricing` | 199.5 KB | — | 0.0% |
+| `/en/products` | 199.5 KB | — | 0.0% |
+| `/en/settings` | 199.5 KB | — | 0.0% |
+| `/en/team` | 199.5 KB | — | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 194.3 KB | — | 84.3% |
-| `/fr/about` | 194.1 KB | — | 86.3% |
-| `/fr/blog` | 193.8 KB | — | 87.3% |
-| `/fr/careers` | 193.8 KB | — | 88.2% |
-| `/fr/contact` | 193.8 KB | — | 98.0% |
-| `/fr/faq` | 193.8 KB | — | 91.2% |
-| `/fr/pricing` | 193.8 KB | — | 91.2% |
-| `/fr/products` | 193.8 KB | — | 90.2% |
-| `/fr/settings` | 193.8 KB | — | 93.1% |
-| `/fr/team` | 193.8 KB | — | 90.2% |
+| `/fr/` | 200.0 KB | — | 84.3% |
+| `/fr/about` | 199.9 KB | — | 86.3% |
+| `/fr/blog` | 199.5 KB | — | 87.3% |
+| `/fr/careers` | 199.5 KB | — | 88.2% |
+| `/fr/contact` | 199.5 KB | — | 98.0% |
+| `/fr/faq` | 199.5 KB | — | 91.2% |
+| `/fr/pricing` | 199.5 KB | — | 91.2% |
+| `/fr/products` | 199.5 KB | — | 90.2% |
+| `/fr/settings` | 199.5 KB | — | 93.1% |
+| `/fr/team` | 199.5 KB | — | 90.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-gt-next-app/bundle/rollup-visualizer.html)
 
@@ -1122,31 +1122,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 194.3 KB | — | 0.0% |
-| `/en/about` | 194.1 KB | — | 0.0% |
-| `/en/blog` | 193.8 KB | — | 0.0% |
-| `/en/careers` | 193.8 KB | — | 0.0% |
-| `/en/contact` | 193.8 KB | — | 0.0% |
-| `/en/faq` | 193.8 KB | — | 0.0% |
-| `/en/pricing` | 193.8 KB | — | 0.0% |
-| `/en/products` | 193.8 KB | — | 0.0% |
-| `/en/settings` | 193.8 KB | — | 0.0% |
-| `/en/team` | 193.8 KB | — | 0.0% |
+| `/en/` | 200.0 KB | — | 0.0% |
+| `/en/about` | 199.9 KB | — | 0.0% |
+| `/en/blog` | 199.5 KB | — | 0.0% |
+| `/en/careers` | 199.5 KB | — | 0.0% |
+| `/en/contact` | 199.5 KB | — | 0.0% |
+| `/en/faq` | 199.5 KB | — | 0.0% |
+| `/en/pricing` | 199.5 KB | — | 0.0% |
+| `/en/products` | 199.5 KB | — | 0.0% |
+| `/en/settings` | 199.5 KB | — | 0.0% |
+| `/en/team` | 199.5 KB | — | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 194.3 KB | — | 84.3% |
-| `/fr/about` | 194.1 KB | — | 86.3% |
-| `/fr/blog` | 193.8 KB | — | 87.3% |
-| `/fr/careers` | 193.8 KB | — | 88.2% |
-| `/fr/contact` | 193.8 KB | — | 98.0% |
-| `/fr/faq` | 193.8 KB | — | 91.2% |
-| `/fr/pricing` | 193.8 KB | — | 91.2% |
-| `/fr/products` | 193.8 KB | — | 90.2% |
-| `/fr/settings` | 193.8 KB | — | 93.1% |
-| `/fr/team` | 193.8 KB | — | 90.2% |
+| `/fr/` | 200.0 KB | — | 84.3% |
+| `/fr/about` | 199.9 KB | — | 86.3% |
+| `/fr/blog` | 199.5 KB | — | 87.3% |
+| `/fr/careers` | 199.5 KB | — | 88.2% |
+| `/fr/contact` | 199.5 KB | — | 98.0% |
+| `/fr/faq` | 199.5 KB | — | 91.2% |
+| `/fr/pricing` | 199.5 KB | — | 91.2% |
+| `/fr/products` | 199.5 KB | — | 90.2% |
+| `/fr/settings` | 199.5 KB | — | 93.1% |
+| `/fr/team` | 199.5 KB | — | 90.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-static-gt-next-app/bundle/rollup-visualizer.html)
 
@@ -1179,31 +1179,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 194.3 KB | — | 0.0% |
-| `/en/about` | 194.1 KB | — | 0.0% |
-| `/en/blog` | 193.8 KB | — | 0.0% |
-| `/en/careers` | 193.8 KB | — | 0.0% |
-| `/en/contact` | 193.8 KB | — | 0.0% |
-| `/en/faq` | 193.8 KB | — | 0.0% |
-| `/en/pricing` | 193.8 KB | — | 0.0% |
-| `/en/products` | 193.8 KB | — | 0.0% |
-| `/en/settings` | 193.8 KB | — | 0.0% |
-| `/en/team` | 193.8 KB | — | 0.0% |
+| `/en/` | 200.0 KB | — | 0.0% |
+| `/en/about` | 199.9 KB | — | 0.0% |
+| `/en/blog` | 199.5 KB | — | 0.0% |
+| `/en/careers` | 199.5 KB | — | 0.0% |
+| `/en/contact` | 199.5 KB | — | 0.0% |
+| `/en/faq` | 199.5 KB | — | 0.0% |
+| `/en/pricing` | 199.5 KB | — | 0.0% |
+| `/en/products` | 199.5 KB | — | 0.0% |
+| `/en/settings` | 199.5 KB | — | 0.0% |
+| `/en/team` | 199.5 KB | — | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 194.3 KB | — | 84.3% |
-| `/fr/about` | 194.1 KB | — | 86.3% |
-| `/fr/blog` | 193.8 KB | — | 87.3% |
-| `/fr/careers` | 193.8 KB | — | 88.2% |
-| `/fr/contact` | 193.8 KB | — | 98.0% |
-| `/fr/faq` | 193.8 KB | — | 91.2% |
-| `/fr/pricing` | 193.8 KB | — | 91.2% |
-| `/fr/products` | 193.8 KB | — | 90.2% |
-| `/fr/settings` | 193.8 KB | — | 93.1% |
-| `/fr/team` | 193.8 KB | — | 90.2% |
+| `/fr/` | 200.0 KB | — | 84.3% |
+| `/fr/about` | 199.9 KB | — | 86.3% |
+| `/fr/blog` | 199.5 KB | — | 87.3% |
+| `/fr/careers` | 199.5 KB | — | 88.2% |
+| `/fr/contact` | 199.5 KB | — | 98.0% |
+| `/fr/faq` | 199.5 KB | — | 91.2% |
+| `/fr/pricing` | 199.5 KB | — | 91.2% |
+| `/fr/products` | 199.5 KB | — | 90.2% |
+| `/fr/settings` | 199.5 KB | — | 93.1% |
+| `/fr/team` | 199.5 KB | — | 90.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-dynamic-gt-next-app/bundle/rollup-visualizer.html)
 
@@ -1235,7 +1235,7 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 0.4.12 | 7.8 KB | 20.5 KB |
+| 0.4.16 | 7.8 KB | 20.5 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -1478,14 +1478,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 6.6.0 | 11.7 KB | 37.3 KB |
+| 6.12.0 | 12.2 KB | 39.0 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 207.4 KB | 50.0% | 90.0% | 72.9 KB | 15.3 ms | 4.2 ms | 16.5 ms | 15.2 ms |
-| Dynamic | ✅ | 145.4 KB | 2.8% | 89.9% | 19.5 KB | 15.7 ms | 4.1 ms | 15.8 ms | 12.7 ms |
-| Scoped Static | ✅ | 148.2 KB | 2.7% | 89.1% | 20.0 KB | 15.1 ms | 4.2 ms | 16.3 ms | 13.1 ms |
-| Scoped Dynamic | ✅ | 148.6 KB | 14.8% | 0.0% | 152.2 KB | 16.1 ms | 4.3 ms | 16.6 ms | 14.8 ms |
+| Static | ✅ | 211.0 KB | 50.0% | 90.0% | 73.4 KB | 15.3 ms | 4.2 ms | 16.5 ms | 15.2 ms |
+| Dynamic | ✅ | 149.3 KB | 2.8% | 89.9% | 20.1 KB | 15.7 ms | 4.1 ms | 15.8 ms | 12.7 ms |
+| Scoped Static | ✅ | 151.8 KB | 2.7% | 89.1% | 20.5 KB | 15.1 ms | 4.2 ms | 16.3 ms | 13.1 ms |
+| Scoped Dynamic | ✅ | 151.4 KB | 14.8% | 0.0% | 152.7 KB | 16.1 ms | 4.3 ms | 16.6 ms | 14.8 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -1494,31 +1494,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 208.7 KB | 54.4% | 80.0% |
-| `/en/about` | 207.4 KB | 54.4% | 87.5% |
-| `/en/blog` | 207.0 KB | 54.4% | 83.8% |
-| `/en/careers` | 207.2 KB | 54.4% | 95.0% |
-| `/en/contact` | 206.9 KB | 54.4% | 98.8% |
-| `/en/faq` | 207.7 KB | 54.4% | 87.5% |
-| `/en/pricing` | 207.3 KB | 54.4% | 95.0% |
-| `/en/products` | 207.2 KB | 54.4% | 90.0% |
-| `/en/settings` | 207.4 KB | 54.4% | 95.0% |
-| `/en/team` | 207.3 KB | 54.4% | 87.5% |
+| `/en/` | 212.3 KB | 54.4% | 80.0% |
+| `/en/about` | 210.9 KB | 54.4% | 87.5% |
+| `/en/blog` | 210.6 KB | 54.4% | 83.8% |
+| `/en/careers` | 210.7 KB | 54.4% | 95.0% |
+| `/en/contact` | 210.5 KB | 54.4% | 98.8% |
+| `/en/faq` | 211.3 KB | 54.4% | 87.5% |
+| `/en/pricing` | 210.9 KB | 54.4% | 95.0% |
+| `/en/products` | 210.8 KB | 54.4% | 90.0% |
+| `/en/settings` | 211.0 KB | 54.4% | 95.0% |
+| `/en/team` | 210.8 KB | 54.4% | 87.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 208.7 KB | 45.6% | 83.3% |
-| `/fr/about` | 207.4 KB | 45.6% | 85.4% |
-| `/fr/blog` | 207.0 KB | 45.6% | 86.5% |
-| `/fr/careers` | 207.2 KB | 45.6% | 93.8% |
-| `/fr/contact` | 206.9 KB | 45.6% | 97.9% |
-| `/fr/faq` | 207.7 KB | 45.6% | 90.6% |
-| `/fr/pricing` | 207.3 KB | 45.6% | 90.6% |
-| `/fr/products` | 207.2 KB | 45.6% | 89.6% |
-| `/fr/settings` | 207.4 KB | 45.6% | 93.8% |
-| `/fr/team` | 207.3 KB | 45.6% | 88.5% |
+| `/fr/` | 212.3 KB | 45.6% | 83.3% |
+| `/fr/about` | 210.9 KB | 45.6% | 85.4% |
+| `/fr/blog` | 210.6 KB | 45.6% | 86.5% |
+| `/fr/careers` | 210.7 KB | 45.6% | 93.8% |
+| `/fr/contact` | 210.5 KB | 45.6% | 97.9% |
+| `/fr/faq` | 211.3 KB | 45.6% | 90.6% |
+| `/fr/pricing` | 210.9 KB | 45.6% | 90.6% |
+| `/fr/products` | 210.8 KB | 45.6% | 89.6% |
+| `/fr/settings` | 211.0 KB | 45.6% | 93.8% |
+| `/fr/team` | 210.8 KB | 45.6% | 88.5% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-lingui-app/bundle/rollup-visualizer.html)
 
@@ -1551,31 +1551,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 146.8 KB | 0.0% | 79.7% |
-| `/en/about` | 145.4 KB | 0.0% | 87.2% |
-| `/en/blog` | 145.0 KB | 0.0% | 83.3% |
-| `/en/careers` | 145.2 KB | 0.0% | 94.9% |
-| `/en/contact` | 144.9 KB | 0.0% | 98.7% |
-| `/en/faq` | 145.7 KB | 0.0% | 87.2% |
-| `/en/pricing` | 145.3 KB | 0.0% | 94.9% |
-| `/en/products` | 145.2 KB | 0.0% | 89.7% |
-| `/en/settings` | 145.4 KB | 0.0% | 94.9% |
-| `/en/team` | 145.3 KB | 0.0% | 87.3% |
+| `/en/` | 150.7 KB | 0.0% | 79.7% |
+| `/en/about` | 149.3 KB | 0.0% | 87.2% |
+| `/en/blog` | 148.9 KB | 0.0% | 83.3% |
+| `/en/careers` | 149.1 KB | 0.0% | 94.9% |
+| `/en/contact` | 148.8 KB | 0.0% | 98.7% |
+| `/en/faq` | 149.6 KB | 0.0% | 87.2% |
+| `/en/pricing` | 149.2 KB | 0.0% | 94.9% |
+| `/en/products` | 149.1 KB | 0.0% | 89.7% |
+| `/en/settings` | 149.3 KB | 0.0% | 94.9% |
+| `/en/team` | 149.2 KB | 0.0% | 87.3% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 146.8 KB | 14.3% | 83.2% |
-| `/fr/about` | 145.4 KB | 4.0% | 85.3% |
-| `/fr/blog` | 145.0 KB | 1.0% | 86.3% |
-| `/fr/careers` | 145.2 KB | 4.0% | 93.7% |
-| `/fr/contact` | 144.9 KB | 0.0% | 97.9% |
-| `/fr/faq` | 145.7 KB | 9.4% | 90.5% |
-| `/fr/pricing` | 145.3 KB | 4.0% | 90.5% |
-| `/fr/products` | 145.2 KB | 6.8% | 89.5% |
-| `/fr/settings` | 145.4 KB | 4.0% | 93.7% |
-| `/fr/team` | 145.3 KB | 9.4% | 89.5% |
+| `/fr/` | 150.7 KB | 14.3% | 83.2% |
+| `/fr/about` | 149.3 KB | 4.0% | 85.3% |
+| `/fr/blog` | 148.9 KB | 1.0% | 86.3% |
+| `/fr/careers` | 149.1 KB | 4.0% | 93.7% |
+| `/fr/contact` | 148.8 KB | 0.0% | 97.9% |
+| `/fr/faq` | 149.6 KB | 9.4% | 90.5% |
+| `/fr/pricing` | 149.2 KB | 4.0% | 90.5% |
+| `/fr/products` | 149.1 KB | 6.8% | 89.5% |
+| `/fr/settings` | 149.3 KB | 4.0% | 93.7% |
+| `/fr/team` | 149.2 KB | 9.4% | 89.5% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-lingui-app/bundle/rollup-visualizer.html)
 
@@ -1608,31 +1608,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 149.6 KB | 0.0% | 79.7% |
-| `/en/about` | 148.2 KB | 0.0% | 87.2% |
-| `/en/blog` | 147.8 KB | 0.0% | 83.3% |
-| `/en/careers` | 148.0 KB | 0.0% | 94.9% |
-| `/en/contact` | 147.7 KB | 0.0% | 96.3% |
-| `/en/faq` | 148.5 KB | 0.0% | 87.2% |
-| `/en/pricing` | 148.1 KB | 0.0% | 94.9% |
-| `/en/products` | 148.0 KB | 0.0% | 89.7% |
-| `/en/settings` | 148.3 KB | 0.0% | 93.6% |
-| `/en/team` | 148.1 KB | 0.0% | 87.3% |
+| `/en/` | 153.1 KB | 0.0% | 79.7% |
+| `/en/about` | 151.7 KB | 0.0% | 87.2% |
+| `/en/blog` | 151.4 KB | 0.0% | 83.3% |
+| `/en/careers` | 151.5 KB | 0.0% | 94.9% |
+| `/en/contact` | 151.3 KB | 0.0% | 96.3% |
+| `/en/faq` | 152.1 KB | 0.0% | 87.2% |
+| `/en/pricing` | 151.7 KB | 0.0% | 94.9% |
+| `/en/products` | 151.6 KB | 0.0% | 89.7% |
+| `/en/settings` | 151.9 KB | 0.0% | 93.6% |
+| `/en/team` | 151.7 KB | 0.0% | 87.3% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 149.6 KB | 15.5% | 81.4% |
-| `/fr/about` | 148.2 KB | 4.4% | 83.7% |
-| `/fr/blog` | 147.8 KB | 1.1% | 84.9% |
-| `/fr/careers` | 148.0 KB | 4.4% | 93.0% |
-| `/fr/contact` | 147.7 KB | 0.0% | 95.5% |
-| `/fr/faq` | 148.5 KB | 8.4% | 88.6% |
-| `/fr/pricing` | 148.1 KB | 4.3% | 88.5% |
-| `/fr/products` | 148.0 KB | 0.0% | 91.4% |
-| `/fr/settings` | 148.3 KB | 5.4% | 91.9% |
-| `/fr/team` | 148.1 KB | 9.4% | 88.4% |
+| `/fr/` | 153.1 KB | 15.5% | 81.4% |
+| `/fr/about` | 151.7 KB | 4.4% | 83.7% |
+| `/fr/blog` | 151.4 KB | 1.1% | 84.9% |
+| `/fr/careers` | 151.5 KB | 4.4% | 93.0% |
+| `/fr/contact` | 151.3 KB | 0.0% | 95.5% |
+| `/fr/faq` | 152.1 KB | 8.4% | 88.6% |
+| `/fr/pricing` | 151.7 KB | 4.3% | 88.5% |
+| `/fr/products` | 151.6 KB | 0.0% | 91.4% |
+| `/fr/settings` | 151.9 KB | 5.4% | 91.9% |
+| `/fr/team` | 151.7 KB | 9.4% | 88.4% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-static-lingui-app/bundle/rollup-visualizer.html)
 
@@ -1665,31 +1665,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 149.9 KB | 0.0% | 0.0% |
-| `/en/about` | 148.5 KB | 0.0% | 0.0% |
-| `/en/blog` | 148.2 KB | 0.0% | 0.0% |
-| `/en/careers` | 148.3 KB | 0.0% | 0.0% |
-| `/en/contact` | 148.1 KB | 0.0% | 0.0% |
-| `/en/faq` | 148.9 KB | 0.0% | 0.0% |
-| `/en/pricing` | 148.5 KB | 0.0% | 0.0% |
-| `/en/products` | 148.4 KB | 0.0% | 0.0% |
-| `/en/settings` | 148.6 KB | 0.0% | 0.0% |
-| `/en/team` | 148.5 KB | 0.0% | 0.0% |
+| `/en/` | 152.7 KB | 0.0% | 0.0% |
+| `/en/about` | 151.3 KB | 0.0% | 0.0% |
+| `/en/blog` | 151.0 KB | 0.0% | 0.0% |
+| `/en/careers` | 151.1 KB | 0.0% | 0.0% |
+| `/en/contact` | 150.9 KB | 0.0% | 0.0% |
+| `/en/faq` | 151.7 KB | 0.0% | 0.0% |
+| `/en/pricing` | 151.3 KB | 0.0% | 0.0% |
+| `/en/products` | 151.2 KB | 0.0% | 0.0% |
+| `/en/settings` | 151.5 KB | 0.0% | 0.0% |
+| `/en/team` | 151.3 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 149.9 KB | 47.1% | 0.0% |
-| `/fr/about` | 148.5 KB | 20.0% | 0.0% |
-| `/fr/blog` | 148.2 KB | 6.3% | 0.0% |
-| `/fr/careers` | 148.3 KB | 30.8% | 0.0% |
-| `/fr/contact` | 148.1 KB | 0.0% | 0.0% |
-| `/fr/faq` | 148.9 KB | 47.6% | 0.0% |
-| `/fr/pricing` | 148.5 KB | 25.0% | 0.0% |
-| `/fr/products` | 148.4 KB | 38.9% | 0.0% |
-| `/fr/settings` | 148.6 KB | 35.7% | 0.0% |
-| `/fr/team` | 148.5 KB | 45.5% | 0.0% |
+| `/fr/` | 152.7 KB | 47.1% | 0.0% |
+| `/fr/about` | 151.3 KB | 20.0% | 0.0% |
+| `/fr/blog` | 151.0 KB | 6.3% | 0.0% |
+| `/fr/careers` | 151.1 KB | 30.8% | 0.0% |
+| `/fr/contact` | 150.9 KB | 0.0% | 0.0% |
+| `/fr/faq` | 151.7 KB | 47.6% | 0.0% |
+| `/fr/pricing` | 151.3 KB | 25.0% | 0.0% |
+| `/fr/products` | 151.2 KB | 38.9% | 0.0% |
+| `/fr/settings` | 151.5 KB | 35.7% | 0.0% |
+| `/fr/team` | 151.3 KB | 45.5% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-dynamic-lingui-app/bundle/rollup-visualizer.html)
 
@@ -1721,14 +1721,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 16.3.0 | 19.5 KB | 65.9 KB |
+| 16.5.2 | 21.3 KB | 72.0 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 226.7 KB | 50.0% | 89.8% | 86.5 KB | 16.4 ms | 4.3 ms | 15.3 ms | 15.6 ms |
-| Dynamic | ✅ | 170.9 KB | 23.1% | 89.8% | 26.6 KB | 15.4 ms | 4.1 ms | 16.2 ms | 27.7 ms |
-| Scoped Static | ✅ | 227.9 KB | 50.0% | 89.8% | 86.4 KB | 16.4 ms | 4.4 ms | 15.6 ms | 14.7 ms |
-| Scoped Dynamic | ✅ | 163.5 KB | 0.0% | 0.0% | 27.7 KB | 15.9 ms | 6.5 ms | 16.6 ms | 15.1 ms |
+| Static | ✅ | 230.4 KB | 50.0% | 89.8% | 88.1 KB | 16.4 ms | 4.3 ms | 15.3 ms | 15.6 ms |
+| Dynamic | ✅ | 175.1 KB | 23.1% | 89.8% | 28.3 KB | 15.4 ms | 4.1 ms | 16.2 ms | 27.7 ms |
+| Scoped Static | ✅ | 231.8 KB | 50.0% | 89.8% | 87.9 KB | 16.4 ms | 4.4 ms | 15.6 ms | 14.7 ms |
+| Scoped Dynamic | ✅ | 167.4 KB | 0.0% | 0.0% | 29.4 KB | 15.9 ms | 6.5 ms | 16.6 ms | 15.1 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -1737,31 +1737,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 227.2 KB | 53.8% | 81.6% |
-| `/en/about` | 226.5 KB | 53.8% | 88.5% |
-| `/en/blog` | 226.6 KB | 53.8% | 85.1% |
-| `/en/careers` | 226.8 KB | 53.8% | 87.4% |
-| `/en/contact` | 226.6 KB | 53.8% | 97.7% |
-| `/en/faq` | 226.5 KB | 53.8% | 88.5% |
-| `/en/pricing` | 226.7 KB | 53.8% | 95.4% |
-| `/en/products` | 226.5 KB | 53.8% | 90.8% |
-| `/en/settings` | 226.9 KB | 53.8% | 94.3% |
-| `/en/team` | 226.6 KB | 53.8% | 88.5% |
+| `/en/` | 230.9 KB | 53.8% | 81.6% |
+| `/en/about` | 230.2 KB | 53.8% | 88.5% |
+| `/en/blog` | 230.3 KB | 53.8% | 85.1% |
+| `/en/careers` | 230.5 KB | 53.8% | 87.4% |
+| `/en/contact` | 230.3 KB | 53.8% | 97.7% |
+| `/en/faq` | 230.2 KB | 53.8% | 88.5% |
+| `/en/pricing` | 230.4 KB | 53.8% | 95.4% |
+| `/en/products` | 230.3 KB | 53.8% | 90.8% |
+| `/en/settings` | 230.6 KB | 53.8% | 94.3% |
+| `/en/team` | 230.3 KB | 53.8% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 227.2 KB | 46.2% | 84.3% |
-| `/fr/about` | 226.5 KB | 46.2% | 86.3% |
-| `/fr/blog` | 226.6 KB | 46.2% | 87.3% |
-| `/fr/careers` | 226.8 KB | 46.2% | 87.3% |
-| `/fr/contact` | 226.6 KB | 46.2% | 98.1% |
-| `/fr/faq` | 226.5 KB | 46.2% | 91.2% |
-| `/fr/pricing` | 226.7 KB | 46.2% | 91.2% |
-| `/fr/products` | 226.5 KB | 46.2% | 90.2% |
-| `/fr/settings` | 226.9 KB | 46.2% | 93.2% |
-| `/fr/team` | 226.6 KB | 46.2% | 89.2% |
+| `/fr/` | 230.9 KB | 46.2% | 84.3% |
+| `/fr/about` | 230.2 KB | 46.2% | 86.3% |
+| `/fr/blog` | 230.3 KB | 46.2% | 87.3% |
+| `/fr/careers` | 230.5 KB | 46.2% | 87.3% |
+| `/fr/contact` | 230.3 KB | 46.2% | 98.1% |
+| `/fr/faq` | 230.2 KB | 46.2% | 91.2% |
+| `/fr/pricing` | 230.4 KB | 46.2% | 91.2% |
+| `/fr/products` | 230.3 KB | 46.2% | 90.2% |
+| `/fr/settings` | 230.6 KB | 46.2% | 93.2% |
+| `/fr/team` | 230.3 KB | 46.2% | 89.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-next-i18next-app/bundle/rollup-visualizer.html)
 
@@ -1794,31 +1794,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 167.2 KB | 0.0% | 81.6% |
-| `/en/about` | 166.4 KB | 0.0% | 88.5% |
-| `/en/blog` | 166.6 KB | 0.0% | 85.1% |
-| `/en/careers` | 166.7 KB | 0.0% | 87.4% |
-| `/en/contact` | 166.5 KB | 0.0% | 97.7% |
-| `/en/faq` | 166.5 KB | 0.0% | 88.5% |
-| `/en/pricing` | 166.7 KB | 0.0% | 95.4% |
-| `/en/products` | 166.5 KB | 0.0% | 90.8% |
-| `/en/settings` | 166.9 KB | 0.0% | 94.3% |
-| `/en/team` | 166.5 KB | 0.0% | 88.5% |
+| `/en/` | 171.4 KB | 0.0% | 81.6% |
+| `/en/about` | 170.7 KB | 0.0% | 88.5% |
+| `/en/blog` | 170.8 KB | 0.0% | 85.1% |
+| `/en/careers` | 171.0 KB | 0.0% | 87.4% |
+| `/en/contact` | 170.8 KB | 0.0% | 97.7% |
+| `/en/faq` | 170.7 KB | 0.0% | 88.5% |
+| `/en/pricing` | 170.9 KB | 0.0% | 95.4% |
+| `/en/products` | 170.7 KB | 0.0% | 90.8% |
+| `/en/settings` | 171.1 KB | 0.0% | 94.3% |
+| `/en/team` | 170.8 KB | 0.0% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 175.7 KB | 46.2% | 84.3% |
-| `/fr/about` | 174.9 KB | 46.2% | 86.3% |
-| `/fr/blog` | 175.0 KB | 46.2% | 87.3% |
-| `/fr/careers` | 175.2 KB | 46.2% | 87.3% |
-| `/fr/contact` | 175.0 KB | 46.2% | 98.1% |
-| `/fr/faq` | 174.9 KB | 46.2% | 91.2% |
-| `/fr/pricing` | 175.1 KB | 46.2% | 91.2% |
-| `/fr/products` | 174.9 KB | 46.2% | 90.2% |
-| `/fr/settings` | 175.4 KB | 46.2% | 93.2% |
-| `/fr/team` | 175.0 KB | 46.2% | 89.2% |
+| `/fr/` | 179.9 KB | 46.2% | 84.3% |
+| `/fr/about` | 179.1 KB | 46.2% | 86.3% |
+| `/fr/blog` | 179.3 KB | 46.2% | 87.3% |
+| `/fr/careers` | 179.4 KB | 46.2% | 87.3% |
+| `/fr/contact` | 179.2 KB | 46.2% | 98.1% |
+| `/fr/faq` | 179.2 KB | 46.2% | 91.2% |
+| `/fr/pricing` | 179.4 KB | 46.2% | 91.2% |
+| `/fr/products` | 179.2 KB | 46.2% | 90.2% |
+| `/fr/settings` | 179.6 KB | 46.2% | 93.2% |
+| `/fr/team` | 179.2 KB | 46.2% | 89.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-next-i18next-app/bundle/rollup-visualizer.html)
 
@@ -1851,31 +1851,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 228.5 KB | 53.8% | 81.6% |
-| `/en/about` | 227.7 KB | 53.8% | 88.5% |
-| `/en/blog` | 227.9 KB | 53.8% | 85.1% |
-| `/en/careers` | 228.0 KB | 53.8% | 87.4% |
-| `/en/contact` | 227.8 KB | 53.8% | 97.7% |
-| `/en/faq` | 227.8 KB | 53.8% | 88.5% |
-| `/en/pricing` | 228.0 KB | 53.8% | 95.4% |
-| `/en/products` | 227.8 KB | 53.8% | 90.8% |
-| `/en/settings` | 228.2 KB | 53.8% | 94.3% |
-| `/en/team` | 227.8 KB | 53.8% | 88.5% |
+| `/en/` | 232.3 KB | 53.8% | 81.6% |
+| `/en/about` | 231.5 KB | 53.8% | 88.5% |
+| `/en/blog` | 231.7 KB | 53.8% | 85.1% |
+| `/en/careers` | 231.9 KB | 53.8% | 87.4% |
+| `/en/contact` | 231.7 KB | 53.8% | 97.7% |
+| `/en/faq` | 231.6 KB | 53.8% | 88.5% |
+| `/en/pricing` | 231.8 KB | 53.8% | 95.4% |
+| `/en/products` | 231.6 KB | 53.8% | 90.8% |
+| `/en/settings` | 232.0 KB | 53.8% | 94.3% |
+| `/en/team` | 231.6 KB | 53.8% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 228.5 KB | 46.2% | 84.3% |
-| `/fr/about` | 227.7 KB | 46.2% | 86.3% |
-| `/fr/blog` | 227.9 KB | 46.2% | 87.3% |
-| `/fr/careers` | 228.0 KB | 46.2% | 87.3% |
-| `/fr/contact` | 227.8 KB | 46.2% | 98.1% |
-| `/fr/faq` | 227.8 KB | 46.2% | 91.2% |
-| `/fr/pricing` | 228.0 KB | 46.2% | 91.2% |
-| `/fr/products` | 227.8 KB | 46.2% | 90.2% |
-| `/fr/settings` | 228.2 KB | 46.2% | 93.2% |
-| `/fr/team` | 227.8 KB | 46.2% | 89.2% |
+| `/fr/` | 232.3 KB | 46.2% | 84.3% |
+| `/fr/about` | 231.5 KB | 46.2% | 86.3% |
+| `/fr/blog` | 231.7 KB | 46.2% | 87.3% |
+| `/fr/careers` | 231.9 KB | 46.2% | 87.3% |
+| `/fr/contact` | 231.7 KB | 46.2% | 98.1% |
+| `/fr/faq` | 231.6 KB | 46.2% | 91.2% |
+| `/fr/pricing` | 231.8 KB | 46.2% | 91.2% |
+| `/fr/products` | 231.6 KB | 46.2% | 90.2% |
+| `/fr/settings` | 232.0 KB | 46.2% | 93.2% |
+| `/fr/team` | 231.6 KB | 46.2% | 89.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-static-next-i18next-app/bundle/rollup-visualizer.html)
 
@@ -1908,31 +1908,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 164.0 KB | 0.0% | 0.0% |
-| `/en/about` | 163.3 KB | 0.0% | 0.0% |
-| `/en/blog` | 163.4 KB | 0.0% | 0.0% |
-| `/en/careers` | 163.6 KB | 0.0% | 0.0% |
-| `/en/contact` | 163.4 KB | 0.0% | 0.0% |
-| `/en/faq` | 163.3 KB | 0.0% | 0.0% |
-| `/en/pricing` | 163.5 KB | 0.0% | 0.0% |
-| `/en/products` | 163.3 KB | 0.0% | 0.0% |
-| `/en/settings` | 163.7 KB | 0.0% | 0.0% |
-| `/en/team` | 163.3 KB | 0.0% | 0.0% |
+| `/en/` | 167.9 KB | 0.0% | 0.0% |
+| `/en/about` | 167.1 KB | 0.0% | 0.0% |
+| `/en/blog` | 167.3 KB | 0.0% | 0.0% |
+| `/en/careers` | 167.4 KB | 0.0% | 0.0% |
+| `/en/contact` | 167.2 KB | 0.0% | 0.0% |
+| `/en/faq` | 167.2 KB | 0.0% | 0.0% |
+| `/en/pricing` | 167.4 KB | 0.0% | 0.0% |
+| `/en/products` | 167.2 KB | 0.0% | 0.0% |
+| `/en/settings` | 167.6 KB | 0.0% | 0.0% |
+| `/en/team` | 167.2 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 164.0 KB | 0.0% | 0.0% |
-| `/fr/about` | 163.3 KB | 0.0% | 0.0% |
-| `/fr/blog` | 163.4 KB | 0.0% | 0.0% |
-| `/fr/careers` | 163.6 KB | 0.0% | 0.0% |
-| `/fr/contact` | 163.4 KB | 0.0% | 0.0% |
-| `/fr/faq` | 163.3 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 163.5 KB | 0.0% | 0.0% |
-| `/fr/products` | 163.3 KB | 0.0% | 0.0% |
-| `/fr/settings` | 163.7 KB | 0.0% | 0.0% |
-| `/fr/team` | 163.3 KB | 0.0% | 0.0% |
+| `/fr/` | 167.9 KB | 0.0% | 0.0% |
+| `/fr/about` | 167.1 KB | 0.0% | 0.0% |
+| `/fr/blog` | 167.3 KB | 0.0% | 0.0% |
+| `/fr/careers` | 167.4 KB | 0.0% | 0.0% |
+| `/fr/contact` | 167.2 KB | 0.0% | 0.0% |
+| `/fr/faq` | 167.2 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 167.4 KB | 0.0% | 0.0% |
+| `/fr/products` | 167.2 KB | 0.0% | 0.0% |
+| `/fr/settings` | 167.6 KB | 0.0% | 0.0% |
+| `/fr/team` | 167.2 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-dynamic-next-i18next-app/bundle/rollup-visualizer.html)
 
@@ -1968,10 +1968,10 @@ _Generated: 2026-12-05_
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 237.2 KB | 50.0% | 89.9% | 106.7 KB | 25.8 ms | 13.3 ms | 17.7 ms | 10.3 ms |
-| Dynamic | ✅ | 152.3 KB | 0.0% | 89.9% | 11.8 KB | 22.8 ms | 11.5 ms | 17.1 ms | 7.6 ms |
-| Scoped Static | ✅ | 211.6 KB | 50.0% | 89.9% | 70.3 KB | 17.8 ms | 5.6 ms | 18.4 ms | 11.6 ms |
-| Scoped Dynamic | ✅ | 152.5 KB | 0.0% | 89.9% | 12.0 KB | 15.9 ms | 5.0 ms | 19.1 ms | 8.4 ms |
+| Static | ✅ | 240.4 KB | 50.0% | 89.9% | 106.6 KB | 25.8 ms | 13.3 ms | 17.7 ms | 10.3 ms |
+| Dynamic | ✅ | 155.7 KB | 0.0% | 89.9% | 11.8 KB | 22.8 ms | 11.5 ms | 17.1 ms | 7.6 ms |
+| Scoped Static | ✅ | 215.9 KB | 50.0% | 89.9% | 70.3 KB | 17.8 ms | 5.6 ms | 18.4 ms | 11.6 ms |
+| Scoped Dynamic | ✅ | 155.9 KB | 0.0% | 89.9% | 12.0 KB | 15.9 ms | 5.0 ms | 19.1 ms | 8.4 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -1980,31 +1980,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 237.6 KB | 54.3% | 81.6% |
-| `/en/about` | 237.0 KB | 54.3% | 88.5% |
-| `/en/blog` | 237.1 KB | 54.3% | 85.1% |
-| `/en/careers` | 237.3 KB | 54.3% | 87.4% |
-| `/en/contact` | 237.1 KB | 54.3% | 98.9% |
-| `/en/faq` | 237.0 KB | 54.3% | 88.5% |
-| `/en/pricing` | 237.2 KB | 54.0% | 95.5% |
-| `/en/products` | 237.1 KB | 54.3% | 90.8% |
-| `/en/settings` | 237.4 KB | 54.3% | 94.3% |
-| `/en/team` | 237.1 KB | 54.3% | 88.5% |
+| `/en/` | 240.8 KB | 54.3% | 81.6% |
+| `/en/about` | 240.2 KB | 54.3% | 88.5% |
+| `/en/blog` | 240.4 KB | 54.3% | 85.1% |
+| `/en/careers` | 240.5 KB | 54.3% | 87.4% |
+| `/en/contact` | 240.3 KB | 54.3% | 98.9% |
+| `/en/faq` | 240.3 KB | 54.3% | 88.5% |
+| `/en/pricing` | 240.5 KB | 54.0% | 95.5% |
+| `/en/products` | 240.3 KB | 54.3% | 90.8% |
+| `/en/settings` | 240.7 KB | 54.3% | 94.3% |
+| `/en/team` | 240.3 KB | 54.3% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 237.6 KB | 45.7% | 84.6% |
-| `/fr/about` | 237.0 KB | 45.7% | 86.5% |
-| `/fr/blog` | 237.1 KB | 45.7% | 87.5% |
-| `/fr/careers` | 237.3 KB | 45.7% | 87.5% |
-| `/fr/contact` | 237.1 KB | 45.7% | 98.1% |
-| `/fr/faq` | 237.0 KB | 45.7% | 91.3% |
-| `/fr/pricing` | 237.2 KB | 45.5% | 90.5% |
-| `/fr/products` | 237.1 KB | 45.7% | 90.4% |
-| `/fr/settings` | 237.4 KB | 45.7% | 93.3% |
-| `/fr/team` | 237.1 KB | 45.7% | 89.4% |
+| `/fr/` | 240.8 KB | 45.7% | 84.6% |
+| `/fr/about` | 240.2 KB | 45.7% | 86.5% |
+| `/fr/blog` | 240.4 KB | 45.7% | 87.5% |
+| `/fr/careers` | 240.5 KB | 45.7% | 87.5% |
+| `/fr/contact` | 240.3 KB | 45.7% | 98.1% |
+| `/fr/faq` | 240.3 KB | 45.7% | 91.3% |
+| `/fr/pricing` | 240.5 KB | 45.5% | 90.5% |
+| `/fr/products` | 240.3 KB | 45.7% | 90.4% |
+| `/fr/settings` | 240.7 KB | 45.7% | 93.3% |
+| `/fr/team` | 240.3 KB | 45.7% | 89.4% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-next-international-app/bundle/rollup-visualizer.html)
 
@@ -2037,31 +2037,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 152.0 KB | 0.0% | 81.6% |
-| `/en/about` | 151.5 KB | 0.0% | 88.5% |
-| `/en/blog` | 151.6 KB | 0.0% | 85.1% |
-| `/en/careers` | 151.8 KB | 0.0% | 87.4% |
-| `/en/contact` | 151.5 KB | 0.0% | 98.9% |
-| `/en/faq` | 151.5 KB | 0.0% | 88.5% |
-| `/en/pricing` | 151.7 KB | 0.0% | 95.5% |
-| `/en/products` | 151.5 KB | 0.0% | 90.8% |
-| `/en/settings` | 151.9 KB | 0.0% | 94.3% |
-| `/en/team` | 151.5 KB | 0.0% | 88.5% |
+| `/en/` | 155.5 KB | 0.0% | 81.6% |
+| `/en/about` | 154.9 KB | 0.0% | 88.5% |
+| `/en/blog` | 155.1 KB | 0.0% | 85.1% |
+| `/en/careers` | 155.2 KB | 0.0% | 87.4% |
+| `/en/contact` | 155.0 KB | 0.0% | 98.9% |
+| `/en/faq` | 155.0 KB | 0.0% | 88.5% |
+| `/en/pricing` | 155.2 KB | 0.0% | 95.5% |
+| `/en/products` | 155.0 KB | 0.0% | 90.8% |
+| `/en/settings` | 155.4 KB | 0.0% | 94.3% |
+| `/en/team` | 155.0 KB | 0.0% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 153.2 KB | 0.0% | 84.6% |
-| `/fr/about` | 152.7 KB | 0.0% | 86.5% |
-| `/fr/blog` | 152.8 KB | 0.0% | 87.5% |
-| `/fr/careers` | 153.0 KB | 0.0% | 87.5% |
-| `/fr/contact` | 152.7 KB | 0.0% | 98.1% |
-| `/fr/faq` | 152.7 KB | 0.0% | 91.3% |
-| `/fr/pricing` | 152.9 KB | 0.0% | 90.5% |
-| `/fr/products` | 152.7 KB | 0.0% | 90.4% |
-| `/fr/settings` | 153.1 KB | 0.0% | 93.3% |
-| `/fr/team` | 152.7 KB | 0.0% | 89.4% |
+| `/fr/` | 156.7 KB | 0.0% | 84.6% |
+| `/fr/about` | 156.1 KB | 0.0% | 86.5% |
+| `/fr/blog` | 156.3 KB | 0.0% | 87.5% |
+| `/fr/careers` | 156.4 KB | 0.0% | 87.5% |
+| `/fr/contact` | 156.2 KB | 0.0% | 98.1% |
+| `/fr/faq` | 156.2 KB | 0.0% | 91.3% |
+| `/fr/pricing` | 156.4 KB | 0.0% | 90.5% |
+| `/fr/products` | 156.2 KB | 0.0% | 90.4% |
+| `/fr/settings` | 156.6 KB | 0.0% | 93.3% |
+| `/fr/team` | 156.2 KB | 0.0% | 89.4% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-next-international-app/bundle/rollup-visualizer.html)
 
@@ -2094,31 +2094,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 212.0 KB | 54.4% | 81.4% |
-| `/en/about` | 211.4 KB | 54.4% | 88.4% |
-| `/en/blog` | 211.5 KB | 54.4% | 84.9% |
-| `/en/careers` | 211.7 KB | 54.4% | 88.4% |
-| `/en/contact` | 211.5 KB | 54.4% | 98.8% |
-| `/en/faq` | 211.4 KB | 54.4% | 88.4% |
-| `/en/pricing` | 211.6 KB | 54.1% | 95.4% |
-| `/en/products` | 211.4 KB | 54.4% | 90.7% |
-| `/en/settings` | 211.8 KB | 54.4% | 94.2% |
-| `/en/team` | 211.4 KB | 54.4% | 88.4% |
+| `/en/` | 216.3 KB | 54.4% | 81.4% |
+| `/en/about` | 215.7 KB | 54.4% | 88.4% |
+| `/en/blog` | 215.8 KB | 54.4% | 84.9% |
+| `/en/careers` | 216.0 KB | 54.4% | 88.4% |
+| `/en/contact` | 215.8 KB | 54.4% | 98.8% |
+| `/en/faq` | 215.7 KB | 54.4% | 88.4% |
+| `/en/pricing` | 215.9 KB | 54.1% | 95.4% |
+| `/en/products` | 215.8 KB | 54.4% | 90.7% |
+| `/en/settings` | 216.1 KB | 54.4% | 94.2% |
+| `/en/team` | 215.7 KB | 54.4% | 88.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 212.0 KB | 45.6% | 84.5% |
-| `/fr/about` | 211.4 KB | 45.6% | 86.4% |
-| `/fr/blog` | 211.5 KB | 45.6% | 87.4% |
-| `/fr/careers` | 211.7 KB | 45.6% | 87.4% |
-| `/fr/contact` | 211.5 KB | 45.6% | 98.1% |
-| `/fr/faq` | 211.4 KB | 45.6% | 91.3% |
-| `/fr/pricing` | 211.6 KB | 45.4% | 91.3% |
-| `/fr/products` | 211.4 KB | 45.6% | 90.3% |
-| `/fr/settings` | 211.8 KB | 45.6% | 93.2% |
-| `/fr/team` | 211.4 KB | 45.6% | 89.3% |
+| `/fr/` | 216.3 KB | 45.6% | 84.5% |
+| `/fr/about` | 215.7 KB | 45.6% | 86.4% |
+| `/fr/blog` | 215.8 KB | 45.6% | 87.4% |
+| `/fr/careers` | 216.0 KB | 45.6% | 87.4% |
+| `/fr/contact` | 215.8 KB | 45.6% | 98.1% |
+| `/fr/faq` | 215.7 KB | 45.6% | 91.3% |
+| `/fr/pricing` | 215.9 KB | 45.4% | 91.3% |
+| `/fr/products` | 215.8 KB | 45.6% | 90.3% |
+| `/fr/settings` | 216.1 KB | 45.6% | 93.2% |
+| `/fr/team` | 215.7 KB | 45.6% | 89.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-static-next-international-app/bundle/rollup-visualizer.html)
 
@@ -2151,31 +2151,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 152.4 KB | 0.0% | 81.4% |
-| `/en/about` | 151.8 KB | 0.0% | 88.4% |
-| `/en/blog` | 151.9 KB | 0.0% | 84.9% |
-| `/en/careers` | 152.0 KB | 0.0% | 88.4% |
-| `/en/contact` | 151.8 KB | 0.0% | 98.8% |
-| `/en/faq` | 151.8 KB | 0.0% | 88.4% |
-| `/en/pricing` | 152.0 KB | 0.0% | 95.4% |
-| `/en/products` | 151.8 KB | 0.0% | 90.7% |
-| `/en/settings` | 152.2 KB | 0.0% | 94.2% |
-| `/en/team` | 151.8 KB | 0.0% | 88.4% |
+| `/en/` | 155.7 KB | 0.0% | 81.4% |
+| `/en/about` | 155.1 KB | 0.0% | 88.4% |
+| `/en/blog` | 155.2 KB | 0.0% | 84.9% |
+| `/en/careers` | 155.4 KB | 0.0% | 88.4% |
+| `/en/contact` | 155.2 KB | 0.0% | 98.8% |
+| `/en/faq` | 155.1 KB | 0.0% | 88.4% |
+| `/en/pricing` | 155.3 KB | 0.0% | 95.4% |
+| `/en/products` | 155.2 KB | 0.0% | 90.7% |
+| `/en/settings` | 155.5 KB | 0.0% | 94.2% |
+| `/en/team` | 155.1 KB | 0.0% | 88.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 153.5 KB | 0.0% | 84.5% |
-| `/fr/about` | 152.9 KB | 0.0% | 86.4% |
-| `/fr/blog` | 153.0 KB | 0.0% | 87.4% |
-| `/fr/careers` | 153.2 KB | 0.0% | 87.4% |
-| `/fr/contact` | 153.0 KB | 0.0% | 98.1% |
-| `/fr/faq` | 152.9 KB | 0.0% | 91.3% |
-| `/fr/pricing` | 153.1 KB | 0.0% | 91.3% |
-| `/fr/products` | 153.0 KB | 0.0% | 90.3% |
-| `/fr/settings` | 153.3 KB | 0.0% | 93.2% |
-| `/fr/team` | 152.9 KB | 0.0% | 89.3% |
+| `/fr/` | 157.0 KB | 0.0% | 84.5% |
+| `/fr/about` | 156.4 KB | 0.0% | 86.4% |
+| `/fr/blog` | 156.5 KB | 0.0% | 87.4% |
+| `/fr/careers` | 156.6 KB | 0.0% | 87.4% |
+| `/fr/contact` | 156.4 KB | 0.0% | 98.1% |
+| `/fr/faq` | 156.4 KB | 0.0% | 91.3% |
+| `/fr/pricing` | 156.6 KB | 0.0% | 91.3% |
+| `/fr/products` | 156.4 KB | 0.0% | 90.3% |
+| `/fr/settings` | 156.8 KB | 0.0% | 93.2% |
+| `/fr/team` | 156.4 KB | 0.0% | 89.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-dynamic-next-international-app/bundle/rollup-visualizer.html)
 
@@ -2207,14 +2207,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 4.14.2 | 13.3 KB | 52.4 KB |
+| 4.16.3 | 13.2 KB | 51.5 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 153.6 KB | 0.0% | 89.9% | 20.5 KB | 16.0 ms | 4.0 ms | 16.5 ms | 14.7 ms |
-| Dynamic | ✅ | 153.6 KB | 0.0% | 89.9% | 20.5 KB | 15.6 ms | 4.0 ms | 16.5 ms | 14.8 ms |
-| Scoped Static | ✅ | 153.6 KB | 0.0% | 0.0% | 79.5 KB | 17.9 ms | 4.1 ms | 17.5 ms | 17.4 ms |
-| Scoped Dynamic | ✅ | 153.6 KB | 0.0% | 0.0% | 21.6 KB | 17.8 ms | 4.1 ms | 17.1 ms | 16.8 ms |
+| Static | ✅ | 156.7 KB | 0.0% | 89.9% | 20.5 KB | 16.0 ms | 4.0 ms | 16.5 ms | 14.7 ms |
+| Dynamic | ✅ | 156.7 KB | 0.0% | 89.9% | 20.5 KB | 15.6 ms | 4.0 ms | 16.5 ms | 14.8 ms |
+| Scoped Static | ✅ | 156.7 KB | 0.0% | 0.0% | 79.5 KB | 17.9 ms | 4.1 ms | 17.5 ms | 17.4 ms |
+| Scoped Dynamic | ✅ | 156.7 KB | 0.0% | 0.0% | 21.6 KB | 17.8 ms | 4.1 ms | 17.1 ms | 16.8 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -2223,31 +2223,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 154.1 KB | 0.0% | 82.4% |
-| `/en/about` | 153.4 KB | 0.0% | 88.2% |
-| `/en/blog` | 153.5 KB | 0.0% | 84.7% |
-| `/en/careers` | 153.7 KB | 0.0% | 87.1% |
-| `/en/contact` | 153.5 KB | 0.0% | 98.8% |
-| `/en/faq` | 153.4 KB | 0.0% | 88.2% |
-| `/en/pricing` | 153.6 KB | 0.0% | 95.3% |
-| `/en/products` | 153.5 KB | 0.0% | 90.6% |
-| `/en/settings` | 153.8 KB | 0.0% | 94.1% |
-| `/en/team` | 153.5 KB | 0.0% | 89.4% |
+| `/en/` | 157.2 KB | 0.0% | 82.4% |
+| `/en/about` | 156.5 KB | 0.0% | 88.2% |
+| `/en/blog` | 156.6 KB | 0.0% | 84.7% |
+| `/en/careers` | 156.8 KB | 0.0% | 87.1% |
+| `/en/contact` | 156.6 KB | 0.0% | 98.8% |
+| `/en/faq` | 156.5 KB | 0.0% | 88.2% |
+| `/en/pricing` | 156.7 KB | 0.0% | 95.3% |
+| `/en/products` | 156.6 KB | 0.0% | 90.6% |
+| `/en/settings` | 156.9 KB | 0.0% | 94.1% |
+| `/en/team` | 156.6 KB | 0.0% | 89.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 154.1 KB | 0.0% | 84.5% |
-| `/fr/about` | 153.4 KB | 0.0% | 86.4% |
-| `/fr/blog` | 153.5 KB | 0.0% | 87.4% |
-| `/fr/careers` | 153.7 KB | 0.0% | 87.4% |
-| `/fr/contact` | 153.5 KB | 0.0% | 98.1% |
-| `/fr/faq` | 153.4 KB | 0.0% | 91.3% |
-| `/fr/pricing` | 153.6 KB | 0.0% | 90.4% |
-| `/fr/products` | 153.5 KB | 0.0% | 90.3% |
-| `/fr/settings` | 153.8 KB | 0.0% | 93.2% |
-| `/fr/team` | 153.5 KB | 0.0% | 90.3% |
+| `/fr/` | 157.2 KB | 0.0% | 84.5% |
+| `/fr/about` | 156.5 KB | 0.0% | 86.4% |
+| `/fr/blog` | 156.6 KB | 0.0% | 87.4% |
+| `/fr/careers` | 156.8 KB | 0.0% | 87.4% |
+| `/fr/contact` | 156.6 KB | 0.0% | 98.1% |
+| `/fr/faq` | 156.5 KB | 0.0% | 91.3% |
+| `/fr/pricing` | 156.7 KB | 0.0% | 90.4% |
+| `/fr/products` | 156.6 KB | 0.0% | 90.3% |
+| `/fr/settings` | 156.9 KB | 0.0% | 93.2% |
+| `/fr/team` | 156.6 KB | 0.0% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-next-intl-app/bundle/rollup-visualizer.html)
 
@@ -2280,31 +2280,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 154.1 KB | 0.0% | 82.4% |
-| `/en/about` | 153.4 KB | 0.0% | 88.2% |
-| `/en/blog` | 153.5 KB | 0.0% | 84.7% |
-| `/en/careers` | 153.7 KB | 0.0% | 87.1% |
-| `/en/contact` | 153.5 KB | 0.0% | 98.8% |
-| `/en/faq` | 153.4 KB | 0.0% | 88.2% |
-| `/en/pricing` | 153.6 KB | 0.0% | 95.3% |
-| `/en/products` | 153.5 KB | 0.0% | 90.6% |
-| `/en/settings` | 153.8 KB | 0.0% | 94.1% |
-| `/en/team` | 153.5 KB | 0.0% | 89.4% |
+| `/en/` | 157.2 KB | 0.0% | 82.4% |
+| `/en/about` | 156.5 KB | 0.0% | 88.2% |
+| `/en/blog` | 156.6 KB | 0.0% | 84.7% |
+| `/en/careers` | 156.8 KB | 0.0% | 87.1% |
+| `/en/contact` | 156.6 KB | 0.0% | 98.8% |
+| `/en/faq` | 156.5 KB | 0.0% | 88.2% |
+| `/en/pricing` | 156.7 KB | 0.0% | 95.3% |
+| `/en/products` | 156.5 KB | 0.0% | 90.6% |
+| `/en/settings` | 156.9 KB | 0.0% | 94.1% |
+| `/en/team` | 156.6 KB | 0.0% | 89.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 154.1 KB | 0.0% | 84.5% |
-| `/fr/about` | 153.4 KB | 0.0% | 86.4% |
-| `/fr/blog` | 153.5 KB | 0.0% | 87.4% |
-| `/fr/careers` | 153.7 KB | 0.0% | 87.4% |
-| `/fr/contact` | 153.5 KB | 0.0% | 98.1% |
-| `/fr/faq` | 153.4 KB | 0.0% | 91.3% |
-| `/fr/pricing` | 153.6 KB | 0.0% | 90.4% |
-| `/fr/products` | 153.5 KB | 0.0% | 90.3% |
-| `/fr/settings` | 153.8 KB | 0.0% | 93.2% |
-| `/fr/team` | 153.5 KB | 0.0% | 90.3% |
+| `/fr/` | 157.2 KB | 0.0% | 84.5% |
+| `/fr/about` | 156.5 KB | 0.0% | 86.4% |
+| `/fr/blog` | 156.6 KB | 0.0% | 87.4% |
+| `/fr/careers` | 156.8 KB | 0.0% | 87.4% |
+| `/fr/contact` | 156.6 KB | 0.0% | 98.1% |
+| `/fr/faq` | 156.5 KB | 0.0% | 91.3% |
+| `/fr/pricing` | 156.7 KB | 0.0% | 90.4% |
+| `/fr/products` | 156.5 KB | 0.0% | 90.3% |
+| `/fr/settings` | 156.9 KB | 0.0% | 93.2% |
+| `/fr/team` | 156.6 KB | 0.0% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-next-intl-app/bundle/rollup-visualizer.html)
 
@@ -2337,31 +2337,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 154.1 KB | 0.0% | 0.0% |
-| `/en/about` | 153.4 KB | 0.0% | 0.0% |
-| `/en/blog` | 153.5 KB | 0.0% | 0.0% |
-| `/en/careers` | 153.7 KB | 0.0% | 0.0% |
-| `/en/contact` | 153.5 KB | 0.0% | 0.0% |
-| `/en/faq` | 153.4 KB | 0.0% | 0.0% |
-| `/en/pricing` | 153.6 KB | 0.0% | 0.0% |
-| `/en/products` | 153.5 KB | 0.0% | 0.0% |
-| `/en/settings` | 153.8 KB | 0.0% | 0.0% |
-| `/en/team` | 153.5 KB | 0.0% | 0.0% |
+| `/en/` | 157.2 KB | 0.0% | 0.0% |
+| `/en/about` | 156.5 KB | 0.0% | 0.0% |
+| `/en/blog` | 156.6 KB | 0.0% | 0.0% |
+| `/en/careers` | 156.8 KB | 0.0% | 0.0% |
+| `/en/contact` | 156.6 KB | 0.0% | 0.0% |
+| `/en/faq` | 156.5 KB | 0.0% | 0.0% |
+| `/en/pricing` | 156.7 KB | 0.0% | 0.0% |
+| `/en/products` | 156.5 KB | 0.0% | 0.0% |
+| `/en/settings` | 156.9 KB | 0.0% | 0.0% |
+| `/en/team` | 156.6 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 154.1 KB | 0.0% | 0.0% |
-| `/fr/about` | 153.4 KB | 0.0% | 0.0% |
-| `/fr/blog` | 153.5 KB | 0.0% | 0.0% |
-| `/fr/careers` | 153.7 KB | 0.0% | 0.0% |
-| `/fr/contact` | 153.5 KB | 0.0% | 0.0% |
-| `/fr/faq` | 153.4 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 153.6 KB | 0.0% | 0.0% |
-| `/fr/products` | 153.5 KB | 0.0% | 0.0% |
-| `/fr/settings` | 153.8 KB | 0.0% | 0.0% |
-| `/fr/team` | 153.5 KB | 0.0% | 0.0% |
+| `/fr/` | 157.2 KB | 0.0% | 0.0% |
+| `/fr/about` | 156.5 KB | 0.0% | 0.0% |
+| `/fr/blog` | 156.6 KB | 0.0% | 0.0% |
+| `/fr/careers` | 156.8 KB | 0.0% | 0.0% |
+| `/fr/contact` | 156.6 KB | 0.0% | 0.0% |
+| `/fr/faq` | 156.5 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 156.7 KB | 0.0% | 0.0% |
+| `/fr/products` | 156.5 KB | 0.0% | 0.0% |
+| `/fr/settings` | 156.9 KB | 0.0% | 0.0% |
+| `/fr/team` | 156.6 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-static-next-intl-app/bundle/rollup-visualizer.html)
 
@@ -2394,31 +2394,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 154.1 KB | 0.0% | 0.0% |
-| `/en/about` | 153.4 KB | 0.0% | 0.0% |
-| `/en/blog` | 153.5 KB | 0.0% | 0.0% |
-| `/en/careers` | 153.7 KB | 0.0% | 0.0% |
-| `/en/contact` | 153.5 KB | 0.0% | 0.0% |
-| `/en/faq` | 153.4 KB | 0.0% | 0.0% |
-| `/en/pricing` | 153.6 KB | 0.0% | 0.0% |
-| `/en/products` | 153.5 KB | 0.0% | 0.0% |
-| `/en/settings` | 153.8 KB | 0.0% | 0.0% |
-| `/en/team` | 153.5 KB | 0.0% | 0.0% |
+| `/en/` | 157.2 KB | 0.0% | 0.0% |
+| `/en/about` | 156.5 KB | 0.0% | 0.0% |
+| `/en/blog` | 156.6 KB | 0.0% | 0.0% |
+| `/en/careers` | 156.8 KB | 0.0% | 0.0% |
+| `/en/contact` | 156.6 KB | 0.0% | 0.0% |
+| `/en/faq` | 156.5 KB | 0.0% | 0.0% |
+| `/en/pricing` | 156.7 KB | 0.0% | 0.0% |
+| `/en/products` | 156.5 KB | 0.0% | 0.0% |
+| `/en/settings` | 156.9 KB | 0.0% | 0.0% |
+| `/en/team` | 156.6 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 154.1 KB | 0.0% | 0.0% |
-| `/fr/about` | 153.4 KB | 0.0% | 0.0% |
-| `/fr/blog` | 153.5 KB | 0.0% | 0.0% |
-| `/fr/careers` | 153.7 KB | 0.0% | 0.0% |
-| `/fr/contact` | 153.5 KB | 0.0% | 0.0% |
-| `/fr/faq` | 153.4 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 153.6 KB | 0.0% | 0.0% |
-| `/fr/products` | 153.5 KB | 0.0% | 0.0% |
-| `/fr/settings` | 153.8 KB | 0.0% | 0.0% |
-| `/fr/team` | 153.5 KB | 0.0% | 0.0% |
+| `/fr/` | 157.2 KB | 0.0% | 0.0% |
+| `/fr/about` | 156.5 KB | 0.0% | 0.0% |
+| `/fr/blog` | 156.6 KB | 0.0% | 0.0% |
+| `/fr/careers` | 156.8 KB | 0.0% | 0.0% |
+| `/fr/contact` | 156.6 KB | 0.0% | 0.0% |
+| `/fr/faq` | 156.5 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 156.7 KB | 0.0% | 0.0% |
+| `/fr/products` | 156.5 KB | 0.0% | 0.0% |
+| `/fr/settings` | 156.9 KB | 0.0% | 0.0% |
+| `/fr/team` | 156.6 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-dynamic-next-intl-app/bundle/rollup-visualizer.html)
 
@@ -2450,14 +2450,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 9.8.3 | 5.1 KB | 15.0 KB |
+| 9.10.0 | 5.2 KB | 15.2 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 141.4 KB | 0.0% | 0.0% | 7.3 KB | 11.1 ms | 4.2 ms | 12.7 ms (×1.09) | 6.1 ms |
-| Dynamic | ✅ | 141.4 KB | 0.0% | 0.0% | 5.8 KB | 13.9 ms | 4.6 ms | 13.1 ms (×1.13) | 6.4 ms |
-| Scoped Static | ↳ Static | 141.4 KB | 0.0% | 0.0% | 7.3 KB | 11.1 ms | 4.2 ms | 12.7 ms (×1.09) | 6.1 ms |
-| Scoped Dynamic | ↳ Dynamic | 141.4 KB | 0.0% | 0.0% | 5.8 KB | 13.9 ms | 4.6 ms | 13.1 ms (×1.13) | 6.4 ms |
+| Static | ✅ | 145.2 KB | 0.0% | 0.0% | 7.4 KB | 11.1 ms | 4.2 ms | 12.7 ms (×1.09) | 6.1 ms |
+| Dynamic | ✅ | 145.2 KB | 0.0% | 0.0% | 6.4 KB | 13.9 ms | 4.6 ms | 13.1 ms (×1.13) | 6.4 ms |
+| Scoped Static | ↳ Static | 145.2 KB | 0.0% | 0.0% | 7.4 KB | 11.1 ms | 4.2 ms | 12.7 ms (×1.09) | 6.1 ms |
+| Scoped Dynamic | ↳ Dynamic | 145.2 KB | 0.0% | 0.0% | 6.4 KB | 13.9 ms | 4.6 ms | 13.1 ms (×1.13) | 6.4 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -2466,31 +2466,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 141.4 KB | 0.0% | 0.0% |
-| `/en/about` | 141.4 KB | 0.0% | 0.0% |
-| `/en/blog` | 141.4 KB | 0.0% | 0.0% |
-| `/en/careers` | 141.4 KB | 0.0% | 0.0% |
-| `/en/contact` | 141.4 KB | 0.0% | 0.0% |
-| `/en/faq` | 141.4 KB | 0.0% | 0.0% |
-| `/en/pricing` | 141.4 KB | 0.0% | 0.0% |
-| `/en/products` | 141.4 KB | 0.0% | 0.0% |
-| `/en/settings` | 141.4 KB | 0.0% | 0.0% |
-| `/en/team` | 141.4 KB | 0.0% | 0.0% |
+| `/en/` | 145.2 KB | 0.0% | 0.0% |
+| `/en/about` | 145.2 KB | 0.0% | 0.0% |
+| `/en/blog` | 145.2 KB | 0.0% | 0.0% |
+| `/en/careers` | 145.2 KB | 0.0% | 0.0% |
+| `/en/contact` | 145.2 KB | 0.0% | 0.0% |
+| `/en/faq` | 145.2 KB | 0.0% | 0.0% |
+| `/en/pricing` | 145.2 KB | 0.0% | 0.0% |
+| `/en/products` | 145.2 KB | 0.0% | 0.0% |
+| `/en/settings` | 145.2 KB | 0.0% | 0.0% |
+| `/en/team` | 145.2 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/about` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/blog` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/careers` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/contact` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/faq` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/products` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/settings` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/team` | 141.4 KB | 0.0% | 0.0% |
+| `/fr/` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/about` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/blog` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/careers` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/contact` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/faq` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/products` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/settings` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/team` | 145.2 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-next-intlayer-app/bundle/rollup-visualizer.html)
 
@@ -2523,31 +2523,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 141.4 KB | 0.0% | 0.0% |
-| `/en/about` | 141.4 KB | 0.0% | 0.0% |
-| `/en/blog` | 141.4 KB | 0.0% | 0.0% |
-| `/en/careers` | 141.4 KB | 0.0% | 0.0% |
-| `/en/contact` | 141.4 KB | 0.0% | 0.0% |
-| `/en/faq` | 141.4 KB | 0.0% | 0.0% |
-| `/en/pricing` | 141.4 KB | 0.0% | 0.0% |
-| `/en/products` | 141.4 KB | 0.0% | 0.0% |
-| `/en/settings` | 141.4 KB | 0.0% | 0.0% |
-| `/en/team` | 141.4 KB | 0.0% | 0.0% |
+| `/en/` | 145.2 KB | 0.0% | 0.0% |
+| `/en/about` | 145.2 KB | 0.0% | 0.0% |
+| `/en/blog` | 145.2 KB | 0.0% | 0.0% |
+| `/en/careers` | 145.2 KB | 0.0% | 0.0% |
+| `/en/contact` | 145.2 KB | 0.0% | 0.0% |
+| `/en/faq` | 145.2 KB | 0.0% | 0.0% |
+| `/en/pricing` | 145.2 KB | 0.0% | 0.0% |
+| `/en/products` | 145.2 KB | 0.0% | 0.0% |
+| `/en/settings` | 145.2 KB | 0.0% | 0.0% |
+| `/en/team` | 145.2 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/about` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/blog` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/careers` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/contact` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/faq` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/products` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/settings` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/team` | 141.4 KB | 0.0% | 0.0% |
+| `/fr/` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/about` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/blog` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/careers` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/contact` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/faq` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/products` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/settings` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/team` | 145.2 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-next-intlayer-app/bundle/rollup-visualizer.html)
 
@@ -2580,31 +2580,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 141.4 KB | 0.0% | 0.0% |
-| `/en/about` | 141.4 KB | 0.0% | 0.0% |
-| `/en/blog` | 141.4 KB | 0.0% | 0.0% |
-| `/en/careers` | 141.4 KB | 0.0% | 0.0% |
-| `/en/contact` | 141.4 KB | 0.0% | 0.0% |
-| `/en/faq` | 141.4 KB | 0.0% | 0.0% |
-| `/en/pricing` | 141.4 KB | 0.0% | 0.0% |
-| `/en/products` | 141.4 KB | 0.0% | 0.0% |
-| `/en/settings` | 141.4 KB | 0.0% | 0.0% |
-| `/en/team` | 141.4 KB | 0.0% | 0.0% |
+| `/en/` | 145.2 KB | 0.0% | 0.0% |
+| `/en/about` | 145.2 KB | 0.0% | 0.0% |
+| `/en/blog` | 145.2 KB | 0.0% | 0.0% |
+| `/en/careers` | 145.2 KB | 0.0% | 0.0% |
+| `/en/contact` | 145.2 KB | 0.0% | 0.0% |
+| `/en/faq` | 145.2 KB | 0.0% | 0.0% |
+| `/en/pricing` | 145.2 KB | 0.0% | 0.0% |
+| `/en/products` | 145.2 KB | 0.0% | 0.0% |
+| `/en/settings` | 145.2 KB | 0.0% | 0.0% |
+| `/en/team` | 145.2 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/about` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/blog` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/careers` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/contact` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/faq` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/products` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/settings` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/team` | 141.4 KB | 0.0% | 0.0% |
+| `/fr/` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/about` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/blog` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/careers` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/contact` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/faq` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/products` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/settings` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/team` | 145.2 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-next-intlayer-app/bundle/rollup-visualizer.html)
 
@@ -2637,31 +2637,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 141.4 KB | 0.0% | 0.0% |
-| `/en/about` | 141.4 KB | 0.0% | 0.0% |
-| `/en/blog` | 141.4 KB | 0.0% | 0.0% |
-| `/en/careers` | 141.4 KB | 0.0% | 0.0% |
-| `/en/contact` | 141.4 KB | 0.0% | 0.0% |
-| `/en/faq` | 141.4 KB | 0.0% | 0.0% |
-| `/en/pricing` | 141.4 KB | 0.0% | 0.0% |
-| `/en/products` | 141.4 KB | 0.0% | 0.0% |
-| `/en/settings` | 141.4 KB | 0.0% | 0.0% |
-| `/en/team` | 141.4 KB | 0.0% | 0.0% |
+| `/en/` | 145.2 KB | 0.0% | 0.0% |
+| `/en/about` | 145.2 KB | 0.0% | 0.0% |
+| `/en/blog` | 145.2 KB | 0.0% | 0.0% |
+| `/en/careers` | 145.2 KB | 0.0% | 0.0% |
+| `/en/contact` | 145.2 KB | 0.0% | 0.0% |
+| `/en/faq` | 145.2 KB | 0.0% | 0.0% |
+| `/en/pricing` | 145.2 KB | 0.0% | 0.0% |
+| `/en/products` | 145.2 KB | 0.0% | 0.0% |
+| `/en/settings` | 145.2 KB | 0.0% | 0.0% |
+| `/en/team` | 145.2 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/about` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/blog` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/careers` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/contact` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/faq` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/pricing` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/products` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/settings` | 141.4 KB | 0.0% | 0.0% |
-| `/fr/team` | 141.4 KB | 0.0% | 0.0% |
+| `/fr/` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/about` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/blog` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/careers` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/contact` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/faq` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/pricing` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/products` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/settings` | 145.2 KB | 0.0% | 0.0% |
+| `/fr/team` | 145.2 KB | 0.0% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-next-intlayer-app/bundle/rollup-visualizer.html)
 
@@ -2693,14 +2693,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 3.2.0 | 3.2 KB | 9.2 KB |
+| 3.2.0 | 3.2 KB | 9.1 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 143.1 KB | 0.0% | 89.8% | 69.1 KB | 17.4 ms | 4.4 ms | 17.8 ms | 15.5 ms |
-| Dynamic | ✅ | 143.2 KB | 0.0% | 89.8% | 11.2 KB | 16.2 ms | 4.2 ms | 19.0 ms | 15.5 ms |
-| Scoped Static | ✅ | 143.1 KB | 0.0% | 89.8% | 68.7 KB | 18.4 ms | 4.5 ms | 17.6 ms | 15.2 ms |
-| Scoped Dynamic | ✅ | 143.1 KB | 0.0% | 58.7% | 12.3 KB | 18.1 ms | 4.5 ms | 18.9 ms | 17.1 ms |
+| Static | ✅ | 146.4 KB | 0.0% | 89.8% | 69.1 KB | 17.4 ms | 4.4 ms | 17.8 ms | 15.5 ms |
+| Dynamic | ✅ | 146.4 KB | 0.0% | 89.8% | 11.2 KB | 16.2 ms | 4.2 ms | 19.0 ms | 15.5 ms |
+| Scoped Static | ✅ | 146.4 KB | 0.0% | 89.8% | 68.7 KB | 18.4 ms | 4.5 ms | 17.6 ms | 15.2 ms |
+| Scoped Dynamic | ✅ | 146.4 KB | 0.0% | 58.7% | 12.3 KB | 18.1 ms | 4.5 ms | 18.9 ms | 17.1 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -2709,31 +2709,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 143.7 KB | 0.0% | 82.4% |
-| `/en/about` | 142.9 KB | 0.0% | 88.2% |
-| `/en/blog` | 143.1 KB | 0.0% | 84.7% |
-| `/en/careers` | 143.2 KB | 0.0% | 87.1% |
-| `/en/contact` | 143.0 KB | 0.0% | 97.7% |
-| `/en/faq` | 143.0 KB | 0.0% | 88.2% |
-| `/en/pricing` | 143.2 KB | 0.0% | 95.3% |
-| `/en/products` | 143.0 KB | 0.0% | 90.6% |
-| `/en/settings` | 143.4 KB | 0.0% | 94.2% |
-| `/en/team` | 143.0 KB | 0.0% | 89.4% |
+| `/en/` | 146.9 KB | 0.0% | 82.4% |
+| `/en/about` | 146.2 KB | 0.0% | 88.2% |
+| `/en/blog` | 146.3 KB | 0.0% | 84.7% |
+| `/en/careers` | 146.5 KB | 0.0% | 87.1% |
+| `/en/contact` | 146.3 KB | 0.0% | 97.7% |
+| `/en/faq` | 146.2 KB | 0.0% | 88.2% |
+| `/en/pricing` | 146.4 KB | 0.0% | 95.3% |
+| `/en/products` | 146.2 KB | 0.0% | 90.6% |
+| `/en/settings` | 146.6 KB | 0.0% | 94.2% |
+| `/en/team` | 146.3 KB | 0.0% | 89.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 143.7 KB | 0.0% | 84.2% |
-| `/fr/about` | 142.9 KB | 0.0% | 86.1% |
-| `/fr/blog` | 143.1 KB | 0.0% | 87.1% |
-| `/fr/careers` | 143.2 KB | 0.0% | 87.1% |
-| `/fr/contact` | 143.0 KB | 0.0% | 98.0% |
-| `/fr/faq` | 143.0 KB | 0.0% | 91.1% |
-| `/fr/pricing` | 143.2 KB | 0.0% | 91.1% |
-| `/fr/products` | 143.0 KB | 0.0% | 90.1% |
-| `/fr/settings` | 143.4 KB | 0.0% | 93.1% |
-| `/fr/team` | 143.0 KB | 0.0% | 90.1% |
+| `/fr/` | 146.9 KB | 0.0% | 84.2% |
+| `/fr/about` | 146.2 KB | 0.0% | 86.1% |
+| `/fr/blog` | 146.3 KB | 0.0% | 87.1% |
+| `/fr/careers` | 146.5 KB | 0.0% | 87.1% |
+| `/fr/contact` | 146.3 KB | 0.0% | 98.0% |
+| `/fr/faq` | 146.2 KB | 0.0% | 91.1% |
+| `/fr/pricing` | 146.4 KB | 0.0% | 91.1% |
+| `/fr/products` | 146.2 KB | 0.0% | 90.1% |
+| `/fr/settings` | 146.6 KB | 0.0% | 93.1% |
+| `/fr/team` | 146.3 KB | 0.0% | 90.1% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-next-translate-app/bundle/rollup-visualizer.html)
 
@@ -2766,31 +2766,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 143.7 KB | 0.0% | 82.4% |
-| `/en/about` | 142.9 KB | 0.0% | 88.2% |
-| `/en/blog` | 143.1 KB | 0.0% | 84.7% |
-| `/en/careers` | 143.2 KB | 0.0% | 87.1% |
-| `/en/contact` | 143.0 KB | 0.0% | 97.7% |
-| `/en/faq` | 143.0 KB | 0.0% | 88.2% |
-| `/en/pricing` | 143.2 KB | 0.0% | 95.3% |
-| `/en/products` | 143.0 KB | 0.0% | 90.6% |
-| `/en/settings` | 143.4 KB | 0.0% | 94.2% |
-| `/en/team` | 143.0 KB | 0.0% | 89.4% |
+| `/en/` | 146.9 KB | 0.0% | 82.4% |
+| `/en/about` | 146.2 KB | 0.0% | 88.2% |
+| `/en/blog` | 146.3 KB | 0.0% | 84.7% |
+| `/en/careers` | 146.5 KB | 0.0% | 87.1% |
+| `/en/contact` | 146.3 KB | 0.0% | 97.7% |
+| `/en/faq` | 146.2 KB | 0.0% | 88.2% |
+| `/en/pricing` | 146.4 KB | 0.0% | 95.3% |
+| `/en/products` | 146.2 KB | 0.0% | 90.6% |
+| `/en/settings` | 146.6 KB | 0.0% | 94.2% |
+| `/en/team` | 146.3 KB | 0.0% | 89.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 143.7 KB | 0.0% | 84.2% |
-| `/fr/about` | 142.9 KB | 0.0% | 86.1% |
-| `/fr/blog` | 143.1 KB | 0.0% | 87.1% |
-| `/fr/careers` | 143.2 KB | 0.0% | 87.1% |
-| `/fr/contact` | 143.0 KB | 0.0% | 98.0% |
-| `/fr/faq` | 143.0 KB | 0.0% | 91.1% |
-| `/fr/pricing` | 143.2 KB | 0.0% | 91.1% |
-| `/fr/products` | 143.0 KB | 0.0% | 90.1% |
-| `/fr/settings` | 143.4 KB | 0.0% | 93.1% |
-| `/fr/team` | 143.0 KB | 0.0% | 90.1% |
+| `/fr/` | 146.9 KB | 0.0% | 84.2% |
+| `/fr/about` | 146.2 KB | 0.0% | 86.1% |
+| `/fr/blog` | 146.3 KB | 0.0% | 87.1% |
+| `/fr/careers` | 146.5 KB | 0.0% | 87.1% |
+| `/fr/contact` | 146.3 KB | 0.0% | 98.0% |
+| `/fr/faq` | 146.2 KB | 0.0% | 91.1% |
+| `/fr/pricing` | 146.4 KB | 0.0% | 91.1% |
+| `/fr/products` | 146.2 KB | 0.0% | 90.1% |
+| `/fr/settings` | 146.6 KB | 0.0% | 93.1% |
+| `/fr/team` | 146.3 KB | 0.0% | 90.1% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-next-translate-app/bundle/rollup-visualizer.html)
 
@@ -2823,31 +2823,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 143.7 KB | 0.0% | 82.4% |
-| `/en/about` | 142.9 KB | 0.0% | 88.2% |
-| `/en/blog` | 143.1 KB | 0.0% | 84.7% |
-| `/en/careers` | 143.2 KB | 0.0% | 87.1% |
-| `/en/contact` | 143.0 KB | 0.0% | 97.7% |
-| `/en/faq` | 143.0 KB | 0.0% | 88.2% |
-| `/en/pricing` | 143.2 KB | 0.0% | 95.3% |
-| `/en/products` | 143.0 KB | 0.0% | 90.6% |
-| `/en/settings` | 143.4 KB | 0.0% | 94.2% |
-| `/en/team` | 143.0 KB | 0.0% | 89.4% |
+| `/en/` | 146.9 KB | 0.0% | 82.4% |
+| `/en/about` | 146.2 KB | 0.0% | 88.2% |
+| `/en/blog` | 146.3 KB | 0.0% | 84.7% |
+| `/en/careers` | 146.5 KB | 0.0% | 87.1% |
+| `/en/contact` | 146.3 KB | 0.0% | 97.7% |
+| `/en/faq` | 146.2 KB | 0.0% | 88.2% |
+| `/en/pricing` | 146.4 KB | 0.0% | 95.3% |
+| `/en/products` | 146.2 KB | 0.0% | 90.6% |
+| `/en/settings` | 146.6 KB | 0.0% | 94.2% |
+| `/en/team` | 146.3 KB | 0.0% | 89.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 143.7 KB | 0.0% | 84.2% |
-| `/fr/about` | 142.9 KB | 0.0% | 86.1% |
-| `/fr/blog` | 143.1 KB | 0.0% | 87.1% |
-| `/fr/careers` | 143.2 KB | 0.0% | 87.1% |
-| `/fr/contact` | 143.0 KB | 0.0% | 98.0% |
-| `/fr/faq` | 143.0 KB | 0.0% | 91.1% |
-| `/fr/pricing` | 143.2 KB | 0.0% | 91.1% |
-| `/fr/products` | 143.0 KB | 0.0% | 90.1% |
-| `/fr/settings` | 143.4 KB | 0.0% | 93.1% |
-| `/fr/team` | 143.0 KB | 0.0% | 90.1% |
+| `/fr/` | 146.9 KB | 0.0% | 84.2% |
+| `/fr/about` | 146.2 KB | 0.0% | 86.1% |
+| `/fr/blog` | 146.3 KB | 0.0% | 87.1% |
+| `/fr/careers` | 146.5 KB | 0.0% | 87.1% |
+| `/fr/contact` | 146.3 KB | 0.0% | 98.0% |
+| `/fr/faq` | 146.2 KB | 0.0% | 91.1% |
+| `/fr/pricing` | 146.4 KB | 0.0% | 91.1% |
+| `/fr/products` | 146.2 KB | 0.0% | 90.1% |
+| `/fr/settings` | 146.6 KB | 0.0% | 93.1% |
+| `/fr/team` | 146.3 KB | 0.0% | 90.1% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-static-next-translate-app/bundle/rollup-visualizer.html)
 
@@ -2880,31 +2880,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 143.7 KB | 0.0% | 0.0% |
-| `/en/about` | 142.9 KB | 0.0% | 60.0% |
-| `/en/blog` | 143.0 KB | 0.0% | 53.6% |
-| `/en/careers` | 143.2 KB | 0.0% | 57.7% |
-| `/en/contact` | 143.0 KB | 0.0% | 88.2% |
-| `/en/faq` | 142.9 KB | 0.0% | 60.0% |
-| `/en/pricing` | 143.1 KB | 0.0% | 78.9% |
-| `/en/products` | 143.0 KB | 0.0% | 65.2% |
-| `/en/settings` | 143.4 KB | 0.0% | 75.0% |
-| `/en/team` | 143.0 KB | 0.0% | 62.5% |
+| `/en/` | 146.9 KB | 0.0% | 0.0% |
+| `/en/about` | 146.1 KB | 0.0% | 60.0% |
+| `/en/blog` | 146.3 KB | 0.0% | 53.6% |
+| `/en/careers` | 146.5 KB | 0.0% | 57.7% |
+| `/en/contact` | 146.3 KB | 0.0% | 88.2% |
+| `/en/faq` | 146.2 KB | 0.0% | 60.0% |
+| `/en/pricing` | 146.4 KB | 0.0% | 78.9% |
+| `/en/products` | 146.2 KB | 0.0% | 65.2% |
+| `/en/settings` | 146.6 KB | 0.0% | 75.0% |
+| `/en/team` | 146.2 KB | 0.0% | 62.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 143.7 KB | 0.0% | 0.0% |
-| `/fr/about` | 142.9 KB | 0.0% | 53.3% |
-| `/fr/blog` | 143.0 KB | 0.0% | 55.2% |
-| `/fr/careers` | 143.2 KB | 0.0% | 55.2% |
-| `/fr/contact` | 143.0 KB | 0.0% | 88.9% |
-| `/fr/faq` | 142.9 KB | 0.0% | 64.0% |
-| `/fr/pricing` | 143.1 KB | 0.0% | 64.0% |
-| `/fr/products` | 143.0 KB | 0.0% | 61.5% |
-| `/fr/settings` | 143.4 KB | 0.0% | 69.6% |
-| `/fr/team` | 143.0 KB | 0.0% | 61.5% |
+| `/fr/` | 146.9 KB | 0.0% | 0.0% |
+| `/fr/about` | 146.1 KB | 0.0% | 53.3% |
+| `/fr/blog` | 146.3 KB | 0.0% | 55.2% |
+| `/fr/careers` | 146.5 KB | 0.0% | 55.2% |
+| `/fr/contact` | 146.3 KB | 0.0% | 88.9% |
+| `/fr/faq` | 146.2 KB | 0.0% | 64.0% |
+| `/fr/pricing` | 146.4 KB | 0.0% | 64.0% |
+| `/fr/products` | 146.2 KB | 0.0% | 61.5% |
+| `/fr/settings` | 146.6 KB | 0.0% | 69.6% |
+| `/fr/team` | 146.2 KB | 0.0% | 61.5% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-dynamic-next-translate-app/bundle/rollup-visualizer.html)
 
@@ -2936,14 +2936,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 2.15.1 | 2.2 KB | 5.8 KB |
+| 3.5.0 | 2.4 KB | 6.0 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 155.5 KB | 50.0% | 0.0% | 5.9 KB | 13.7 ms | 4.8 ms | 18.0 ms | 21.6 ms |
-| Dynamic | ↳ Static | 155.5 KB | 50.0% | 0.0% | 5.9 KB | 13.7 ms | 4.8 ms | 18.0 ms | 21.6 ms |
-| Scoped Static | ↳ Static | 155.5 KB | 50.0% | 0.0% | 5.9 KB | 13.7 ms | 4.8 ms | 18.0 ms | 21.6 ms |
-| Scoped Dynamic | ↳ Static | 155.5 KB | 50.0% | 0.0% | 5.9 KB | 13.7 ms | 4.8 ms | 18.0 ms | 21.6 ms |
+| Static | ✅ | 158.2 KB | 50.0% | 0.0% | 5.6 KB | 13.7 ms | 4.8 ms | 18.0 ms | 21.6 ms |
+| Dynamic | ↳ Static | 158.2 KB | 50.0% | 0.0% | 5.6 KB | 13.7 ms | 4.8 ms | 18.0 ms | 21.6 ms |
+| Scoped Static | ↳ Static | 158.2 KB | 50.0% | 0.0% | 5.6 KB | 13.7 ms | 4.8 ms | 18.0 ms | 21.6 ms |
+| Scoped Dynamic | ↳ Static | 158.2 KB | 50.0% | 0.0% | 5.6 KB | 13.7 ms | 4.8 ms | 18.0 ms | 21.6 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -2952,31 +2952,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 165.6 KB | 50.0% | 0.0% |
-| `/en/about` | 159.2 KB | 57.1% | 0.0% |
-| `/en/blog` | 154.9 KB | 50.0% | 0.0% |
-| `/en/careers` | 154.8 KB | 53.6% | 0.0% |
-| `/en/contact` | 150.5 KB | 55.6% | 0.0% |
-| `/en/faq` | 158.8 KB | 48.0% | 0.0% |
-| `/en/pricing` | 152.4 KB | 63.2% | 0.0% |
-| `/en/products` | 153.5 KB | 54.2% | 0.0% |
-| `/en/settings` | 151.9 KB | 52.6% | 0.0% |
-| `/en/team` | 153.4 KB | 51.9% | 0.0% |
+| `/en/` | 166.3 KB | 50.0% | 0.0% |
+| `/en/about` | 162.3 KB | 57.1% | 0.0% |
+| `/en/blog` | 157.5 KB | 50.0% | 0.0% |
+| `/en/careers` | 158.0 KB | 53.6% | 0.0% |
+| `/en/contact` | 153.7 KB | 55.6% | 0.0% |
+| `/en/faq` | 161.9 KB | 48.0% | 0.0% |
+| `/en/pricing` | 155.1 KB | 63.2% | 0.0% |
+| `/en/products` | 156.1 KB | 54.2% | 0.0% |
+| `/en/settings` | 155.0 KB | 52.6% | 0.0% |
+| `/en/team` | 156.6 KB | 51.9% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 165.6 KB | 50.0% | 0.0% |
-| `/fr/about` | 159.2 KB | 42.9% | 0.0% |
-| `/fr/blog` | 154.9 KB | 50.0% | 0.0% |
-| `/fr/careers` | 154.8 KB | 46.4% | 0.0% |
-| `/fr/contact` | 150.5 KB | 44.4% | 0.0% |
-| `/fr/faq` | 158.8 KB | 52.0% | 0.0% |
-| `/fr/pricing` | 152.4 KB | 36.8% | 0.0% |
-| `/fr/products` | 153.5 KB | 45.8% | 0.0% |
-| `/fr/settings` | 151.9 KB | 47.4% | 0.0% |
-| `/fr/team` | 153.4 KB | 48.1% | 0.0% |
+| `/fr/` | 166.3 KB | 50.0% | 0.0% |
+| `/fr/about` | 162.3 KB | 42.9% | 0.0% |
+| `/fr/blog` | 157.5 KB | 50.0% | 0.0% |
+| `/fr/careers` | 158.0 KB | 46.4% | 0.0% |
+| `/fr/contact` | 153.7 KB | 44.4% | 0.0% |
+| `/fr/faq` | 161.9 KB | 52.0% | 0.0% |
+| `/fr/pricing` | 155.1 KB | 36.8% | 0.0% |
+| `/fr/products` | 156.1 KB | 45.8% | 0.0% |
+| `/fr/settings` | 155.0 KB | 47.4% | 0.0% |
+| `/fr/team` | 156.6 KB | 48.1% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-paraglide-next-app/bundle/rollup-visualizer.html)
 
@@ -3009,31 +3009,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 165.6 KB | 50.0% | 0.0% |
-| `/en/about` | 159.2 KB | 57.1% | 0.0% |
-| `/en/blog` | 154.9 KB | 50.0% | 0.0% |
-| `/en/careers` | 154.8 KB | 53.6% | 0.0% |
-| `/en/contact` | 150.5 KB | 55.6% | 0.0% |
-| `/en/faq` | 158.8 KB | 48.0% | 0.0% |
-| `/en/pricing` | 152.4 KB | 63.2% | 0.0% |
-| `/en/products` | 153.5 KB | 54.2% | 0.0% |
-| `/en/settings` | 151.9 KB | 52.6% | 0.0% |
-| `/en/team` | 153.4 KB | 51.9% | 0.0% |
+| `/en/` | 166.3 KB | 50.0% | 0.0% |
+| `/en/about` | 162.3 KB | 57.1% | 0.0% |
+| `/en/blog` | 157.5 KB | 50.0% | 0.0% |
+| `/en/careers` | 158.0 KB | 53.6% | 0.0% |
+| `/en/contact` | 153.7 KB | 55.6% | 0.0% |
+| `/en/faq` | 161.9 KB | 48.0% | 0.0% |
+| `/en/pricing` | 155.1 KB | 63.2% | 0.0% |
+| `/en/products` | 156.1 KB | 54.2% | 0.0% |
+| `/en/settings` | 155.0 KB | 52.6% | 0.0% |
+| `/en/team` | 156.6 KB | 51.9% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 165.6 KB | 50.0% | 0.0% |
-| `/fr/about` | 159.2 KB | 42.9% | 0.0% |
-| `/fr/blog` | 154.9 KB | 50.0% | 0.0% |
-| `/fr/careers` | 154.8 KB | 46.4% | 0.0% |
-| `/fr/contact` | 150.5 KB | 44.4% | 0.0% |
-| `/fr/faq` | 158.8 KB | 52.0% | 0.0% |
-| `/fr/pricing` | 152.4 KB | 36.8% | 0.0% |
-| `/fr/products` | 153.5 KB | 45.8% | 0.0% |
-| `/fr/settings` | 151.9 KB | 47.4% | 0.0% |
-| `/fr/team` | 153.4 KB | 48.1% | 0.0% |
+| `/fr/` | 166.3 KB | 50.0% | 0.0% |
+| `/fr/about` | 162.3 KB | 42.9% | 0.0% |
+| `/fr/blog` | 157.5 KB | 50.0% | 0.0% |
+| `/fr/careers` | 158.0 KB | 46.4% | 0.0% |
+| `/fr/contact` | 153.7 KB | 44.4% | 0.0% |
+| `/fr/faq` | 161.9 KB | 52.0% | 0.0% |
+| `/fr/pricing` | 155.1 KB | 36.8% | 0.0% |
+| `/fr/products` | 156.1 KB | 45.8% | 0.0% |
+| `/fr/settings` | 155.0 KB | 47.4% | 0.0% |
+| `/fr/team` | 156.6 KB | 48.1% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-paraglide-next-app/bundle/rollup-visualizer.html)
 
@@ -3066,31 +3066,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 165.6 KB | 50.0% | 0.0% |
-| `/en/about` | 159.2 KB | 57.1% | 0.0% |
-| `/en/blog` | 154.9 KB | 50.0% | 0.0% |
-| `/en/careers` | 154.8 KB | 53.6% | 0.0% |
-| `/en/contact` | 150.5 KB | 55.6% | 0.0% |
-| `/en/faq` | 158.8 KB | 48.0% | 0.0% |
-| `/en/pricing` | 152.4 KB | 63.2% | 0.0% |
-| `/en/products` | 153.5 KB | 54.2% | 0.0% |
-| `/en/settings` | 151.9 KB | 52.6% | 0.0% |
-| `/en/team` | 153.4 KB | 51.9% | 0.0% |
+| `/en/` | 166.3 KB | 50.0% | 0.0% |
+| `/en/about` | 162.3 KB | 57.1% | 0.0% |
+| `/en/blog` | 157.5 KB | 50.0% | 0.0% |
+| `/en/careers` | 158.0 KB | 53.6% | 0.0% |
+| `/en/contact` | 153.7 KB | 55.6% | 0.0% |
+| `/en/faq` | 161.9 KB | 48.0% | 0.0% |
+| `/en/pricing` | 155.1 KB | 63.2% | 0.0% |
+| `/en/products` | 156.1 KB | 54.2% | 0.0% |
+| `/en/settings` | 155.0 KB | 52.6% | 0.0% |
+| `/en/team` | 156.6 KB | 51.9% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 165.6 KB | 50.0% | 0.0% |
-| `/fr/about` | 159.2 KB | 42.9% | 0.0% |
-| `/fr/blog` | 154.9 KB | 50.0% | 0.0% |
-| `/fr/careers` | 154.8 KB | 46.4% | 0.0% |
-| `/fr/contact` | 150.5 KB | 44.4% | 0.0% |
-| `/fr/faq` | 158.8 KB | 52.0% | 0.0% |
-| `/fr/pricing` | 152.4 KB | 36.8% | 0.0% |
-| `/fr/products` | 153.5 KB | 45.8% | 0.0% |
-| `/fr/settings` | 151.9 KB | 47.4% | 0.0% |
-| `/fr/team` | 153.4 KB | 48.1% | 0.0% |
+| `/fr/` | 166.3 KB | 50.0% | 0.0% |
+| `/fr/about` | 162.3 KB | 42.9% | 0.0% |
+| `/fr/blog` | 157.5 KB | 50.0% | 0.0% |
+| `/fr/careers` | 158.0 KB | 46.4% | 0.0% |
+| `/fr/contact` | 153.7 KB | 44.4% | 0.0% |
+| `/fr/faq` | 161.9 KB | 52.0% | 0.0% |
+| `/fr/pricing` | 155.1 KB | 36.8% | 0.0% |
+| `/fr/products` | 156.1 KB | 45.8% | 0.0% |
+| `/fr/settings` | 155.0 KB | 47.4% | 0.0% |
+| `/fr/team` | 156.6 KB | 48.1% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-paraglide-next-app/bundle/rollup-visualizer.html)
 
@@ -3123,31 +3123,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 165.6 KB | 50.0% | 0.0% |
-| `/en/about` | 159.2 KB | 57.1% | 0.0% |
-| `/en/blog` | 154.9 KB | 50.0% | 0.0% |
-| `/en/careers` | 154.8 KB | 53.6% | 0.0% |
-| `/en/contact` | 150.5 KB | 55.6% | 0.0% |
-| `/en/faq` | 158.8 KB | 48.0% | 0.0% |
-| `/en/pricing` | 152.4 KB | 63.2% | 0.0% |
-| `/en/products` | 153.5 KB | 54.2% | 0.0% |
-| `/en/settings` | 151.9 KB | 52.6% | 0.0% |
-| `/en/team` | 153.4 KB | 51.9% | 0.0% |
+| `/en/` | 166.3 KB | 50.0% | 0.0% |
+| `/en/about` | 162.3 KB | 57.1% | 0.0% |
+| `/en/blog` | 157.5 KB | 50.0% | 0.0% |
+| `/en/careers` | 158.0 KB | 53.6% | 0.0% |
+| `/en/contact` | 153.7 KB | 55.6% | 0.0% |
+| `/en/faq` | 161.9 KB | 48.0% | 0.0% |
+| `/en/pricing` | 155.1 KB | 63.2% | 0.0% |
+| `/en/products` | 156.1 KB | 54.2% | 0.0% |
+| `/en/settings` | 155.0 KB | 52.6% | 0.0% |
+| `/en/team` | 156.6 KB | 51.9% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 165.6 KB | 50.0% | 0.0% |
-| `/fr/about` | 159.2 KB | 42.9% | 0.0% |
-| `/fr/blog` | 154.9 KB | 50.0% | 0.0% |
-| `/fr/careers` | 154.8 KB | 46.4% | 0.0% |
-| `/fr/contact` | 150.5 KB | 44.4% | 0.0% |
-| `/fr/faq` | 158.8 KB | 52.0% | 0.0% |
-| `/fr/pricing` | 152.4 KB | 36.8% | 0.0% |
-| `/fr/products` | 153.5 KB | 45.8% | 0.0% |
-| `/fr/settings` | 151.9 KB | 47.4% | 0.0% |
-| `/fr/team` | 153.4 KB | 48.1% | 0.0% |
+| `/fr/` | 166.3 KB | 50.0% | 0.0% |
+| `/fr/about` | 162.3 KB | 42.9% | 0.0% |
+| `/fr/blog` | 157.5 KB | 50.0% | 0.0% |
+| `/fr/careers` | 158.0 KB | 46.4% | 0.0% |
+| `/fr/contact` | 153.7 KB | 44.4% | 0.0% |
+| `/fr/faq` | 161.9 KB | 52.0% | 0.0% |
+| `/fr/pricing` | 155.1 KB | 36.8% | 0.0% |
+| `/fr/products` | 156.1 KB | 45.8% | 0.0% |
+| `/fr/settings` | 155.0 KB | 47.4% | 0.0% |
+| `/fr/team` | 156.6 KB | 48.1% | 0.0% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-paraglide-next-app/bundle/rollup-visualizer.html)
 
@@ -3179,14 +3179,14 @@ _Generated: 2026-12-05_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 7.2.0 | 14.3 KB | 45.3 KB |
+| 7.4.0 | 14.3 KB | 45.3 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 278.6 KB | 50.0% | 90.0% | 141.2 KB | 15.8 ms | 3.9 ms | 16.7 ms | 23.1 ms |
-| Dynamic | ✅ | 161.1 KB | 0.0% | 90.0% | 26.1 KB | 17.1 ms | 4.3 ms | 14.2 ms | 15.6 ms |
-| Scoped Static | ✅ | 270.2 KB | 34.7% | 90.0% | 133.0 KB | 13.7 ms | 4.8 ms | 19.1 ms | 18.5 ms |
-| Scoped Dynamic | ✅ | 159.2 KB | 0.0% | 7.1% | 32.1 KB | 13.2 ms | 3.5 ms | 16.1 ms | 15.2 ms |
+| Static | ✅ | 281.4 KB | 50.0% | 90.0% | 141.1 KB | 15.8 ms | 3.9 ms | 16.7 ms | 23.1 ms |
+| Dynamic | ✅ | 164.4 KB | 0.0% | 90.0% | 26.0 KB | 17.1 ms | 4.3 ms | 14.2 ms | 15.6 ms |
+| Scoped Static | ✅ | 273.6 KB | 34.7% | 90.0% | 132.9 KB | 13.7 ms | 4.8 ms | 19.1 ms | 18.5 ms |
+| Scoped Dynamic | ✅ | 162.5 KB | 0.0% | 7.1% | 32.0 KB | 13.2 ms | 3.5 ms | 16.1 ms | 15.2 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -3195,31 +3195,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 279.1 KB | 54.1% | 81.6% |
-| `/en/about` | 278.4 KB | 54.1% | 88.5% |
-| `/en/blog` | 278.5 KB | 54.1% | 85.1% |
-| `/en/careers` | 278.7 KB | 54.1% | 87.4% |
-| `/en/contact` | 278.5 KB | 54.1% | 98.9% |
-| `/en/faq` | 278.4 KB | 54.1% | 88.5% |
-| `/en/pricing` | 278.6 KB | 54.1% | 96.6% |
-| `/en/products` | 278.5 KB | 54.1% | 90.8% |
-| `/en/settings` | 278.8 KB | 54.1% | 94.3% |
-| `/en/team` | 278.5 KB | 54.1% | 88.5% |
+| `/en/` | 281.9 KB | 54.1% | 81.6% |
+| `/en/about` | 281.2 KB | 54.1% | 88.5% |
+| `/en/blog` | 281.3 KB | 54.1% | 85.1% |
+| `/en/careers` | 281.5 KB | 54.1% | 87.4% |
+| `/en/contact` | 281.2 KB | 54.1% | 98.9% |
+| `/en/faq` | 281.2 KB | 54.1% | 88.5% |
+| `/en/pricing` | 281.4 KB | 54.1% | 96.6% |
+| `/en/products` | 281.2 KB | 54.1% | 90.8% |
+| `/en/settings` | 281.6 KB | 54.1% | 94.3% |
+| `/en/team` | 281.3 KB | 54.1% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 279.1 KB | 45.9% | 84.5% |
-| `/fr/about` | 278.4 KB | 45.9% | 86.4% |
-| `/fr/blog` | 278.5 KB | 45.9% | 87.4% |
-| `/fr/careers` | 278.7 KB | 45.9% | 87.4% |
-| `/fr/contact` | 278.5 KB | 45.9% | 98.1% |
-| `/fr/faq` | 278.4 KB | 45.9% | 91.3% |
-| `/fr/pricing` | 278.6 KB | 45.9% | 92.2% |
-| `/fr/products` | 278.5 KB | 45.9% | 90.3% |
-| `/fr/settings` | 278.8 KB | 45.9% | 93.2% |
-| `/fr/team` | 278.5 KB | 45.9% | 89.3% |
+| `/fr/` | 281.9 KB | 45.9% | 84.5% |
+| `/fr/about` | 281.2 KB | 45.9% | 86.4% |
+| `/fr/blog` | 281.3 KB | 45.9% | 87.4% |
+| `/fr/careers` | 281.5 KB | 45.9% | 87.4% |
+| `/fr/contact` | 281.2 KB | 45.9% | 98.1% |
+| `/fr/faq` | 281.2 KB | 45.9% | 91.3% |
+| `/fr/pricing` | 281.4 KB | 45.9% | 92.2% |
+| `/fr/products` | 281.2 KB | 45.9% | 90.3% |
+| `/fr/settings` | 281.6 KB | 45.9% | 93.2% |
+| `/fr/team` | 281.3 KB | 45.9% | 89.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-static-tolgee-app/bundle/rollup-visualizer.html)
 
@@ -3252,31 +3252,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 161.7 KB | 0.0% | 82.4% |
-| `/en/about` | 160.9 KB | 0.0% | 88.2% |
-| `/en/blog` | 161.1 KB | 0.0% | 84.7% |
-| `/en/careers` | 161.2 KB | 0.0% | 87.1% |
-| `/en/contact` | 161.0 KB | 0.0% | 98.8% |
-| `/en/faq` | 161.0 KB | 0.0% | 88.2% |
-| `/en/pricing` | 161.2 KB | 0.0% | 96.5% |
-| `/en/products` | 161.0 KB | 0.0% | 90.6% |
-| `/en/settings` | 161.4 KB | 0.0% | 94.1% |
-| `/en/team` | 161.0 KB | 0.0% | 89.4% |
+| `/en/` | 164.9 KB | 0.0% | 82.4% |
+| `/en/about` | 164.1 KB | 0.0% | 88.2% |
+| `/en/blog` | 164.3 KB | 0.0% | 84.7% |
+| `/en/careers` | 164.4 KB | 0.0% | 87.1% |
+| `/en/contact` | 164.2 KB | 0.0% | 98.8% |
+| `/en/faq` | 164.2 KB | 0.0% | 88.2% |
+| `/en/pricing` | 164.4 KB | 0.0% | 96.5% |
+| `/en/products` | 164.2 KB | 0.0% | 90.6% |
+| `/en/settings` | 164.6 KB | 0.0% | 94.1% |
+| `/en/team` | 164.2 KB | 0.0% | 89.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 161.7 KB | 0.0% | 84.3% |
-| `/fr/about` | 160.9 KB | 0.0% | 86.3% |
-| `/fr/blog` | 161.1 KB | 0.0% | 87.3% |
-| `/fr/careers` | 161.2 KB | 0.0% | 87.3% |
-| `/fr/contact` | 161.0 KB | 0.0% | 98.0% |
-| `/fr/faq` | 161.0 KB | 0.0% | 91.2% |
-| `/fr/pricing` | 161.2 KB | 0.0% | 92.2% |
-| `/fr/products` | 161.0 KB | 0.0% | 90.2% |
-| `/fr/settings` | 161.4 KB | 0.0% | 93.1% |
-| `/fr/team` | 161.0 KB | 0.0% | 90.2% |
+| `/fr/` | 164.9 KB | 0.0% | 84.3% |
+| `/fr/about` | 164.1 KB | 0.0% | 86.3% |
+| `/fr/blog` | 164.3 KB | 0.0% | 87.3% |
+| `/fr/careers` | 164.4 KB | 0.0% | 87.3% |
+| `/fr/contact` | 164.2 KB | 0.0% | 98.0% |
+| `/fr/faq` | 164.2 KB | 0.0% | 91.2% |
+| `/fr/pricing` | 164.4 KB | 0.0% | 92.2% |
+| `/fr/products` | 164.2 KB | 0.0% | 90.2% |
+| `/fr/settings` | 164.6 KB | 0.0% | 93.1% |
+| `/fr/team` | 164.2 KB | 0.0% | 90.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-dynamic-tolgee-app/bundle/rollup-visualizer.html)
 
@@ -3309,31 +3309,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 270.8 KB | 23.3% | 81.6% |
-| `/en/about` | 270.0 KB | 23.3% | 88.5% |
-| `/en/blog` | 270.0 KB | 23.3% | 85.1% |
-| `/en/careers` | 270.2 KB | 23.3% | 87.4% |
-| `/en/contact` | 270.0 KB | 23.3% | 98.9% |
-| `/en/faq` | 270.0 KB | 23.3% | 88.5% |
-| `/en/pricing` | 270.2 KB | 23.3% | 96.6% |
-| `/en/products` | 270.0 KB | 23.3% | 90.8% |
-| `/en/settings` | 270.4 KB | 23.3% | 94.3% |
-| `/en/team` | 270.0 KB | 23.3% | 88.5% |
+| `/en/` | 274.2 KB | 23.3% | 81.6% |
+| `/en/about` | 273.5 KB | 23.3% | 88.5% |
+| `/en/blog` | 273.5 KB | 23.3% | 85.1% |
+| `/en/careers` | 273.6 KB | 23.3% | 87.4% |
+| `/en/contact` | 273.4 KB | 23.3% | 98.9% |
+| `/en/faq` | 273.4 KB | 23.3% | 88.5% |
+| `/en/pricing` | 273.6 KB | 23.3% | 96.6% |
+| `/en/products` | 273.4 KB | 23.3% | 90.8% |
+| `/en/settings` | 273.8 KB | 23.3% | 94.3% |
+| `/en/team` | 273.5 KB | 23.3% | 88.5% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 270.8 KB | 46.1% | 84.3% |
-| `/fr/about` | 270.0 KB | 46.1% | 86.3% |
-| `/fr/blog` | 270.0 KB | 46.1% | 87.3% |
-| `/fr/careers` | 270.2 KB | 46.1% | 87.3% |
-| `/fr/contact` | 270.0 KB | 46.1% | 98.0% |
-| `/fr/faq` | 270.0 KB | 46.1% | 91.2% |
-| `/fr/pricing` | 270.2 KB | 46.1% | 92.2% |
-| `/fr/products` | 270.0 KB | 46.1% | 90.2% |
-| `/fr/settings` | 270.4 KB | 46.1% | 93.1% |
-| `/fr/team` | 270.0 KB | 46.1% | 90.2% |
+| `/fr/` | 274.2 KB | 46.1% | 84.3% |
+| `/fr/about` | 273.5 KB | 46.1% | 86.3% |
+| `/fr/blog` | 273.5 KB | 46.1% | 87.3% |
+| `/fr/careers` | 273.6 KB | 46.1% | 87.3% |
+| `/fr/contact` | 273.4 KB | 46.1% | 98.0% |
+| `/fr/faq` | 273.4 KB | 46.1% | 91.2% |
+| `/fr/pricing` | 273.6 KB | 46.1% | 92.2% |
+| `/fr/products` | 273.4 KB | 46.1% | 90.2% |
+| `/fr/settings` | 273.8 KB | 46.1% | 93.1% |
+| `/fr/team` | 273.5 KB | 46.1% | 90.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-static-tolgee-app/bundle/rollup-visualizer.html)
 
@@ -3366,31 +3366,31 @@ _Generated: 2026-12-05_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 159.9 KB | 0.0% | 0.0% |
-| `/en/about` | 159.1 KB | 0.0% | 0.0% |
-| `/en/blog` | 159.1 KB | 0.0% | 0.0% |
-| `/en/careers` | 159.3 KB | 0.0% | 0.0% |
-| `/en/contact` | 159.1 KB | 0.0% | 0.0% |
-| `/en/faq` | 159.0 KB | 0.0% | 0.0% |
-| `/en/pricing` | 159.2 KB | 0.0% | 0.0% |
-| `/en/products` | 159.1 KB | 0.0% | 11.1% |
-| `/en/settings` | 159.5 KB | 0.0% | 0.0% |
-| `/en/team` | 159.1 KB | 0.0% | 0.0% |
+| `/en/` | 163.1 KB | 0.0% | 0.0% |
+| `/en/about` | 162.3 KB | 0.0% | 0.0% |
+| `/en/blog` | 162.4 KB | 0.0% | 0.0% |
+| `/en/careers` | 162.5 KB | 0.0% | 0.0% |
+| `/en/contact` | 162.3 KB | 0.0% | 0.0% |
+| `/en/faq` | 162.3 KB | 0.0% | 0.0% |
+| `/en/pricing` | 162.5 KB | 0.0% | 0.0% |
+| `/en/products` | 162.3 KB | 0.0% | 11.1% |
+| `/en/settings` | 162.7 KB | 0.0% | 0.0% |
+| `/en/team` | 162.3 KB | 0.0% | 0.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 159.9 KB | 0.0% | 5.9% |
-| `/fr/about` | 159.1 KB | 0.0% | 6.7% |
-| `/fr/blog` | 159.1 KB | 0.0% | 7.1% |
-| `/fr/careers` | 159.3 KB | 0.0% | 7.1% |
-| `/fr/contact` | 159.1 KB | 0.0% | 33.3% |
-| `/fr/faq` | 159.0 KB | 0.0% | 10.0% |
-| `/fr/pricing` | 159.2 KB | 0.0% | 11.1% |
-| `/fr/products` | 159.1 KB | 0.0% | 41.2% |
-| `/fr/settings` | 159.5 KB | 0.0% | 0.0% |
-| `/fr/team` | 159.1 KB | 0.0% | 9.1% |
+| `/fr/` | 163.1 KB | 0.0% | 5.9% |
+| `/fr/about` | 162.3 KB | 0.0% | 6.7% |
+| `/fr/blog` | 162.4 KB | 0.0% | 7.1% |
+| `/fr/careers` | 162.5 KB | 0.0% | 7.1% |
+| `/fr/contact` | 162.3 KB | 0.0% | 33.3% |
+| `/fr/faq` | 162.3 KB | 0.0% | 10.0% |
+| `/fr/pricing` | 162.5 KB | 0.0% | 11.1% |
+| `/fr/products` | 162.3 KB | 0.0% | 41.2% |
+| `/fr/settings` | 162.7 KB | 0.0% | 0.0% |
+| `/fr/team` | 162.3 KB | 0.0% | 9.1% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/nextjs-scoped-dynamic-tolgee-app/bundle/rollup-visualizer.html)
 

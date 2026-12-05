@@ -1,26 +1,26 @@
 {
   "app": "nextjs-scoped-static-next-intl-app",
   "locale": "en",
-  "timestamp": "2026-12-05T04:28:36.611Z",
+  "timestamp": "2026-12-05T19:27:53.033Z",
   "packages": {
-    "@playwright/test": "1.63.0",
-    "@tailwindcss/postcss": "4.2.4",
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/postcss": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
-    "@types/node": "26.4.1",
-    "@types/react": "19.3.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.1",
-    "bun": "1.4.2",
-    "eslint": "10.10.0",
-    "eslint-config-next": "16.3.4",
-    "lucide-react": "1.43.0",
-    "next": "16.3.4",
-    "next-intl": "4.14.2",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "tailwindcss": "4.3.3",
+    "@vitejs/plugin-react": "6.3.1",
+    "bun": "1.4.5",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.0",
+    "lucide-react": "1.88.0",
+    "next": "16.5.0",
+    "next-intl": "4.16.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2"
+    "vite": "8.4.1"
   },
   "fingerprintCounts": {
     "locale": {
@@ -45,75 +45,75 @@
       "path": "/en/",
       "page": "home",
       "locale": "en",
-      "totalSize": 580644,
-      "totalGzipSize": 169681,
-      "jsSize": 529809,
-      "jsGzipSize": 157830,
-      "cssSize": 22754,
-      "cssGzipSize": 4798,
-      "htmlSize": 28081,
-      "htmlGzipSize": 7053,
+      "totalSize": 582906,
+      "totalGzipSize": 172931,
+      "jsSize": 533284,
+      "jsGzipSize": 160993,
+      "cssSize": 22487,
+      "cssGzipSize": 4769,
+      "htmlSize": 27135,
+      "htmlGzipSize": 7169,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en",
-          "size": 28081,
-          "gzipSize": 7053,
+          "size": 27135,
+          "gzipSize": 7169,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2md86jqr13ym4.css",
-          "size": 22754,
-          "gzipSize": 4798,
+          "url": "/_next/static/chunks/2lta0g-zfgkrg.css",
+          "size": 22487,
+          "gzipSize": 4769,
           "type": "css"
         },
         {
-          "url": "/_next/static/chunks/1ipp8g_xypmvy.js",
-          "size": 30377,
-          "gzipSize": 9249,
+          "url": "/_next/static/chunks/08gxzkyp8xpf0.js",
+          "size": 30699,
+          "gzipSize": 9379,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-3ajmtcmdf9xy0.js",
-          "size": 9688,
-          "gzipSize": 3835,
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "size": 10548,
+          "gzipSize": 4165,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/223gb2n58fcao.js",
+          "size": 18809,
+          "gzipSize": 5057,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/1s0se-q5lsl-y.js",
-          "size": 40961,
-          "gzipSize": 12199,
+          "url": "/_next/static/chunks/034q74kojemjw.js",
+          "size": 20219,
+          "gzipSize": 7696,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3wgfdvo1rsa44.js",
-          "size": 21353,
-          "gzipSize": 7887,
+          "url": "/_next/static/chunks/0sv1xktvv3uua.js",
+          "size": 39717,
+          "gzipSize": 12077,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0l4qe8_d1da4f.js",
-          "size": 9230,
-          "gzipSize": 2493,
+          "url": "/_next/static/chunks/20f557d6pfoc_.js",
+          "size": 9588,
+          "gzipSize": 2668,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2uu7cc0u2ik2z.js",
-          "size": 170771,
-          "gzipSize": 45667,
+          "url": "/_next/static/chunks/257b-x3-v7mgi.js",
+          "size": 175339,
+          "gzipSize": 48015,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/1vl_euzwg-sgr.js",
+          "size": 228365,
+          "gzipSize": 71936,
           "type": "js"
         }
       ],
@@ -210,75 +210,75 @@
       "path": "/en/about",
       "page": "about",
       "locale": "en",
-      "totalSize": 571438,
-      "totalGzipSize": 167921,
-      "jsSize": 525696,
-      "jsGzipSize": 157076,
-      "cssSize": 22754,
-      "cssGzipSize": 4798,
-      "htmlSize": 22988,
-      "htmlGzipSize": 6047,
+      "totalSize": 573881,
+      "totalGzipSize": 171170,
+      "jsSize": 529212,
+      "jsGzipSize": 160234,
+      "cssSize": 22487,
+      "cssGzipSize": 4769,
+      "htmlSize": 22182,
+      "htmlGzipSize": 6167,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en/about",
-          "size": 22988,
-          "gzipSize": 6047,
+          "size": 22182,
+          "gzipSize": 6167,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2md86jqr13ym4.css",
-          "size": 22754,
-          "gzipSize": 4798,
+          "url": "/_next/static/chunks/2lta0g-zfgkrg.css",
+          "size": 22487,
+          "gzipSize": 4769,
           "type": "css"
         },
         {
-          "url": "/_next/static/chunks/1ipp8g_xypmvy.js",
-          "size": 30377,
-          "gzipSize": 9249,
+          "url": "/_next/static/chunks/08gxzkyp8xpf0.js",
+          "size": 30699,
+          "gzipSize": 9379,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2uu7cc0u2ik2z.js",
-          "size": 170771,
-          "gzipSize": 45667,
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "size": 10548,
+          "gzipSize": 4165,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-3ajmtcmdf9xy0.js",
-          "size": 9688,
-          "gzipSize": 3835,
+          "url": "/_next/static/chunks/1vl_euzwg-sgr.js",
+          "size": 228365,
+          "gzipSize": 71936,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3wgfdvo1rsa44.js",
-          "size": 21353,
-          "gzipSize": 7887,
+          "url": "/_next/static/chunks/257b-x3-v7mgi.js",
+          "size": 175339,
+          "gzipSize": 48015,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/223gb2n58fcao.js",
+          "size": 18809,
+          "gzipSize": 5057,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0z0lhict9-4zn.js",
-          "size": 5117,
-          "gzipSize": 1739,
+          "url": "/_next/static/chunks/034q74kojemjw.js",
+          "size": 20219,
+          "gzipSize": 7696,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/1s0se-q5lsl-y.js",
-          "size": 40961,
-          "gzipSize": 12199,
+          "url": "/_next/static/chunks/0sv1xktvv3uua.js",
+          "size": 39717,
+          "gzipSize": 12077,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/1x5s813wjg5sw.js",
+          "size": 5516,
+          "gzipSize": 1909,
           "type": "js"
         }
       ],
@@ -365,75 +365,75 @@
       "path": "/en/blog",
       "page": "blog",
       "locale": "en",
-      "totalSize": 571806,
-      "totalGzipSize": 167688,
-      "jsSize": 525945,
-      "jsGzipSize": 157211,
-      "cssSize": 22754,
-      "cssGzipSize": 4798,
-      "htmlSize": 23107,
-      "htmlGzipSize": 5679,
+      "totalSize": 574383,
+      "totalGzipSize": 170958,
+      "jsSize": 529455,
+      "jsGzipSize": 160378,
+      "cssSize": 22487,
+      "cssGzipSize": 4769,
+      "htmlSize": 22441,
+      "htmlGzipSize": 5811,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en/blog",
-          "size": 23107,
-          "gzipSize": 5679,
+          "size": 22441,
+          "gzipSize": 5811,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2md86jqr13ym4.css",
-          "size": 22754,
-          "gzipSize": 4798,
+          "url": "/_next/static/chunks/2lta0g-zfgkrg.css",
+          "size": 22487,
+          "gzipSize": 4769,
           "type": "css"
         },
         {
-          "url": "/_next/static/chunks/1ipp8g_xypmvy.js",
-          "size": 30377,
-          "gzipSize": 9249,
+          "url": "/_next/static/chunks/08gxzkyp8xpf0.js",
+          "size": 30699,
+          "gzipSize": 9379,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2uu7cc0u2ik2z.js",
-          "size": 170771,
-          "gzipSize": 45667,
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "size": 10548,
+          "gzipSize": 4165,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-3ajmtcmdf9xy0.js",
-          "size": 9688,
-          "gzipSize": 3835,
+          "url": "/_next/static/chunks/223gb2n58fcao.js",
+          "size": 18809,
+          "gzipSize": 5057,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/034q74kojemjw.js",
+          "size": 20219,
+          "gzipSize": 7696,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3wgfdvo1rsa44.js",
-          "size": 21353,
-          "gzipSize": 7887,
+          "url": "/_next/static/chunks/2v4xirq4t1lh4.js",
+          "size": 5759,
+          "gzipSize": 2053,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/1s0se-q5lsl-y.js",
-          "size": 40961,
-          "gzipSize": 12199,
+          "url": "/_next/static/chunks/0sv1xktvv3uua.js",
+          "size": 39717,
+          "gzipSize": 12077,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/28cogid33zo2s.js",
-          "size": 5366,
-          "gzipSize": 1874,
+          "url": "/_next/static/chunks/257b-x3-v7mgi.js",
+          "size": 175339,
+          "gzipSize": 48015,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/1vl_euzwg-sgr.js",
+          "size": 228365,
+          "gzipSize": 71936,
           "type": "js"
         }
       ],
@@ -526,75 +526,75 @@
       "path": "/en/careers",
       "page": "careers",
       "locale": "en",
-      "totalSize": 574199,
-      "totalGzipSize": 167984,
-      "jsSize": 527112,
-      "jsGzipSize": 157375,
-      "cssSize": 22754,
-      "cssGzipSize": 4798,
-      "htmlSize": 24333,
-      "htmlGzipSize": 5811,
+      "totalSize": 576623,
+      "totalGzipSize": 171249,
+      "jsSize": 530609,
+      "jsGzipSize": 160533,
+      "cssSize": 22487,
+      "cssGzipSize": 4769,
+      "htmlSize": 23527,
+      "htmlGzipSize": 5947,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en/careers",
-          "size": 24333,
-          "gzipSize": 5811,
+          "size": 23527,
+          "gzipSize": 5947,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2md86jqr13ym4.css",
-          "size": 22754,
-          "gzipSize": 4798,
+          "url": "/_next/static/chunks/2lta0g-zfgkrg.css",
+          "size": 22487,
+          "gzipSize": 4769,
           "type": "css"
         },
         {
-          "url": "/_next/static/chunks/1ipp8g_xypmvy.js",
-          "size": 30377,
-          "gzipSize": 9249,
+          "url": "/_next/static/chunks/08gxzkyp8xpf0.js",
+          "size": 30699,
+          "gzipSize": 9379,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "size": 10548,
+          "gzipSize": 4165,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-3ajmtcmdf9xy0.js",
-          "size": 9688,
-          "gzipSize": 3835,
+          "url": "/_next/static/chunks/223gb2n58fcao.js",
+          "size": 18809,
+          "gzipSize": 5057,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3wgfdvo1rsa44.js",
-          "size": 21353,
-          "gzipSize": 7887,
+          "url": "/_next/static/chunks/034q74kojemjw.js",
+          "size": 20219,
+          "gzipSize": 7696,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/1s0se-q5lsl-y.js",
-          "size": 40961,
-          "gzipSize": 12199,
+          "url": "/_next/static/chunks/0sv1xktvv3uua.js",
+          "size": 39717,
+          "gzipSize": 12077,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2uu7cc0u2ik2z.js",
-          "size": 170771,
-          "gzipSize": 45667,
+          "url": "/_next/static/chunks/0tncbqzz_scsw.js",
+          "size": 6913,
+          "gzipSize": 2208,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/1firzz01uebwf.js",
-          "size": 6533,
-          "gzipSize": 2038,
+          "url": "/_next/static/chunks/257b-x3-v7mgi.js",
+          "size": 175339,
+          "gzipSize": 48015,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/1vl_euzwg-sgr.js",
+          "size": 228365,
+          "gzipSize": 71936,
           "type": "js"
         }
       ],
@@ -683,75 +683,75 @@
       "path": "/en/contact",
       "page": "contact",
       "locale": "en",
-      "totalSize": 569118,
-      "totalGzipSize": 167153,
-      "jsSize": 526572,
-      "jsGzipSize": 157154,
-      "cssSize": 22754,
-      "cssGzipSize": 4798,
-      "htmlSize": 19792,
-      "htmlGzipSize": 5201,
+      "totalSize": 571709,
+      "totalGzipSize": 170404,
+      "jsSize": 530096,
+      "jsGzipSize": 160311,
+      "cssSize": 22487,
+      "cssGzipSize": 4769,
+      "htmlSize": 19126,
+      "htmlGzipSize": 5324,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en/contact",
-          "size": 19792,
-          "gzipSize": 5201,
+          "size": 19126,
+          "gzipSize": 5324,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2md86jqr13ym4.css",
-          "size": 22754,
-          "gzipSize": 4798,
+          "url": "/_next/static/chunks/2lta0g-zfgkrg.css",
+          "size": 22487,
+          "gzipSize": 4769,
           "type": "css"
         },
         {
-          "url": "/_next/static/chunks/1ipp8g_xypmvy.js",
-          "size": 30377,
-          "gzipSize": 9249,
+          "url": "/_next/static/chunks/08gxzkyp8xpf0.js",
+          "size": 30699,
+          "gzipSize": 9379,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "size": 10548,
+          "gzipSize": 4165,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3wgfdvo1rsa44.js",
-          "size": 21353,
-          "gzipSize": 7887,
+          "url": "/_next/static/chunks/223gb2n58fcao.js",
+          "size": 18809,
+          "gzipSize": 5057,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-3ajmtcmdf9xy0.js",
-          "size": 9688,
-          "gzipSize": 3835,
+          "url": "/_next/static/chunks/034q74kojemjw.js",
+          "size": 20219,
+          "gzipSize": 7696,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/1s0se-q5lsl-y.js",
-          "size": 40961,
-          "gzipSize": 12199,
+          "url": "/_next/static/chunks/1vl_euzwg-sgr.js",
+          "size": 228365,
+          "gzipSize": 71936,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2uu7cc0u2ik2z.js",
-          "size": 170771,
-          "gzipSize": 45667,
+          "url": "/_next/static/chunks/0sv1xktvv3uua.js",
+          "size": 39717,
+          "gzipSize": 12077,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0yupdko-5zqyj.js",
-          "size": 5993,
-          "gzipSize": 1817,
+          "url": "/_next/static/chunks/3xf6065tucfto.js",
+          "size": 6400,
+          "gzipSize": 1986,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/257b-x3-v7mgi.js",
+          "size": 175339,
+          "gzipSize": 48015,
           "type": "js"
         }
       ],
@@ -820,75 +820,75 @@
       "path": "/en/faq",
       "page": "faq",
       "locale": "en",
-      "totalSize": 571462,
-      "totalGzipSize": 167860,
-      "jsSize": 525245,
-      "jsGzipSize": 157105,
-      "cssSize": 22754,
-      "cssGzipSize": 4798,
-      "htmlSize": 23463,
-      "htmlGzipSize": 5957,
+      "totalSize": 574053,
+      "totalGzipSize": 171123,
+      "jsSize": 528769,
+      "jsGzipSize": 160265,
+      "cssSize": 22487,
+      "cssGzipSize": 4769,
+      "htmlSize": 22797,
+      "htmlGzipSize": 6089,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en/faq",
-          "size": 23463,
-          "gzipSize": 5957,
+          "size": 22797,
+          "gzipSize": 6089,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2md86jqr13ym4.css",
-          "size": 22754,
-          "gzipSize": 4798,
+          "url": "/_next/static/chunks/2lta0g-zfgkrg.css",
+          "size": 22487,
+          "gzipSize": 4769,
           "type": "css"
         },
         {
-          "url": "/_next/static/chunks/1ipp8g_xypmvy.js",
-          "size": 30377,
-          "gzipSize": 9249,
+          "url": "/_next/static/chunks/08gxzkyp8xpf0.js",
+          "size": 30699,
+          "gzipSize": 9379,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "size": 10548,
+          "gzipSize": 4165,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3wgfdvo1rsa44.js",
-          "size": 21353,
-          "gzipSize": 7887,
+          "url": "/_next/static/chunks/223gb2n58fcao.js",
+          "size": 18809,
+          "gzipSize": 5057,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2uu7cc0u2ik2z.js",
-          "size": 170771,
-          "gzipSize": 45667,
+          "url": "/_next/static/chunks/034q74kojemjw.js",
+          "size": 20219,
+          "gzipSize": 7696,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-3ajmtcmdf9xy0.js",
-          "size": 9688,
-          "gzipSize": 3835,
+          "url": "/_next/static/chunks/0sv1xktvv3uua.js",
+          "size": 39717,
+          "gzipSize": 12077,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/1s0se-q5lsl-y.js",
-          "size": 40961,
-          "gzipSize": 12199,
+          "url": "/_next/static/chunks/0_pmeu28keztl.js",
+          "size": 5073,
+          "gzipSize": 1940,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/14oiom9480wcb.js",
-          "size": 4666,
-          "gzipSize": 1768,
+          "url": "/_next/static/chunks/257b-x3-v7mgi.js",
+          "size": 175339,
+          "gzipSize": 48015,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/1vl_euzwg-sgr.js",
+          "size": 228365,
+          "gzipSize": 71936,
           "type": "js"
         }
       ],
@@ -975,75 +975,75 @@
       "path": "/en/pricing",
       "page": "pricing",
       "locale": "en",
-      "totalSize": 571201,
-      "totalGzipSize": 167578,
-      "jsSize": 526282,
-      "jsGzipSize": 157315,
-      "cssSize": 22754,
-      "cssGzipSize": 4798,
-      "htmlSize": 22165,
-      "htmlGzipSize": 5465,
+      "totalSize": 573792,
+      "totalGzipSize": 170839,
+      "jsSize": 529806,
+      "jsGzipSize": 160481,
+      "cssSize": 22487,
+      "cssGzipSize": 4769,
+      "htmlSize": 21499,
+      "htmlGzipSize": 5589,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en/pricing",
-          "size": 22165,
-          "gzipSize": 5465,
+          "size": 21499,
+          "gzipSize": 5589,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2md86jqr13ym4.css",
-          "size": 22754,
-          "gzipSize": 4798,
+          "url": "/_next/static/chunks/2lta0g-zfgkrg.css",
+          "size": 22487,
+          "gzipSize": 4769,
           "type": "css"
         },
         {
-          "url": "/_next/static/chunks/1ipp8g_xypmvy.js",
-          "size": 30377,
-          "gzipSize": 9249,
+          "url": "/_next/static/chunks/08gxzkyp8xpf0.js",
+          "size": 30699,
+          "gzipSize": 9379,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-3ajmtcmdf9xy0.js",
-          "size": 9688,
-          "gzipSize": 3835,
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "size": 10548,
+          "gzipSize": 4165,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2uu7cc0u2ik2z.js",
-          "size": 170771,
-          "gzipSize": 45667,
+          "url": "/_next/static/chunks/034q74kojemjw.js",
+          "size": 20219,
+          "gzipSize": 7696,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/223gb2n58fcao.js",
+          "size": 18809,
+          "gzipSize": 5057,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3wgfdvo1rsa44.js",
-          "size": 21353,
-          "gzipSize": 7887,
+          "url": "/_next/static/chunks/0sv1xktvv3uua.js",
+          "size": 39717,
+          "gzipSize": 12077,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/1s0se-q5lsl-y.js",
-          "size": 40961,
-          "gzipSize": 12199,
+          "url": "/_next/static/chunks/09bao0h5ywt-z.js",
+          "size": 6110,
+          "gzipSize": 2156,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2y5kenlxcsn5d.js",
-          "size": 5703,
-          "gzipSize": 1978,
+          "url": "/_next/static/chunks/257b-x3-v7mgi.js",
+          "size": 175339,
+          "gzipSize": 48015,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/1vl_euzwg-sgr.js",
+          "size": 228365,
+          "gzipSize": 71936,
           "type": "js"
         }
       ],
@@ -1118,75 +1118,75 @@
       "path": "/en/products",
       "page": "products",
       "locale": "en",
-      "totalSize": 570655,
-      "totalGzipSize": 167378,
-      "jsSize": 525725,
-      "jsGzipSize": 157138,
-      "cssSize": 22754,
-      "cssGzipSize": 4798,
-      "htmlSize": 22176,
-      "htmlGzipSize": 5442,
+      "totalSize": 573232,
+      "totalGzipSize": 170648,
+      "jsSize": 529235,
+      "jsGzipSize": 160305,
+      "cssSize": 22487,
+      "cssGzipSize": 4769,
+      "htmlSize": 21510,
+      "htmlGzipSize": 5574,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en/products",
-          "size": 22176,
-          "gzipSize": 5442,
+          "size": 21510,
+          "gzipSize": 5574,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2md86jqr13ym4.css",
-          "size": 22754,
-          "gzipSize": 4798,
+          "url": "/_next/static/chunks/2lta0g-zfgkrg.css",
+          "size": 22487,
+          "gzipSize": 4769,
           "type": "css"
         },
         {
-          "url": "/_next/static/chunks/1ipp8g_xypmvy.js",
-          "size": 30377,
-          "gzipSize": 9249,
+          "url": "/_next/static/chunks/08gxzkyp8xpf0.js",
+          "size": 30699,
+          "gzipSize": 9379,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "size": 10548,
+          "gzipSize": 4165,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-3ajmtcmdf9xy0.js",
-          "size": 9688,
-          "gzipSize": 3835,
+          "url": "/_next/static/chunks/223gb2n58fcao.js",
+          "size": 18809,
+          "gzipSize": 5057,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2uu7cc0u2ik2z.js",
-          "size": 170771,
-          "gzipSize": 45667,
+          "url": "/_next/static/chunks/034q74kojemjw.js",
+          "size": 20219,
+          "gzipSize": 7696,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3wgfdvo1rsa44.js",
-          "size": 21353,
-          "gzipSize": 7887,
+          "url": "/_next/static/chunks/0sv1xktvv3uua.js",
+          "size": 39717,
+          "gzipSize": 12077,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/1s0se-q5lsl-y.js",
-          "size": 40961,
-          "gzipSize": 12199,
+          "url": "/_next/static/chunks/1edknr63wfiw4.js",
+          "size": 5539,
+          "gzipSize": 1980,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fswarzu6p6go.js",
-          "size": 5146,
-          "gzipSize": 1801,
+          "url": "/_next/static/chunks/257b-x3-v7mgi.js",
+          "size": 175339,
+          "gzipSize": 48015,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/1vl_euzwg-sgr.js",
+          "size": 228365,
+          "gzipSize": 71936,
           "type": "js"
         }
       ],
@@ -1269,75 +1269,75 @@
       "path": "/en/settings",
       "page": "settings",
       "locale": "en",
-      "totalSize": 574824,
-      "totalGzipSize": 168073,
-      "jsSize": 529320,
-      "jsGzipSize": 157521,
-      "cssSize": 22754,
-      "cssGzipSize": 4798,
-      "htmlSize": 22750,
-      "htmlGzipSize": 5754,
+      "totalSize": 576900,
+      "totalGzipSize": 171320,
+      "jsSize": 532749,
+      "jsGzipSize": 160678,
+      "cssSize": 22487,
+      "cssGzipSize": 4769,
+      "htmlSize": 21664,
+      "htmlGzipSize": 5873,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en/settings",
-          "size": 22750,
-          "gzipSize": 5754,
+          "size": 21664,
+          "gzipSize": 5873,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2md86jqr13ym4.css",
-          "size": 22754,
-          "gzipSize": 4798,
+          "url": "/_next/static/chunks/2lta0g-zfgkrg.css",
+          "size": 22487,
+          "gzipSize": 4769,
           "type": "css"
         },
         {
-          "url": "/_next/static/chunks/1ipp8g_xypmvy.js",
-          "size": 30377,
-          "gzipSize": 9249,
+          "url": "/_next/static/chunks/08gxzkyp8xpf0.js",
+          "size": 30699,
+          "gzipSize": 9379,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-3ajmtcmdf9xy0.js",
-          "size": 9688,
-          "gzipSize": 3835,
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "size": 10548,
+          "gzipSize": 4165,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/257b-x3-v7mgi.js",
+          "size": 175339,
+          "gzipSize": 48015,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3wgfdvo1rsa44.js",
-          "size": 21353,
-          "gzipSize": 7887,
+          "url": "/_next/static/chunks/1vl_euzwg-sgr.js",
+          "size": 228365,
+          "gzipSize": 71936,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2uu7cc0u2ik2z.js",
-          "size": 170771,
-          "gzipSize": 45667,
+          "url": "/_next/static/chunks/223gb2n58fcao.js",
+          "size": 18809,
+          "gzipSize": 5057,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/034q74kojemjw.js",
+          "size": 20219,
+          "gzipSize": 7696,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/1s0se-q5lsl-y.js",
-          "size": 40961,
-          "gzipSize": 12199,
+          "url": "/_next/static/chunks/0sv1xktvv3uua.js",
+          "size": 39717,
+          "gzipSize": 12077,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/423_k-78lbkqc.js",
-          "size": 8741,
-          "gzipSize": 2184,
+          "url": "/_next/static/chunks/1myf8tzn313d_.js",
+          "size": 9053,
+          "gzipSize": 2353,
           "type": "js"
         }
       ],
@@ -1414,75 +1414,75 @@
       "path": "/en/team",
       "page": "team",
       "locale": "en",
-      "totalSize": 570130,
-      "totalGzipSize": 167539,
-      "jsSize": 525554,
-      "jsGzipSize": 157158,
-      "cssSize": 22754,
-      "cssGzipSize": 4798,
-      "htmlSize": 21822,
-      "htmlGzipSize": 5583,
+      "totalSize": 572721,
+      "totalGzipSize": 170790,
+      "jsSize": 529078,
+      "jsGzipSize": 160318,
+      "cssSize": 22487,
+      "cssGzipSize": 4769,
+      "htmlSize": 21156,
+      "htmlGzipSize": 5703,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en/team",
-          "size": 21822,
-          "gzipSize": 5583,
+          "size": 21156,
+          "gzipSize": 5703,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2md86jqr13ym4.css",
-          "size": 22754,
-          "gzipSize": 4798,
+          "url": "/_next/static/chunks/2lta0g-zfgkrg.css",
+          "size": 22487,
+          "gzipSize": 4769,
           "type": "css"
         },
         {
-          "url": "/_next/static/chunks/1ipp8g_xypmvy.js",
-          "size": 30377,
-          "gzipSize": 9249,
+          "url": "/_next/static/chunks/08gxzkyp8xpf0.js",
+          "size": 30699,
+          "gzipSize": 9379,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2uu7cc0u2ik2z.js",
-          "size": 170771,
-          "gzipSize": 45667,
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "size": 10548,
+          "gzipSize": 4165,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/223gb2n58fcao.js",
+          "size": 18809,
+          "gzipSize": 5057,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-3ajmtcmdf9xy0.js",
-          "size": 9688,
-          "gzipSize": 3835,
+          "url": "/_next/static/chunks/034q74kojemjw.js",
+          "size": 20219,
+          "gzipSize": 7696,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/1s0se-q5lsl-y.js",
-          "size": 40961,
-          "gzipSize": 12199,
+          "url": "/_next/static/chunks/0sv1xktvv3uua.js",
+          "size": 39717,
+          "gzipSize": 12077,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3wgfdvo1rsa44.js",
-          "size": 21353,
-          "gzipSize": 7887,
+          "url": "/_next/static/chunks/03yjklrz_6gq-.js",
+          "size": 5382,
+          "gzipSize": 1993,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3oxsot9yalfi2.js",
-          "size": 4975,
-          "gzipSize": 1821,
+          "url": "/_next/static/chunks/257b-x3-v7mgi.js",
+          "size": 175339,
+          "gzipSize": 48015,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/1vl_euzwg-sgr.js",
+          "size": 228365,
+          "gzipSize": 71936,
           "type": "js"
         }
       ],

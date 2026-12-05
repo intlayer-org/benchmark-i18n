@@ -1,41 +1,41 @@
 {
-  "timestamp": "2026-12-05T04:28:53.111Z",
+  "timestamp": "2026-12-05T19:28:07.294Z",
   "packageName": "nextjs-static-tolgee-app",
   "packages": {
-    "@playwright/test": "1.63.0",
-    "@tailwindcss/postcss": "4.2.4",
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/postcss": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
-    "@tolgee/react": "7.2.0",
-    "@tolgee/web": "7.2.0",
-    "@types/node": "26.4.1",
-    "@types/react": "19.3.0",
+    "@tolgee/react": "7.4.0",
+    "@tolgee/web": "7.4.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.1",
-    "bun": "1.4.2",
-    "eslint": "10.10.0",
-    "eslint-config-next": "16.3.4",
-    "lucide-react": "1.43.0",
-    "next": "16.3.4",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "tailwindcss": "4.3.3",
+    "@vitejs/plugin-react": "6.3.1",
+    "bun": "1.4.5",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.0",
+    "lucide-react": "1.88.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2"
+    "vite": "8.4.1"
   },
   "summary": {
     "totalComponents": 1,
-    "totalUnminifiedBytes": 72164,
-    "totalMinifiedBytes": 46428,
-    "totalGzipBytes": 14691
+    "totalUnminifiedBytes": 72486,
+    "totalMinifiedBytes": 46361,
+    "totalGzipBytes": 14622
   },
   "components": [
     {
       "name": "EmptyComponent.tsx",
       "category": "Synthetic",
-      "unminifiedBytes": 72164,
-      "unminifiedGzipBytes": 18703,
-      "minifiedBytes": 46428,
-      "minifiedGzipBytes": 14691
+      "unminifiedBytes": 72486,
+      "unminifiedGzipBytes": 18698,
+      "minifiedBytes": 46361,
+      "minifiedGzipBytes": 14622
     }
   ]
 }

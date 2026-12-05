@@ -2,8 +2,95 @@
   "library": "paraglide",
   "package": "@inlang/paraglide-js",
   "framework": "tanstack",
-  "totalVersions": 1,
+  "totalVersions": 2,
   "versions": [
+    {
+      "version": "3.5.0",
+      "updatedAt": "2026-12-05T19:33:17.172Z",
+      "inferred": false,
+      "global": {
+        "version": "3.5.0",
+        "libSize": {
+          "status": "ok",
+          "gzip": 1730,
+          "minified": 4066,
+          "unminified": 7494
+        }
+      },
+      "static": {
+        "overallStatus": "partial",
+        "pageBundle": {
+          "status": "ok",
+          "byLocale": {
+            "en": {
+              "jsGzip": {
+                "avg": 134067.3,
+                "median": 132239.5,
+                "min": 128822,
+                "max": 144701
+              },
+              "localeLeakPct": {
+                "avg": 53.60778334725703,
+                "median": 53.1015037593985,
+                "min": 48,
+                "max": 63.1578947368421
+              },
+              "pageLeakPct": {
+                "avg": 0,
+                "median": 0,
+                "min": 0,
+                "max": 0
+              },
+              "otherPageContentLeakPct": {
+                "avg": 0,
+                "median": 0,
+                "min": 0,
+                "max": 0
+              }
+            },
+            "fr": {
+              "jsGzip": {
+                "avg": 134067.3,
+                "median": 132239.5,
+                "min": 128822,
+                "max": 144701
+              },
+              "localeLeakPct": {
+                "avg": 45.86590086326928,
+                "median": 46.8984962406015,
+                "min": 31.57894736842105,
+                "max": 52
+              },
+              "pageLeakPct": {
+                "avg": 0,
+                "median": 0,
+                "min": 0,
+                "max": 0
+              },
+              "otherPageContentLeakPct": {
+                "avg": 0,
+                "median": 0,
+                "min": 0,
+                "max": 0
+              }
+            }
+          },
+          "jsGzipMin": 128822,
+          "jsGzipAvg": 134067.3,
+          "jsGzipMax": 144701,
+          "localeLeakAvgPct": 49.736842105263165,
+          "pageLeakAvgPct": 0,
+          "otherPageContentLeakAvgPct": 0
+        },
+        "components": {
+          "status": "ok",
+          "gzipMin": 2109,
+          "gzipAvg": 5230.59375,
+          "gzipMax": 12639,
+          "count": 32
+        }
+      }
+    },
     {
       "version": "2.25.1",
       "updatedAt": "2026-12-05T04:42:32.825Z",

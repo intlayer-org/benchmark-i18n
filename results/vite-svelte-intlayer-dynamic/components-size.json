@@ -1,296 +1,296 @@
 {
-  "timestamp": "2026-12-05T04:37:23.973Z",
+  "timestamp": "2026-12-05T19:31:57.850Z",
   "packageName": "vite-svelte-intlayer-dynamic",
   "packages": {
-    "@intlayer/svelte-compiler": "9.8.3",
-    "@playwright/test": "1.63.0",
-    "@sveltejs/vite-plugin-svelte": "7.3.0",
+    "@intlayer/svelte-compiler": "9.10.0",
+    "@playwright/test": "1.65.2",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
     "@tailwindcss/typography": "0.5.20",
-    "@tailwindcss/vite": "4.3.3",
-    "@tsconfig/svelte": "5.0.8",
-    "@types/node": "26.4.1",
-    "bun": "1.4.2",
-    "intlayer": "9.8.3",
+    "@tailwindcss/vite": "4.3.5",
+    "@tsconfig/svelte": "5.0.9",
+    "@types/node": "26.6.11",
+    "bun": "1.4.5",
+    "intlayer": "9.10.0",
     "lucide-svelte": "1.0.1",
-    "svelte": "5.57.0",
-    "svelte-check": "4.7.6",
-    "svelte-intlayer": "9.8.3",
-    "tailwindcss": "4.3.3",
+    "svelte": "5.60.2",
+    "svelte-check": "4.7.9",
+    "svelte-intlayer": "9.10.0",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.2.2",
-    "vite-intlayer": "9.8.3"
+    "vite": "8.4.1",
+    "vite-intlayer": "9.10.0"
   },
   "framework": "svelte",
   "summary": {
     "totalComponents": 33,
-    "totalUnminifiedBytes": 927380,
-    "totalMinifiedBytes": 573567,
-    "totalGzipBytes": 196556
+    "totalUnminifiedBytes": 1063380,
+    "totalMinifiedBytes": 651521,
+    "totalGzipBytes": 219269
   },
   "components": [
     {
       "name": "Layout.svelte",
       "category": "Shared",
-      "unminifiedBytes": 46179,
-      "unminifiedGzipBytes": 12056,
-      "minifiedBytes": 31017,
-      "minifiedGzipBytes": 9739
+      "unminifiedBytes": 50077,
+      "unminifiedGzipBytes": 13016,
+      "minifiedBytes": 33342,
+      "minifiedGzipBytes": 10457
     },
     {
       "name": "Header.svelte",
       "category": "Shared",
-      "unminifiedBytes": 38766,
-      "unminifiedGzipBytes": 10667,
-      "minifiedBytes": 25437,
-      "minifiedGzipBytes": 8539
+      "unminifiedBytes": 43051,
+      "unminifiedGzipBytes": 11674,
+      "minifiedBytes": 27951,
+      "minifiedGzipBytes": 9288
     },
     {
       "name": "UnderstandingImpact.svelte",
       "category": "pages",
-      "unminifiedBytes": 30378,
-      "unminifiedGzipBytes": 8567,
-      "minifiedBytes": 19398,
-      "minifiedGzipBytes": 6712
+      "unminifiedBytes": 34641,
+      "unminifiedGzipBytes": 9454,
+      "minifiedBytes": 21830,
+      "minifiedGzipBytes": 7401
     },
     {
       "name": "PreferencesSection.svelte",
       "category": "pages",
-      "unminifiedBytes": 30157,
-      "unminifiedGzipBytes": 8118,
-      "minifiedBytes": 18540,
-      "minifiedGzipBytes": 6292
+      "unminifiedBytes": 34403,
+      "unminifiedGzipBytes": 8993,
+      "minifiedBytes": 20960,
+      "minifiedGzipBytes": 6985
     },
     {
       "name": "BlogList.svelte",
       "category": "pages",
-      "unminifiedBytes": 29307,
-      "unminifiedGzipBytes": 8309,
-      "minifiedBytes": 18480,
-      "minifiedGzipBytes": 6495
+      "unminifiedBytes": 33563,
+      "unminifiedGzipBytes": 9183,
+      "minifiedBytes": 20906,
+      "minifiedGzipBytes": 7183
     },
     {
       "name": "OpenPositions.svelte",
       "category": "pages",
-      "unminifiedBytes": 29282,
-      "unminifiedGzipBytes": 8153,
-      "minifiedBytes": 18372,
-      "minifiedGzipBytes": 6330
+      "unminifiedBytes": 33535,
+      "unminifiedGzipBytes": 9033,
+      "minifiedBytes": 20795,
+      "minifiedGzipBytes": 7021
     },
     {
       "name": "ContactForm.svelte",
       "category": "pages",
-      "unminifiedBytes": 29841,
-      "unminifiedGzipBytes": 7984,
-      "minifiedBytes": 18366,
-      "minifiedGzipBytes": 6170
+      "unminifiedBytes": 34084,
+      "unminifiedGzipBytes": 8848,
+      "minifiedBytes": 20781,
+      "minifiedGzipBytes": 6843
     },
     {
       "name": "Footer.svelte",
       "category": "Shared",
-      "unminifiedBytes": 29503,
-      "unminifiedGzipBytes": 8215,
-      "minifiedBytes": 18245,
-      "minifiedGzipBytes": 6343
+      "unminifiedBytes": 33743,
+      "unminifiedGzipBytes": 9096,
+      "minifiedBytes": 20654,
+      "minifiedGzipBytes": 7027
     },
     {
       "name": "WhyItMatters.svelte",
       "category": "pages",
-      "unminifiedBytes": 28558,
-      "unminifiedGzipBytes": 8003,
-      "minifiedBytes": 17794,
-      "minifiedGzipBytes": 6196
+      "unminifiedBytes": 32802,
+      "unminifiedGzipBytes": 8892,
+      "minifiedBytes": 20208,
+      "minifiedGzipBytes": 6890
     },
     {
       "name": "PricingTiers.svelte",
       "category": "pages",
-      "unminifiedBytes": 28572,
-      "unminifiedGzipBytes": 8058,
-      "minifiedBytes": 17747,
-      "minifiedGzipBytes": 6221
+      "unminifiedBytes": 32823,
+      "unminifiedGzipBytes": 8938,
+      "minifiedBytes": 20168,
+      "minifiedGzipBytes": 6905
     },
     {
       "name": "TeamGrid.svelte",
       "category": "pages",
-      "unminifiedBytes": 28337,
-      "unminifiedGzipBytes": 8069,
-      "minifiedBytes": 17631,
-      "minifiedGzipBytes": 6255
+      "unminifiedBytes": 32586,
+      "unminifiedGzipBytes": 8953,
+      "minifiedBytes": 20050,
+      "minifiedGzipBytes": 6943
     },
     {
       "name": "ProductsGrid.svelte",
       "category": "pages",
-      "unminifiedBytes": 28225,
-      "unminifiedGzipBytes": 7983,
-      "minifiedBytes": 17499,
-      "minifiedGzipBytes": 6180
+      "unminifiedBytes": 32471,
+      "unminifiedGzipBytes": 8867,
+      "minifiedBytes": 19915,
+      "minifiedGzipBytes": 6864
     },
     {
       "name": "ResultsTable.svelte",
       "category": "pages",
-      "unminifiedBytes": 28419,
-      "unminifiedGzipBytes": 7774,
-      "minifiedBytes": 17497,
-      "minifiedGzipBytes": 5928
+      "unminifiedBytes": 32660,
+      "unminifiedGzipBytes": 8660,
+      "minifiedBytes": 19908,
+      "minifiedGzipBytes": 6623
     },
     {
       "name": "ContactHeader.svelte",
       "category": "pages",
-      "unminifiedBytes": 28256,
-      "unminifiedGzipBytes": 7537,
-      "minifiedBytes": 17315,
-      "minifiedGzipBytes": 5731
+      "unminifiedBytes": 32522,
+      "unminifiedGzipBytes": 8539,
+      "minifiedBytes": 19809,
+      "minifiedGzipBytes": 6494
     },
     {
       "name": "PricingHeader.svelte",
       "category": "pages",
-      "unminifiedBytes": 28230,
-      "unminifiedGzipBytes": 7498,
-      "minifiedBytes": 17277,
-      "minifiedGzipBytes": 5696
+      "unminifiedBytes": 32496,
+      "unminifiedGzipBytes": 8497,
+      "minifiedBytes": 19771,
+      "minifiedGzipBytes": 6450
     },
     {
       "name": "CareersHeader.svelte",
       "category": "pages",
-      "unminifiedBytes": 28204,
-      "unminifiedGzipBytes": 7506,
-      "minifiedBytes": 17261,
-      "minifiedGzipBytes": 5700
-    },
-    {
-      "name": "FAQList.svelte",
-      "category": "pages",
-      "unminifiedBytes": 27738,
-      "unminifiedGzipBytes": 8125,
-      "minifiedBytes": 17218,
-      "minifiedGzipBytes": 6320
+      "unminifiedBytes": 32470,
+      "unminifiedGzipBytes": 8507,
+      "minifiedBytes": 19755,
+      "minifiedGzipBytes": 6458
     },
     {
       "name": "ProductsHeader.svelte",
       "category": "pages",
-      "unminifiedBytes": 28153,
-      "unminifiedGzipBytes": 7456,
-      "minifiedBytes": 17208,
-      "minifiedGzipBytes": 5651
+      "unminifiedBytes": 32419,
+      "unminifiedGzipBytes": 8453,
+      "minifiedBytes": 19702,
+      "minifiedGzipBytes": 6412
     },
     {
       "name": "SettingsHeader.svelte",
       "category": "pages",
-      "unminifiedBytes": 28140,
-      "unminifiedGzipBytes": 7457,
-      "minifiedBytes": 17195,
-      "minifiedGzipBytes": 5644
+      "unminifiedBytes": 32406,
+      "unminifiedGzipBytes": 8455,
+      "minifiedBytes": 19689,
+      "minifiedGzipBytes": 6402
+    },
+    {
+      "name": "FAQList.svelte",
+      "category": "pages",
+      "unminifiedBytes": 32001,
+      "unminifiedGzipBytes": 9010,
+      "minifiedBytes": 19651,
+      "minifiedGzipBytes": 7019
     },
     {
       "name": "TeamHeader.svelte",
       "category": "pages",
-      "unminifiedBytes": 28092,
-      "unminifiedGzipBytes": 7481,
-      "minifiedBytes": 17155,
-      "minifiedGzipBytes": 5666
+      "unminifiedBytes": 32358,
+      "unminifiedGzipBytes": 8481,
+      "minifiedBytes": 19649,
+      "minifiedGzipBytes": 6426
     },
     {
       "name": "BlogHeader.svelte",
       "category": "pages",
-      "unminifiedBytes": 28079,
-      "unminifiedGzipBytes": 7461,
-      "minifiedBytes": 17142,
-      "minifiedGzipBytes": 5648
+      "unminifiedBytes": 32345,
+      "unminifiedGzipBytes": 8462,
+      "minifiedBytes": 19636,
+      "minifiedGzipBytes": 6408
     },
     {
       "name": "FAQHeader.svelte",
       "category": "pages",
-      "unminifiedBytes": 28037,
-      "unminifiedGzipBytes": 7460,
-      "minifiedBytes": 17102,
-      "minifiedGzipBytes": 5647
+      "unminifiedBytes": 32303,
+      "unminifiedGzipBytes": 8463,
+      "minifiedBytes": 19596,
+      "minifiedGzipBytes": 6405
     },
     {
       "name": "WhatWeMeasure.svelte",
       "category": "pages",
-      "unminifiedBytes": 27672,
-      "unminifiedGzipBytes": 7881,
-      "minifiedBytes": 17042,
-      "minifiedGzipBytes": 6069
+      "unminifiedBytes": 31926,
+      "unminifiedGzipBytes": 8775,
+      "minifiedBytes": 19466,
+      "minifiedGzipBytes": 6765
     },
     {
       "name": "ThemeToggle.svelte",
       "category": "Shared",
-      "unminifiedBytes": 27457,
-      "unminifiedGzipBytes": 7614,
-      "minifiedBytes": 16631,
-      "minifiedGzipBytes": 5770
+      "unminifiedBytes": 31694,
+      "unminifiedGzipBytes": 8488,
+      "minifiedBytes": 19038,
+      "minifiedGzipBytes": 6447
     },
     {
       "name": "AboutGrid.svelte",
       "category": "pages",
-      "unminifiedBytes": 26896,
-      "unminifiedGzipBytes": 7612,
-      "minifiedBytes": 16358,
-      "minifiedGzipBytes": 5814
+      "unminifiedBytes": 31135,
+      "unminifiedGzipBytes": 8502,
+      "minifiedBytes": 18767,
+      "minifiedGzipBytes": 6507
     },
     {
       "name": "Hero.svelte",
       "category": "pages",
-      "unminifiedBytes": 26518,
-      "unminifiedGzipBytes": 7372,
-      "minifiedBytes": 16172,
-      "minifiedGzipBytes": 5707
+      "unminifiedBytes": 31039,
+      "unminifiedGzipBytes": 8386,
+      "minifiedBytes": 18593,
+      "minifiedGzipBytes": 6405
     },
     {
       "name": "ApiAccessSection.svelte",
       "category": "pages",
-      "unminifiedBytes": 26606,
-      "unminifiedGzipBytes": 7390,
-      "minifiedBytes": 16036,
-      "minifiedGzipBytes": 5605
+      "unminifiedBytes": 30841,
+      "unminifiedGzipBytes": 8270,
+      "minifiedBytes": 18441,
+      "minifiedGzipBytes": 6298
     },
     {
       "name": "ProfileSection.svelte",
       "category": "pages",
-      "unminifiedBytes": 26554,
-      "unminifiedGzipBytes": 7314,
-      "minifiedBytes": 16008,
-      "minifiedGzipBytes": 5531
+      "unminifiedBytes": 30788,
+      "unminifiedGzipBytes": 8193,
+      "minifiedBytes": 18412,
+      "minifiedGzipBytes": 6216
     },
     {
       "name": "CareersBenefits.svelte",
       "category": "pages",
-      "unminifiedBytes": 26352,
-      "unminifiedGzipBytes": 7345,
-      "minifiedBytes": 15814,
-      "minifiedGzipBytes": 5544
+      "unminifiedBytes": 30588,
+      "unminifiedGzipBytes": 8225,
+      "minifiedBytes": 18220,
+      "minifiedGzipBytes": 6234
     },
     {
       "name": "AboutHeader.svelte",
       "category": "pages",
-      "unminifiedBytes": 26177,
-      "unminifiedGzipBytes": 7271,
-      "minifiedBytes": 15657,
-      "minifiedGzipBytes": 5502
+      "unminifiedBytes": 30410,
+      "unminifiedGzipBytes": 8159,
+      "minifiedBytes": 18060,
+      "minifiedGzipBytes": 6191
     },
     {
       "name": "SettingsFooter.svelte",
       "category": "pages",
-      "unminifiedBytes": 25811,
-      "unminifiedGzipBytes": 7147,
-      "minifiedBytes": 15350,
-      "minifiedGzipBytes": 5364
+      "unminifiedBytes": 30044,
+      "unminifiedGzipBytes": 8027,
+      "minifiedBytes": 17753,
+      "minifiedGzipBytes": 6057
     },
     {
       "name": "MockBanner.svelte",
       "category": "Shared",
-      "unminifiedBytes": 25362,
-      "unminifiedGzipBytes": 7071,
-      "minifiedBytes": 14979,
-      "minifiedGzipBytes": 5298
+      "unminifiedBytes": 29592,
+      "unminifiedGzipBytes": 7953,
+      "minifiedBytes": 17379,
+      "minifiedGzipBytes": 5988
     },
     {
       "name": "LocaleSwitcher.svelte",
       "category": "Shared",
-      "unminifiedBytes": 3522,
-      "unminifiedGzipBytes": 1470,
-      "minifiedBytes": 2624,
-      "minifiedGzipBytes": 1249
+      "unminifiedBytes": 3564,
+      "unminifiedGzipBytes": 1483,
+      "minifiedBytes": 2666,
+      "minifiedGzipBytes": 1257
     }
   ]
 }
