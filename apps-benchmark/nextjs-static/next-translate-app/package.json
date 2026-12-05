@@ -19,26 +19,26 @@
   },
   "dependencies": {
     "@tailwindcss/typography": "^0.5.20",
-    "lucide-react": "^1.43.0",
-    "next": "16.3.4",
+    "lucide-react": "^1.88.0",
+    "next": "16.5.0",
     "next-translate": "^3.2.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.63.0",
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^26",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.1",
-    "bun": "^1.4.2",
+    "@vitejs/plugin-react": "^6.3.1",
+    "bun": "^1.4.5",
     "eslint": "^10",
-    "eslint-config-next": "16.3.4",
-    "next-translate-plugin": "^3.1.2",
+    "eslint-config-next": "16.5.0",
+    "next-translate-plugin": "^3.2.0",
     "tailwindcss": "^4",
     "test-utils": "workspace:*",
     "typescript": "^7",
-    "vite": "^8.2.2"
+    "vite": "^8.4.1"
   }
 }

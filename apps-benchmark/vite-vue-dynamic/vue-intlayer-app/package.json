@@ -16,26 +16,26 @@
     "test:content": "npx playwright test content-consistency.test.ts"
   },
   "dependencies": {
-    "intlayer": "^9.8.3",
+    "intlayer": "^9.10.0",
     "lucide-vue-next": "^1.0.0",
-    "vue": "^3.5.42",
-    "vue-intlayer": "^9.8.3",
-    "vue-router": "^5.3.1"
+    "vue": "^3.5.47",
+    "vue-intlayer": "^9.10.0",
+    "vue-router": "^5.6.1"
   },
   "devDependencies": {
-    "@intlayer/vue-compiler": "^9.8.3",
-    "@playwright/test": "^1.63.0",
+    "@intlayer/vue-compiler": "^9.10.0",
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/typography": "^0.5.20",
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26",
-    "@vitejs/plugin-vue": "^6.0.8",
+    "@vitejs/plugin-vue": "^6.1.1",
     "@vue/tsconfig": "^0.9.1",
-    "rollup-plugin-visualizer": "^7.1.1",
-    "tailwindcss": "^4.3.3",
+    "rollup-plugin-visualizer": "^7.3.0",
+    "tailwindcss": "^4.3.5",
     "test-utils": "workspace:*",
     "typescript": "~7.0.2",
-    "vite": "^8.2.2",
-    "vite-intlayer": "^9.8.3",
-    "vue-tsc": "^3.3.11"
+    "vite": "^8.4.1",
+    "vite-intlayer": "^9.10.0",
+    "vue-tsc": "^3.4.0"
   }
 }

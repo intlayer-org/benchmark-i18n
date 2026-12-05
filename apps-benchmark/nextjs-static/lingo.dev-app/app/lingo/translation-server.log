@@ -978,3 +978,28 @@
 2026-09-09T18:37:56.566Z [INFO] [Lingo.dev] Translating all 246 entries to ko
 2026-09-09T18:37:56.568Z [INFO] [Lingo.dev] Translating all 246 entries to ru
 2026-09-09T18:37:56.573Z [INFO] [Lingo.dev] Translation server stopped
+2026-12-05T18:47:34.382Z [INFO] [Lingo.dev] 🔧 Initializing translator...
+2026-12-05T18:47:34.805Z [DEBUG] [Lingo.dev] Starting translation server on port 60000
+2026-12-05T18:47:34.810Z [INFO] [Lingo.dev] Translation server listening on http://127.0.0.1:60000
+2026-12-05T18:47:34.811Z [INFO] [Lingo.dev] WebSocket server initialized
+2026-12-05T18:47:34.818Z [DEBUG] [Lingo.dev] Reloaded metadata: 246 entries
+2026-12-05T18:47:34.818Z [DEBUG] [Lingo.dev] Reloaded metadata: 246 entries
+2026-12-05T18:47:34.978Z [DEBUG] [Lingo.dev] Reloaded metadata: 246 entries
+2026-12-05T18:47:35.002Z [DEBUG] [Lingo.dev] Reloaded metadata: 246 entries
+2026-12-05T18:47:35.003Z [DEBUG] [Lingo.dev] Reloaded metadata: 246 entries
+2026-12-05T18:47:35.007Z [DEBUG] [Lingo.dev] Reloaded metadata: 246 entries
+2026-12-05T18:47:35.008Z [DEBUG] [Lingo.dev] Reloaded metadata: 246 entries
+2026-12-05T18:47:35.016Z [DEBUG] [Lingo.dev] Reloaded metadata: 246 entries
+2026-12-05T18:47:35.023Z [DEBUG] [Lingo.dev] Reloaded metadata: 246 entries
+2026-12-05T18:47:35.039Z [DEBUG] [Lingo.dev] Reloaded metadata: 246 entries
+2026-12-05T18:47:35.043Z [INFO] [Lingo.dev] Translating all 246 entries to en
+2026-12-05T18:47:35.049Z [INFO] [Lingo.dev] Translating all 246 entries to fr
+2026-12-05T18:47:35.060Z [INFO] [Lingo.dev] Translating all 246 entries to es
+2026-12-05T18:47:35.067Z [INFO] [Lingo.dev] Translating all 246 entries to de
+2026-12-05T18:47:35.069Z [INFO] [Lingo.dev] Translating all 246 entries to it
+2026-12-05T18:47:35.075Z [INFO] [Lingo.dev] Translating all 246 entries to pt
+2026-12-05T18:47:35.077Z [INFO] [Lingo.dev] Translating all 246 entries to zh
+2026-12-05T18:47:35.077Z [INFO] [Lingo.dev] Translating all 246 entries to ja
+2026-12-05T18:47:35.348Z [INFO] [Lingo.dev] Translating all 246 entries to ko
+2026-12-05T18:47:35.350Z [INFO] [Lingo.dev] Translating all 246 entries to ru
+2026-12-05T18:47:35.365Z [INFO] [Lingo.dev] Translation server stopped

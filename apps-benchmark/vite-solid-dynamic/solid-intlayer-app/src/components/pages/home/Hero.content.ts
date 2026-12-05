@@ -2,6 +2,7 @@ import { t, type Dictionary } from 'intlayer';
 
 const heroContent: Dictionary = {
   key: 'hero',
+
   content: {
     title: t({
       en: 'i18n Benchmark',
@@ -68,6 +69,8 @@ const heroContent: Dictionary = {
       ru: 'Главная',
     }),
   },
+
+  componentFilePath: "src/components/pages/home/Hero.tsx"
 };
 
 export default heroContent;

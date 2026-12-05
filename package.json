@@ -1,7 +1,7 @@
 {
   "name": "benchmark-bloom",
   "version": "1.0.0",
-  "packageManager": "bun@1.4.2",
+  "packageManager": "bun@1.4.5",
   "main": "index.js",
   "author": "",
   "license": "ISC",
@@ -77,10 +77,10 @@
     "rebuild-and-test:intlayer": "bun scripts/rebuild-and-test-intlayer.ts"
   },
   "dependencies": {
-    "@biomejs/biome": "2.5.12"
+    "@biomejs/biome": "2.6.10"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.2",
-    "turbo": "^2.10.12"
+    "@types/bun": "^1.4.5",
+    "turbo": "^2.11.13"
   }
 }

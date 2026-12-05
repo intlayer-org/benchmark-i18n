@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.4.10/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "vcs": {
     "enabled": true,
     "clientKind": "git",
@@ -21,7 +21,7 @@
   "linter": {
     "enabled": true,
     "rules": {
-      "recommended": true,
+      "preset": "recommended",
       "correctness": {
         "noUnusedVariables": "warn",
         "useExhaustiveDependencies": "off",
@@ -80,12 +80,9 @@
         "useAriaPropsSupportedByRole": "warn"
       },
       "nursery": {
-        "useSortedClasses": {
+        "useTailwindSortedClasses": {
           "level": "warn",
-          "fix": "safe",
-          "options": {
-            "functions": ["cva", "cn", "clsx"]
-          }
+          "fix": "safe"
         }
       }
     }
@@ -124,5 +121,6 @@
         "organizeImports": "on"
       }
     }
-  }
+  },
+  "tailwind": { "mergeFunctions": ["cn", "clsx"], "variantFunctions": ["cva"] }
 }

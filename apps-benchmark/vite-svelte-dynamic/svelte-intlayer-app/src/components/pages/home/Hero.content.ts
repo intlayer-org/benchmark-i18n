@@ -2,6 +2,7 @@ import { t, type Dictionary } from "intlayer";
 
 const heroContent: Dictionary = {
   key: "hero",
+
   content: {
     title: t({
       en: 'i18n Benchmark',
@@ -64,6 +65,8 @@ const heroContent: Dictionary = {
       ru: 'Главный баннер',
     }),
   },
+
+  componentFilePath: "src/components/pages/home/Hero.svelte"
 };
 
 export default heroContent;

@@ -10,7 +10,7 @@
     "report": "bun src/report.ts"
   },
   "devDependencies": {
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.65.2",
     "source-map-explorer": "^2.5.3",
     "test-utils": "workspace:*"
   }

@@ -8,7 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Package manager & tooling
 
-- **Bun** (`bun@1.4.2`) — package manager and script runner
+- **Bun** (`bun@1.4.5`) — package manager and script runner
 - **Turbo** — orchestrates builds and tests sequentially (`--concurrency=1`) to keep benchmark conditions reproducible
 - **Biome** — linting and formatting (`biome.json` at root)
 - **Playwright** — browser automation for all test categories

@@ -2,6 +2,7 @@ import { t, type Dictionary } from "intlayer";
 
 const headerContent: Dictionary = {
   key: "header",
+
   content: {
     home: t({
       en: 'Home',
@@ -173,6 +174,8 @@ const headerContent: Dictionary = {
       ru: 'Заголовок',
     }),
   },
+
+  componentFilePath: "src/components/Header.vue"
 };
 
 export default headerContent;
