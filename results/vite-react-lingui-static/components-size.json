@@ -1,6 +1,33 @@
 {
-  "timestamp": "2026-09-28T00:50:01.117Z",
+  "timestamp": "2026-12-05T04:40:54.674Z",
   "packageName": "vite-react-lingui-static",
+  "packages": {
+    "@lingui/babel-plugin-lingui-macro": "6.6.0",
+    "@lingui/cli": "6.6.0",
+    "@lingui/core": "6.6.0",
+    "@lingui/format-json": "6.6.0",
+    "@lingui/react": "6.6.0",
+    "@lingui/vite-plugin": "6.6.0",
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "bun": "1.4.2",
+    "jsdom": "30.0.1",
+    "lucide-react": "1.43.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-router-dom": "7.14.2",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2"
+  },
   "summary": {
     "totalComponents": 60,
     "totalUnminifiedBytes": 17872828,
@@ -465,14 +492,6 @@
       "minifiedGzipBytes": 20
     },
     {
-      "name": "LocaleSwitcher.tsx",
-      "category": "Shared",
-      "unminifiedBytes": 0,
-      "unminifiedGzipBytes": 20,
-      "minifiedBytes": 0,
-      "minifiedGzipBytes": 20
-    },
-    {
       "name": "Layout.tsx",
       "category": "Shared",
       "unminifiedBytes": 0,
@@ -482,6 +501,14 @@
     },
     {
       "name": "Header.tsx",
+      "category": "Shared",
+      "unminifiedBytes": 0,
+      "unminifiedGzipBytes": 20,
+      "minifiedBytes": 0,
+      "minifiedGzipBytes": 20
+    },
+    {
+      "name": "LocaleSwitcher.tsx",
       "category": "Shared",
       "unminifiedBytes": 0,
       "unminifiedGzipBytes": 20,

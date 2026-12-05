@@ -1,0 +1,1860 @@
+{
+  "app": "vite-vue-fluent-vue-scoped-dynamic",
+  "locale": "fr",
+  "timestamp": "2026-12-05T04:40:11.952Z",
+  "packages": {
+    "@fluent/bundle": "0.19.1",
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "26.4.1",
+    "@vitejs/plugin-vue": "6.0.8",
+    "@vue/tsconfig": "0.9.1",
+    "fluent-vue": "3.8.2",
+    "lucide-vue-next": "1.0.0",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "unplugin-fluent-vue": "1.4.1",
+    "vite": "8.2.2",
+    "vue": "3.5.42",
+    "vue-router": "5.3.1"
+  },
+  "fingerprintCounts": {
+    "locale": {
+      "en": 99,
+      "fr": 114
+    },
+    "page": {
+      "home": 25,
+      "about": 14,
+      "blog": 13,
+      "careers": 13,
+      "contact": 2,
+      "faq": 10,
+      "pricing": 9,
+      "products": 10,
+      "settings": 6,
+      "team": 10
+    }
+  },
+  "results": [
+    {
+      "path": "/fr/",
+      "page": "home",
+      "locale": "fr",
+      "totalSize": 177714,
+      "totalGzipSize": 59750,
+      "jsSize": 150979,
+      "jsGzipSize": 53886,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 623,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/fr/",
+          "size": 1342,
+          "gzipSize": 623,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-l8pL0tVZ.js",
+          "size": 138695,
+          "gzipSize": 48693,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-Hwtc9Vn6.js",
+          "size": 176,
+          "gzipSize": 143,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-Ctoa4g4g.js",
+          "size": 314,
+          "gzipSize": 209,
+          "type": "js"
+        },
+        {
+          "url": "/assets/theme-toggle-CFRJkL-O.js",
+          "size": 321,
+          "gzipSize": 183,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-DYet1HYC.js",
+          "size": 531,
+          "gzipSize": 342,
+          "type": "js"
+        },
+        {
+          "url": "/assets/mock-banner-E51N6C8f.js",
+          "size": 197,
+          "gzipSize": 180,
+          "type": "js"
+        },
+        {
+          "url": "/assets/not-found-DYKyf9Hn.js",
+          "size": 144,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/home-n4P3DPrz.js",
+          "size": 4671,
+          "gzipSize": 1855,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Hero-D9NK0Ul9.js",
+          "size": 875,
+          "gzipSize": 470,
+          "type": "js"
+        },
+        {
+          "url": "/assets/WhyItMatters-Cu9n5IJn.js",
+          "size": 1229,
+          "gzipSize": 439,
+          "type": "js"
+        },
+        {
+          "url": "/assets/UnderstandingImpact-Cdr9k7Pg.js",
+          "size": 2125,
+          "gzipSize": 581,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ResultsTable-CceCYq9_.js",
+          "size": 1701,
+          "gzipSize": 653,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 0,
+          "found": []
+        },
+        "fr": {
+          "count": 20,
+          "found": [
+            "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
+            "pourquoi ces métriques comptent",
+            "le bundle est l'ensemble des données livrées à chaque utilisateur dans le monde. un bundle plus lourd implique des temps de téléchargement plus longs — surtout sur des connexions 3g lentes encore très répandues. les bibliothèques i18n ont des poids très variables : de quelques kilo-octets à des dizaines de kilo-octets de code d'exécution, sans compter les fichiers de traduction.",
+            "rendu et hydratation",
+            "brancher un gros dictionnaire json sur chaque composant crée une dépendance cachée : tout changement de contexte de traduction peut déclencher des re-rendus sur tout l'arbre. lors de l'hydratation ssr, analyser et attacher d'immenses objets de traduction ajoute de la latence avant que la page soit interactive — impact direct sur le time to interactive (tti).",
+            "chargement dynamique",
+            "charger toutes les traductions d'un coup surdimensionne la charge initiale. le chargement paresseux découpe les traductions par route ou espace de noms et n'envoie que le nécessaire. il introduit pourtant ses propres compromis : requêtes en cascade, flash de contenu non traduit et complexité du cache. il faut mesurer les deux approches.",
+            "pourquoi un unique gros json peut nuire aux performances",
+            "beaucoup de bibliothèques i18n stockent les traductions dans un seul objet json fourni via le contexte react. lorsqu'il est volumineux (milliers de clés), chaque composant qui consomme des traductions garde une référence à tout le dictionnaire. cela signifie :",
+            "le json doit être analysé à chaque chargement de page — en bloquant le thread principal.",
+            "les architectures fondées sur le contexte peuvent provoquer des re-rendus en cascade quand la langue change, car chaque consommateur est notifié même si ses clés n'ont pas changé.",
+            "lors du rendu serveur, tout le dictionnaire est sérialisé dans le html, alourdissant le document à télécharger et à hydrater.",
+            "les compromis du chargement dynamique",
+            "découper les traductions par route ou espace de noms réduit fortement la charge initiale, mais pose de nouveaux défis :",
+            "ce que mesure ce benchmark",
+            "cette appli de test offre un environnement contrôlé — 10 pages au contenu réaliste — pour comparer les bibliothèques i18n sur trois axes : le poids ajouté au bundle javascript, le temps passé à analyser et afficher le texte traduit, et l'efficacité du découpage de code et du chargement paresseux. chaque bibliothèque est intégrée dans la même base pour des résultats comparables.",
+            "exemple de résultats",
+            "une application de test open source pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, le temps de chargement et la réactivité de l'application.",
+            "benchmark i18n — projet open-source. construit avec vue, vite et un routeur côté client.",
+            "⚠️ cette page contient des données fictives à des fins de benchmark uniquement. elle n'est liée à aucune activité commerciale ou service réel."
+          ]
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 17,
+          "found": [
+            "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
+            "pourquoi ces métriques comptent",
+            "le bundle est l'ensemble des données livrées à chaque utilisateur dans le monde. un bundle plus lourd implique des temps de téléchargement plus longs — surtout sur des connexions 3g lentes encore très répandues. les bibliothèques i18n ont des poids très variables : de quelques kilo-octets à des dizaines de kilo-octets de code d'exécution, sans compter les fichiers de traduction.",
+            "rendu et hydratation",
+            "brancher un gros dictionnaire json sur chaque composant crée une dépendance cachée : tout changement de contexte de traduction peut déclencher des re-rendus sur tout l'arbre. lors de l'hydratation ssr, analyser et attacher d'immenses objets de traduction ajoute de la latence avant que la page soit interactive — impact direct sur le time to interactive (tti).",
+            "chargement dynamique",
+            "charger toutes les traductions d'un coup surdimensionne la charge initiale. le chargement paresseux découpe les traductions par route ou espace de noms et n'envoie que le nécessaire. il introduit pourtant ses propres compromis : requêtes en cascade, flash de contenu non traduit et complexité du cache. il faut mesurer les deux approches.",
+            "pourquoi un unique gros json peut nuire aux performances",
+            "beaucoup de bibliothèques i18n stockent les traductions dans un seul objet json fourni via le contexte react. lorsqu'il est volumineux (milliers de clés), chaque composant qui consomme des traductions garde une référence à tout le dictionnaire. cela signifie :",
+            "le json doit être analysé à chaque chargement de page — en bloquant le thread principal.",
+            "les architectures fondées sur le contexte peuvent provoquer des re-rendus en cascade quand la langue change, car chaque consommateur est notifié même si ses clés n'ont pas changé.",
+            "lors du rendu serveur, tout le dictionnaire est sérialisé dans le html, alourdissant le document à télécharger et à hydrater.",
+            "les compromis du chargement dynamique",
+            "découper les traductions par route ou espace de noms réduit fortement la charge initiale, mais pose de nouveaux défis :",
+            "ce que mesure ce benchmark",
+            "cette appli de test offre un environnement contrôlé — 10 pages au contenu réaliste — pour comparer les bibliothèques i18n sur trois axes : le poids ajouté au bundle javascript, le temps passé à analyser et afficher le texte traduit, et l'efficacité du découpage de code et du chargement paresseux. chaque bibliothèque est intégrée dans la même base pour des résultats comparables.",
+            "exemple de résultats"
+          ]
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/fr/about",
+      "page": "about",
+      "locale": "fr",
+      "totalSize": 173180,
+      "totalGzipSize": 58608,
+      "jsSize": 146445,
+      "jsGzipSize": 52744,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 623,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/fr/about",
+          "size": 1342,
+          "gzipSize": 623,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-l8pL0tVZ.js",
+          "size": 138695,
+          "gzipSize": 48693,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-Hwtc9Vn6.js",
+          "size": 176,
+          "gzipSize": 143,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-Ctoa4g4g.js",
+          "size": 314,
+          "gzipSize": 209,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-DYet1HYC.js",
+          "size": 531,
+          "gzipSize": 342,
+          "type": "js"
+        },
+        {
+          "url": "/assets/theme-toggle-CFRJkL-O.js",
+          "size": 321,
+          "gzipSize": 183,
+          "type": "js"
+        },
+        {
+          "url": "/assets/not-found-DYKyf9Hn.js",
+          "size": 144,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/mock-banner-E51N6C8f.js",
+          "size": 197,
+          "gzipSize": 180,
+          "type": "js"
+        },
+        {
+          "url": "/assets/about-Bv0mrnkx.js",
+          "size": 2600,
+          "gzipSize": 1189,
+          "type": "js"
+        },
+        {
+          "url": "/assets/About-CtceY_dm.js",
+          "size": 1099,
+          "gzipSize": 484,
+          "type": "js"
+        },
+        {
+          "url": "/assets/AboutHeader-ZwgaiVkQ.js",
+          "size": 414,
+          "gzipSize": 285,
+          "type": "js"
+        },
+        {
+          "url": "/assets/AboutGrid-Coy-repx.js",
+          "size": 777,
+          "gzipSize": 373,
+          "type": "js"
+        },
+        {
+          "url": "/assets/WhatWeMeasure-C6A4KGPn.js",
+          "size": 1177,
+          "gzipSize": 525,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 0,
+          "found": []
+        },
+        "fr": {
+          "count": 17,
+          "found": [
+            "une application de test open source pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, le temps de chargement et la réactivité de l'application.",
+            "benchmark i18n — projet open-source. construit avec vue, vite et un routeur côté client.",
+            "à propos de ce benchmark",
+            "il s'agit d'une application de test open source — pas d'un produit ni d'une entreprise. elle sert uniquement de base multi-pages réaliste où différentes bibliothèques i18n peuvent être intégrées et mesurées dans les mêmes conditions.",
+            "pourquoi ce projet existe",
+            "choisir une bibliothèque i18n est une décision d'architecture à long terme. beaucoup de comparatifs insistent sur l'ergonomie d'api, mais peu mesurent le coût performance : poids ajouté au bundle ? impact sur le rendu avec des milliers de clés ? le chargement paresseux aide-t-il vraiment ou déplace-t-il seulement le coût ? ce benchmark répond avec des données réelles.",
+            "la même application 10 pages est construite pour chaque bibliothèque. nous mesurons le bundle de production (rollup-plugin-visualizer), lançons des audits lighthouse et utilisons le profilage pour capturer le rendu lors des changements de langue. tout s'exécute en ci sur du matériel homogène pour des résultats reproductibles.",
+            "ce que nous mesurons",
+            "impact sur la taille du bundle",
+            "les octets javascript supplémentaires envoyés aux utilisateurs lorsque la bibliothèque i18n et ses fichiers sont inclus — impact direct sur les réseaux lents.",
+            "temps supplémentaire ajouté au cycle de rendu. les bibliothèques qui injectent les traductions via un seul provider de contexte peuvent provoquer des re-rendus inutiles.",
+            "en ssr, les données de traduction sont sérialisées dans le html. de gros dictionnaires alourdissent la page et ralentissent l'hydratation.",
+            "efficacité du chargement paresseux",
+            "le découpage par route ou espace de noms réduit-il vraiment la charge initiale, et quels compromis cela introduit (cascade, fouc, cache) ?",
+            "vitesse de changement de langue",
+            "à quelle vitesse l'application peut basculer de langue à l'exécution — récupération des traductions, re-rendu, mise à jour du dom.",
+            "⚠️ cette page contient des données fictives à des fins de benchmark uniquement. elle n'est liée à aucune activité commerciale ou service réel."
+          ]
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 14,
+          "found": [
+            "à propos de ce benchmark",
+            "il s'agit d'une application de test open source — pas d'un produit ni d'une entreprise. elle sert uniquement de base multi-pages réaliste où différentes bibliothèques i18n peuvent être intégrées et mesurées dans les mêmes conditions.",
+            "pourquoi ce projet existe",
+            "choisir une bibliothèque i18n est une décision d'architecture à long terme. beaucoup de comparatifs insistent sur l'ergonomie d'api, mais peu mesurent le coût performance : poids ajouté au bundle ? impact sur le rendu avec des milliers de clés ? le chargement paresseux aide-t-il vraiment ou déplace-t-il seulement le coût ? ce benchmark répond avec des données réelles.",
+            "la même application 10 pages est construite pour chaque bibliothèque. nous mesurons le bundle de production (rollup-plugin-visualizer), lançons des audits lighthouse et utilisons le profilage pour capturer le rendu lors des changements de langue. tout s'exécute en ci sur du matériel homogène pour des résultats reproductibles.",
+            "ce que nous mesurons",
+            "impact sur la taille du bundle",
+            "les octets javascript supplémentaires envoyés aux utilisateurs lorsque la bibliothèque i18n et ses fichiers sont inclus — impact direct sur les réseaux lents.",
+            "temps supplémentaire ajouté au cycle de rendu. les bibliothèques qui injectent les traductions via un seul provider de contexte peuvent provoquer des re-rendus inutiles.",
+            "en ssr, les données de traduction sont sérialisées dans le html. de gros dictionnaires alourdissent la page et ralentissent l'hydratation.",
+            "efficacité du chargement paresseux",
+            "le découpage par route ou espace de noms réduit-il vraiment la charge initiale, et quels compromis cela introduit (cascade, fouc, cache) ?",
+            "vitesse de changement de langue",
+            "à quelle vitesse l'application peut basculer de langue à l'exécution — récupération des traductions, re-rendu, mise à jour du dom."
+          ]
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/fr/blog",
+      "page": "blog",
+      "locale": "fr",
+      "totalSize": 171574,
+      "totalGzipSize": 58117,
+      "jsSize": 144839,
+      "jsGzipSize": 52253,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 623,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/fr/blog",
+          "size": 1342,
+          "gzipSize": 623,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-l8pL0tVZ.js",
+          "size": 138695,
+          "gzipSize": 48693,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-Hwtc9Vn6.js",
+          "size": 176,
+          "gzipSize": 143,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-Ctoa4g4g.js",
+          "size": 314,
+          "gzipSize": 209,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-DYet1HYC.js",
+          "size": 531,
+          "gzipSize": 342,
+          "type": "js"
+        },
+        {
+          "url": "/assets/theme-toggle-CFRJkL-O.js",
+          "size": 321,
+          "gzipSize": 183,
+          "type": "js"
+        },
+        {
+          "url": "/assets/mock-banner-E51N6C8f.js",
+          "size": 197,
+          "gzipSize": 180,
+          "type": "js"
+        },
+        {
+          "url": "/assets/not-found-DYKyf9Hn.js",
+          "size": 144,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/blog-BYdMll_-.js",
+          "size": 1773,
+          "gzipSize": 792,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Blog-BbiQlWu2.js",
+          "size": 879,
+          "gzipSize": 459,
+          "type": "js"
+        },
+        {
+          "url": "/assets/BlogHeader-CiA4Dxg5.js",
+          "size": 435,
+          "gzipSize": 301,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-Cc7tcgZf.js",
+          "size": 309,
+          "gzipSize": 240,
+          "type": "js"
+        },
+        {
+          "url": "/assets/BlogList-Dp4_kYjz.js",
+          "size": 1065,
+          "gzipSize": 573,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 0,
+          "found": []
+        },
+        "fr": {
+          "count": 16,
+          "found": [
+            "une application de test open source pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, le temps de chargement et la réactivité de l'application.",
+            "benchmark i18n — projet open-source. construit avec vue, vite et un routeur côté client.",
+            "⚠️ cette page contient des données fictives à des fins de benchmark uniquement. elle n'est liée à aucune activité commerciale ou service réel.",
+            "articles, tutoriels et analyses de la communauté i18n.",
+            "comparer les bibliothèques i18n en 2026 : plongée détaillée",
+            "nous avons testé 12 bibliothèques sur la perf, la taille du bundle et l'expérience développeur. voici les résultats surprenants.",
+            "réduire votre bundle i18n de 60 %",
+            "stratégies concrètes : chargement paresseux, découpage et optimisations à la compilation.",
+            "état de l'internationalisation dans l'écosystème react",
+            "panorama des tendances, patterns émergents et préférences de la communauté.",
+            "migrer de react-i18next vers lingui",
+            "guide pas à pas pour migrer une app en production avec 50 000 clés de traduction.",
+            "server components et i18n : qu'est-ce qui change ?",
+            "les react server components introduisent de nouveaux motifs pour l'i18n.",
+            "méthodologie de benchmark : comment nous testons",
+            "transparence sur l'environnement de test, les méthodes statistiques et la reproductibilité."
+          ]
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 13,
+          "found": [
+            "articles, tutoriels et analyses de la communauté i18n.",
+            "comparer les bibliothèques i18n en 2026 : plongée détaillée",
+            "nous avons testé 12 bibliothèques sur la perf, la taille du bundle et l'expérience développeur. voici les résultats surprenants.",
+            "réduire votre bundle i18n de 60 %",
+            "stratégies concrètes : chargement paresseux, découpage et optimisations à la compilation.",
+            "état de l'internationalisation dans l'écosystème react",
+            "panorama des tendances, patterns émergents et préférences de la communauté.",
+            "migrer de react-i18next vers lingui",
+            "guide pas à pas pour migrer une app en production avec 50 000 clés de traduction.",
+            "server components et i18n : qu'est-ce qui change ?",
+            "les react server components introduisent de nouveaux motifs pour l'i18n.",
+            "méthodologie de benchmark : comment nous testons",
+            "transparence sur l'environnement de test, les méthodes statistiques et la reproductibilité."
+          ]
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/fr/careers",
+      "page": "careers",
+      "locale": "fr",
+      "totalSize": 173688,
+      "totalGzipSize": 58754,
+      "jsSize": 146953,
+      "jsGzipSize": 52890,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 623,
+      "fileCount": 15,
+      "jsFileCount": 13,
+      "bundleFiles": [
+        {
+          "url": "/fr/careers",
+          "size": 1342,
+          "gzipSize": 623,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-l8pL0tVZ.js",
+          "size": 138695,
+          "gzipSize": 48693,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-Hwtc9Vn6.js",
+          "size": 176,
+          "gzipSize": 143,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-Ctoa4g4g.js",
+          "size": 314,
+          "gzipSize": 209,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-DYet1HYC.js",
+          "size": 531,
+          "gzipSize": 342,
+          "type": "js"
+        },
+        {
+          "url": "/assets/theme-toggle-CFRJkL-O.js",
+          "size": 321,
+          "gzipSize": 183,
+          "type": "js"
+        },
+        {
+          "url": "/assets/mock-banner-E51N6C8f.js",
+          "size": 197,
+          "gzipSize": 180,
+          "type": "js"
+        },
+        {
+          "url": "/assets/not-found-DYKyf9Hn.js",
+          "size": 144,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/careers-CjPA-1WB.js",
+          "size": 1931,
+          "gzipSize": 809,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Careers-C7IuyzgY.js",
+          "size": 1156,
+          "gzipSize": 513,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-Cc7tcgZf.js",
+          "size": 309,
+          "gzipSize": 240,
+          "type": "js"
+        },
+        {
+          "url": "/assets/CareersBenefits-C99UOakI.js",
+          "size": 765,
+          "gzipSize": 408,
+          "type": "js"
+        },
+        {
+          "url": "/assets/CareersHeader-B4cn5itU.js",
+          "size": 443,
+          "gzipSize": 302,
+          "type": "js"
+        },
+        {
+          "url": "/assets/OpenPositions-B5i8vElX.js",
+          "size": 1971,
+          "gzipSize": 730,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 0,
+          "found": []
+        },
+        "fr": {
+          "count": 16,
+          "found": [
+            "une application de test open source pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, le temps de chargement et la réactivité de l'application.",
+            "benchmark i18n — projet open-source. construit avec vue, vite et un routeur côté client.",
+            "⚠️ cette page contient des données fictives à des fins de benchmark uniquement. elle n'est liée à aucune activité commerciale ou service réel.",
+            "rejoignez notre mission pour améliorer l'écosystème i18n. équipe remote-first, impact, transparence et apprentissage continu.",
+            "travaillez depuis n'importe où",
+            "rémunération compétitive",
+            "fourchettes haut de marché",
+            "20 % du temps pour contribuer à l'oss",
+            "ingénieur front-end senior",
+            "construire et maintenir le tableau de bord de benchmark et les outils dev avec react, typescript et vite.",
+            "concevoir et faire évoluer l'infrastructure cloud qui exécute des milliers de benchmarks automatisés.",
+            "rédacteur·rice technique",
+            "guides, références d'api et tutoriels pour la plateforme de benchmark.",
+            "animer la communauté i18n : conférences, ateliers, articles et contributions oss.",
+            "san francisco / télétravail",
+            "garantir la fiabilité des résultats par des tests et validations rigoureux."
+          ]
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 13,
+          "found": [
+            "rejoignez notre mission pour améliorer l'écosystème i18n. équipe remote-first, impact, transparence et apprentissage continu.",
+            "travaillez depuis n'importe où",
+            "rémunération compétitive",
+            "fourchettes haut de marché",
+            "20 % du temps pour contribuer à l'oss",
+            "ingénieur front-end senior",
+            "construire et maintenir le tableau de bord de benchmark et les outils dev avec react, typescript et vite.",
+            "concevoir et faire évoluer l'infrastructure cloud qui exécute des milliers de benchmarks automatisés.",
+            "rédacteur·rice technique",
+            "guides, références d'api et tutoriels pour la plateforme de benchmark.",
+            "animer la communauté i18n : conférences, ateliers, articles et contributions oss.",
+            "san francisco / télétravail",
+            "garantir la fiabilité des résultats par des tests et validations rigoureux."
+          ]
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/fr/contact",
+      "page": "contact",
+      "locale": "fr",
+      "totalSize": 171894,
+      "totalGzipSize": 57983,
+      "jsSize": 145159,
+      "jsGzipSize": 52119,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 623,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/fr/contact",
+          "size": 1342,
+          "gzipSize": 623,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-l8pL0tVZ.js",
+          "size": 138695,
+          "gzipSize": 48693,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-Ctoa4g4g.js",
+          "size": 314,
+          "gzipSize": 209,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-Hwtc9Vn6.js",
+          "size": 176,
+          "gzipSize": 143,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-DYet1HYC.js",
+          "size": 531,
+          "gzipSize": 342,
+          "type": "js"
+        },
+        {
+          "url": "/assets/theme-toggle-CFRJkL-O.js",
+          "size": 321,
+          "gzipSize": 183,
+          "type": "js"
+        },
+        {
+          "url": "/assets/not-found-DYKyf9Hn.js",
+          "size": 144,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/mock-banner-E51N6C8f.js",
+          "size": 197,
+          "gzipSize": 180,
+          "type": "js"
+        },
+        {
+          "url": "/assets/contact-qPpFDhyR.js",
+          "size": 690,
+          "gzipSize": 344,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Contact-BIaG9O7y.js",
+          "size": 937,
+          "gzipSize": 486,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ContactHeader-B3YTrXfL.js",
+          "size": 596,
+          "gzipSize": 394,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-Cc7tcgZf.js",
+          "size": 309,
+          "gzipSize": 240,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ContactForm-BKKV4Br2.js",
+          "size": 2249,
+          "gzipSize": 767,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 0,
+          "found": []
+        },
+        "fr": {
+          "count": 4,
+          "found": [
+            "une application de test open source pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, le temps de chargement et la réactivité de l'application.",
+            "benchmark i18n — projet open-source. construit avec vue, vite et un routeur côté client.",
+            "⚠️ cette page contient des données fictives à des fins de benchmark uniquement. elle n'est liée à aucune activité commerciale ou service réel.",
+            "question de méthodologie"
+          ]
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 1,
+          "found": [
+            "question de méthodologie"
+          ]
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/fr/faq",
+      "page": "faq",
+      "locale": "fr",
+      "totalSize": 170589,
+      "totalGzipSize": 57753,
+      "jsSize": 143854,
+      "jsGzipSize": 51889,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 623,
+      "fileCount": 13,
+      "jsFileCount": 11,
+      "bundleFiles": [
+        {
+          "url": "/fr/faq",
+          "size": 1342,
+          "gzipSize": 623,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-l8pL0tVZ.js",
+          "size": 138695,
+          "gzipSize": 48693,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-Hwtc9Vn6.js",
+          "size": 176,
+          "gzipSize": 143,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-Ctoa4g4g.js",
+          "size": 314,
+          "gzipSize": 209,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-DYet1HYC.js",
+          "size": 531,
+          "gzipSize": 342,
+          "type": "js"
+        },
+        {
+          "url": "/assets/theme-toggle-CFRJkL-O.js",
+          "size": 321,
+          "gzipSize": 183,
+          "type": "js"
+        },
+        {
+          "url": "/assets/not-found-DYKyf9Hn.js",
+          "size": 144,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/faq-CFOPKOSh.js",
+          "size": 1562,
+          "gzipSize": 829,
+          "type": "js"
+        },
+        {
+          "url": "/assets/mock-banner-E51N6C8f.js",
+          "size": 197,
+          "gzipSize": 180,
+          "type": "js"
+        },
+        {
+          "url": "/assets/FAQ-D6blwmWS.js",
+          "size": 840,
+          "gzipSize": 443,
+          "type": "js"
+        },
+        {
+          "url": "/assets/FAQHeader-B1WrSECQ.js",
+          "size": 433,
+          "gzipSize": 296,
+          "type": "js"
+        },
+        {
+          "url": "/assets/FAQList-CR1QjKS3.js",
+          "size": 641,
+          "gzipSize": 433,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 0,
+          "found": []
+        },
+        "fr": {
+          "count": 13,
+          "found": [
+            "une application de test open source pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, le temps de chargement et la réactivité de l'application.",
+            "benchmark i18n — projet open-source. construit avec vue, vite et un routeur côté client.",
+            "⚠️ cette page contient des données fictives à des fins de benchmark uniquement. elle n'est liée à aucune activité commerciale ou service réel.",
+            "questions fréquentes",
+            "tout savoir sur i18n benchmark.",
+            "qu'est-ce qu'i18n benchmark ?",
+            "comment sont menés les benchmarks ?",
+            "quelles bibliothèques sont prises en charge ?",
+            "puis-je proposer des benchmarks ?",
+            "à quelle fréquence sont-ils mis à jour ?",
+            "les données sont-elles fiables ?",
+            "proposez-vous du conseil ?",
+            "comment contribuer ?"
+          ]
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 10,
+          "found": [
+            "questions fréquentes",
+            "tout savoir sur i18n benchmark.",
+            "qu'est-ce qu'i18n benchmark ?",
+            "comment sont menés les benchmarks ?",
+            "quelles bibliothèques sont prises en charge ?",
+            "puis-je proposer des benchmarks ?",
+            "à quelle fréquence sont-ils mis à jour ?",
+            "les données sont-elles fiables ?",
+            "proposez-vous du conseil ?",
+            "comment contribuer ?"
+          ]
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/fr/pricing",
+      "page": "pricing",
+      "locale": "fr",
+      "totalSize": 171960,
+      "totalGzipSize": 58127,
+      "jsSize": 145225,
+      "jsGzipSize": 52263,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 623,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/fr/pricing",
+          "size": 1342,
+          "gzipSize": 623,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-l8pL0tVZ.js",
+          "size": 138695,
+          "gzipSize": 48693,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-DYet1HYC.js",
+          "size": 531,
+          "gzipSize": 342,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-Hwtc9Vn6.js",
+          "size": 176,
+          "gzipSize": 143,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-Ctoa4g4g.js",
+          "size": 314,
+          "gzipSize": 209,
+          "type": "js"
+        },
+        {
+          "url": "/assets/theme-toggle-CFRJkL-O.js",
+          "size": 321,
+          "gzipSize": 183,
+          "type": "js"
+        },
+        {
+          "url": "/assets/mock-banner-E51N6C8f.js",
+          "size": 197,
+          "gzipSize": 180,
+          "type": "js"
+        },
+        {
+          "url": "/assets/not-found-DYKyf9Hn.js",
+          "size": 144,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/pricing-CDD3Myyy.js",
+          "size": 1460,
+          "gzipSize": 547,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Pricing-Du3XGjHG.js",
+          "size": 896,
+          "gzipSize": 466,
+          "type": "js"
+        },
+        {
+          "url": "/assets/PricingHeader-CViL7fIQ.js",
+          "size": 481,
+          "gzipSize": 324,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-Cc7tcgZf.js",
+          "size": 309,
+          "gzipSize": 240,
+          "type": "js"
+        },
+        {
+          "url": "/assets/PricingTiers-BPrTyIMM.js",
+          "size": 1701,
+          "gzipSize": 798,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 0,
+          "found": []
+        },
+        "fr": {
+          "count": 12,
+          "found": [
+            "une application de test open source pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, le temps de chargement et la réactivité de l'application.",
+            "benchmark i18n — projet open-source. construit avec vue, vite et un routeur côté client.",
+            "⚠️ cette page contient des données fictives à des fins de benchmark uniquement. elle n'est liée à aucune activité commerciale ou service réel.",
+            "tarification simple et transparente",
+            "choisissez l'offre adaptée à votre équipe. sans frais cachés.",
+            "5 exécutions de benchmark / jour",
+            "support communautaire",
+            "exécutions illimitées",
+            "toutes les bibliothèques",
+            "account manager dédié",
+            "sessions de formation",
+            "contacter les ventes"
+          ]
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 9,
+          "found": [
+            "tarification simple et transparente",
+            "choisissez l'offre adaptée à votre équipe. sans frais cachés.",
+            "5 exécutions de benchmark / jour",
+            "support communautaire",
+            "exécutions illimitées",
+            "toutes les bibliothèques",
+            "account manager dédié",
+            "sessions de formation",
+            "contacter les ventes"
+          ]
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/fr/products",
+      "page": "products",
+      "locale": "fr",
+      "totalSize": 171165,
+      "totalGzipSize": 57962,
+      "jsSize": 144430,
+      "jsGzipSize": 52098,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 623,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/fr/products",
+          "size": 1342,
+          "gzipSize": 623,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-l8pL0tVZ.js",
+          "size": 138695,
+          "gzipSize": 48693,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-Hwtc9Vn6.js",
+          "size": 176,
+          "gzipSize": 143,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-Ctoa4g4g.js",
+          "size": 314,
+          "gzipSize": 209,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-DYet1HYC.js",
+          "size": 531,
+          "gzipSize": 342,
+          "type": "js"
+        },
+        {
+          "url": "/assets/theme-toggle-CFRJkL-O.js",
+          "size": 321,
+          "gzipSize": 183,
+          "type": "js"
+        },
+        {
+          "url": "/assets/mock-banner-E51N6C8f.js",
+          "size": 197,
+          "gzipSize": 180,
+          "type": "js"
+        },
+        {
+          "url": "/assets/not-found-DYKyf9Hn.js",
+          "size": 144,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/products-B8leRYt5.js",
+          "size": 1322,
+          "gzipSize": 600,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Products-mgKktO7W.js",
+          "size": 899,
+          "gzipSize": 465,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ProductsHeader-BixmLrjw.js",
+          "size": 447,
+          "gzipSize": 304,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-Cc7tcgZf.js",
+          "size": 309,
+          "gzipSize": 240,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ProductsGrid-hftwsjz0.js",
+          "size": 1075,
+          "gzipSize": 601,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 0,
+          "found": []
+        },
+        "fr": {
+          "count": 12,
+          "found": [
+            "une application de test open source pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, le temps de chargement et la réactivité de l'application.",
+            "benchmark i18n — projet open-source. construit avec vue, vite et un routeur côté client.",
+            "⚠️ cette page contient des données fictives à des fins de benchmark uniquement. elle n'est liée à aucune activité commerciale ou service réel.",
+            "outils et services pour fluidifier votre flux i18n.",
+            "lancez des benchmarks en local. configurations personnalisées et ci.",
+            "benchmarks cloud automatisés, historique, alertes et tableaux d'équipe.",
+            "on-premise avec sso, journaux d'audit, sla et support dédié.",
+            "assistant de migration",
+            "outil assisté par ia pour migrer entre bibliothèques i18n sans interruption.",
+            "contrôles automatiques : clés manquantes, pluriels, contexte.",
+            "optimiseur de bundle",
+            "analyse et optimise votre bundle i18n en production (tree-shaking, découpage)."
+          ]
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 10,
+          "found": [
+            "outils et services pour fluidifier votre flux i18n.",
+            "lancez des benchmarks en local. configurations personnalisées et ci.",
+            "benchmarks cloud automatisés, historique, alertes et tableaux d'équipe.",
+            "benchmark enterprise",
+            "on-premise avec sso, journaux d'audit, sla et support dédié.",
+            "assistant de migration",
+            "outil assisté par ia pour migrer entre bibliothèques i18n sans interruption.",
+            "contrôles automatiques : clés manquantes, pluriels, contexte.",
+            "optimiseur de bundle",
+            "analyse et optimise votre bundle i18n en production (tree-shaking, découpage)."
+          ]
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/fr/settings",
+      "page": "settings",
+      "locale": "fr",
+      "totalSize": 176038,
+      "totalGzipSize": 59636,
+      "jsSize": 149303,
+      "jsGzipSize": 53772,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 623,
+      "fileCount": 17,
+      "jsFileCount": 15,
+      "bundleFiles": [
+        {
+          "url": "/fr/settings",
+          "size": 1342,
+          "gzipSize": 623,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-l8pL0tVZ.js",
+          "size": 138695,
+          "gzipSize": 48693,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-Hwtc9Vn6.js",
+          "size": 176,
+          "gzipSize": 143,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-DYet1HYC.js",
+          "size": 531,
+          "gzipSize": 342,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-Ctoa4g4g.js",
+          "size": 314,
+          "gzipSize": 209,
+          "type": "js"
+        },
+        {
+          "url": "/assets/theme-toggle-CFRJkL-O.js",
+          "size": 321,
+          "gzipSize": 183,
+          "type": "js"
+        },
+        {
+          "url": "/assets/mock-banner-E51N6C8f.js",
+          "size": 197,
+          "gzipSize": 180,
+          "type": "js"
+        },
+        {
+          "url": "/assets/settings-C4r9l2xQ.js",
+          "size": 1381,
+          "gzipSize": 567,
+          "type": "js"
+        },
+        {
+          "url": "/assets/not-found-DYKyf9Hn.js",
+          "size": 144,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Settings-xroz2r2o.js",
+          "size": 1796,
+          "gzipSize": 658,
+          "type": "js"
+        },
+        {
+          "url": "/assets/SettingsHeader-C16bA0t7.js",
+          "size": 446,
+          "gzipSize": 303,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-Cc7tcgZf.js",
+          "size": 309,
+          "gzipSize": 240,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ProfileSection-6LihnrFQ.js",
+          "size": 1092,
+          "gzipSize": 488,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ApiAccessSection-Ce6jXiQq.js",
+          "size": 1011,
+          "gzipSize": 503,
+          "type": "js"
+        },
+        {
+          "url": "/assets/PreferencesSection-LZnu9ob1.js",
+          "size": 2280,
+          "gzipSize": 759,
+          "type": "js"
+        },
+        {
+          "url": "/assets/SettingsFooter-C9XyTMZ8.js",
+          "size": 610,
+          "gzipSize": 366,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 0,
+          "found": []
+        },
+        "fr": {
+          "count": 9,
+          "found": [
+            "une application de test open source pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, le temps de chargement et la réactivité de l'application.",
+            "benchmark i18n — projet open-source. construit avec vue, vite et un routeur côté client.",
+            "⚠️ cette page contient des données fictives à des fins de benchmark uniquement. elle n'est liée à aucune activité commerciale ou service réel.",
+            "gérez les préférences et la configuration de votre compte.",
+            "notifications e-mail",
+            "recevoir les rapports hebdomadaires",
+            "utiliser le thème sombre",
+            "chinois simplifié (zh-cn)",
+            "utilisez cette clé pour appeler l'api de benchmark par programmation."
+          ]
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 6,
+          "found": [
+            "gérez les préférences et la configuration de votre compte.",
+            "notifications e-mail",
+            "recevoir les rapports hebdomadaires",
+            "utiliser le thème sombre",
+            "chinois simplifié (zh-cn)",
+            "utilisez cette clé pour appeler l'api de benchmark par programmation."
+          ]
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/fr/team",
+      "page": "team",
+      "locale": "fr",
+      "totalSize": 170663,
+      "totalGzipSize": 57683,
+      "jsSize": 143928,
+      "jsGzipSize": 51819,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 623,
+      "fileCount": 13,
+      "jsFileCount": 11,
+      "bundleFiles": [
+        {
+          "url": "/fr/team",
+          "size": 1342,
+          "gzipSize": 623,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-l8pL0tVZ.js",
+          "size": 138695,
+          "gzipSize": 48693,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-Hwtc9Vn6.js",
+          "size": 176,
+          "gzipSize": 143,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-Ctoa4g4g.js",
+          "size": 314,
+          "gzipSize": 209,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-DYet1HYC.js",
+          "size": 531,
+          "gzipSize": 342,
+          "type": "js"
+        },
+        {
+          "url": "/assets/theme-toggle-CFRJkL-O.js",
+          "size": 321,
+          "gzipSize": 183,
+          "type": "js"
+        },
+        {
+          "url": "/assets/mock-banner-E51N6C8f.js",
+          "size": 197,
+          "gzipSize": 180,
+          "type": "js"
+        },
+        {
+          "url": "/assets/not-found-DYKyf9Hn.js",
+          "size": 144,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/team-B4iweUen.js",
+          "size": 1336,
+          "gzipSize": 660,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Team-60kRReR7.js",
+          "size": 845,
+          "gzipSize": 441,
+          "type": "js"
+        },
+        {
+          "url": "/assets/TeamHeader-BYfJ25gG.js",
+          "size": 437,
+          "gzipSize": 293,
+          "type": "js"
+        },
+        {
+          "url": "/assets/TeamGrid-BMe8IlvQ.js",
+          "size": 932,
+          "gzipSize": 537,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 0,
+          "found": []
+        },
+        "fr": {
+          "count": 13,
+          "found": [
+            "une application de test open source pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, le temps de chargement et la réactivité de l'application.",
+            "benchmark i18n — projet open-source. construit avec vue, vite et un routeur côté client.",
+            "⚠️ cette page contient des données fictives à des fins de benchmark uniquement. elle n'est liée à aucune activité commerciale ou service réel.",
+            "les personnes derrière i18n benchmark, unies par la passion des outils développeurs.",
+            "fondatrice & lead ingénieur",
+            "ex-ingénieure google, 10 ans sur l'internationalisation à grande échelle.",
+            "ingénieur performance",
+            "optimisation javascript et méthodologie de benchmark — précédemment chez vercel.",
+            "expérience développeur et pédagogie — conférencière react conf, jsconf, i18nnext.",
+            "développeur full-stack",
+            "infrastructure de benchmark et ci/cd — contributeur open source à lingui.",
+            "rigueur statistique des résultats — doctorat en statistiques appliquées (mit).",
+            "contributions communautaires, partenariats et événements — gouvernance open source."
+          ]
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 10,
+          "found": [
+            "les personnes derrière i18n benchmark, unies par la passion des outils développeurs.",
+            "fondatrice & lead ingénieur",
+            "ex-ingénieure google, 10 ans sur l'internationalisation à grande échelle.",
+            "ingénieur performance",
+            "optimisation javascript et méthodologie de benchmark — précédemment chez vercel.",
+            "expérience développeur et pédagogie — conférencière react conf, jsconf, i18nnext.",
+            "développeur full-stack",
+            "infrastructure de benchmark et ci/cd — contributeur open source à lingui.",
+            "rigueur statistique des résultats — doctorat en statistiques appliquées (mit).",
+            "contributions communautaires, partenariats et événements — gouvernance open source."
+          ]
+        }
+      },
+      "pageLeakagePercent": 0
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-05T04:40:37.760Z",
+  "packageName": "vite-vue-paraglide-js-static",
+  "packages": {
+    "@inlang/paraglide-js": "2.25.1",
+    "@inlang/plugin-message-format": "4.4.0",
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "26.4.1",
+    "@vitejs/plugin-vue": "6.0.8",
+    "@vue/tsconfig": "0.9.1",
+    "lucide-vue-next": "1.0.0",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vue": "3.5.42",
+    "vue-router": "5.3.1"
+  },
+  "summary": {
+    "totalComponents": 1,
+    "totalUnminifiedBytes": 512443,
+    "totalMinifiedBytes": 255535,
+    "totalGzipBytes": 74325
+  },
+  "components": [
+    {
+      "name": "EmptyComponent.vue",
+      "category": "Synthetic",
+      "unminifiedBytes": 512443,
+      "unminifiedGzipBytes": 86398,
+      "minifiedBytes": 255535,
+      "minifiedGzipBytes": 74325
+    }
+  ]
+}

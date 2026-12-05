@@ -1,6 +1,6 @@
 # Vite + Svelte — i18n Benchmark Results
 
-_Generated: 2026-11-20_
+_Generated: 2026-12-05_
 
 ## Metric Legend
 
@@ -27,6 +27,7 @@ _Generated: 2026-11-20_
 - [paraglide-js](#paraglide-js)
 - [svelte-i18n](#svelte-i18n)
 - [tolgee](#tolgee)
+- [wuchale](#wuchale)
 
 ## @intlayer/svelte-i18n
 
@@ -36,10 +37,10 @@ _Generated: 2026-11-20_
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | 🔶 | 95.5 KB | 50.0% | 90.0% | 69.0 KB | — | — | — | — |
-| Dynamic | ↳ Static | 95.5 KB | 50.0% | 90.0% | 69.0 KB | — | — | — | — |
-| Scoped Static | ↳ Static | 95.5 KB | 50.0% | 90.0% | 69.0 KB | — | — | — | — |
-| Scoped Dynamic | ↳ Static | 95.5 KB | 50.0% | 90.0% | 69.0 KB | — | — | — | — |
+| Static | 🔶 | 96.2 KB | 50.0% | 90.0% | 69.8 KB | — | — | — | — |
+| Dynamic | ↳ Static | 96.2 KB | 50.0% | 90.0% | 69.8 KB | — | — | — | — |
+| Scoped Static | ↳ Static | 96.2 KB | 50.0% | 90.0% | 69.8 KB | — | — | — | — |
+| Scoped Dynamic | ↳ Static | 96.2 KB | 50.0% | 90.0% | 69.8 KB | — | — | — | — |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -48,31 +49,31 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 94.2 KB | 53.8% | 81.8% |
-| `/en/about` | 95.3 KB | 53.8% | 88.6% |
-| `/en/blog` | 95.4 KB | 53.8% | 85.2% |
-| `/en/careers` | 95.8 KB | 53.8% | 87.5% |
-| `/en/contact` | 95.8 KB | 53.8% | 98.9% |
-| `/en/faq` | 95.2 KB | 53.8% | 88.6% |
-| `/en/pricing` | 95.7 KB | 53.8% | 95.5% |
-| `/en/products` | 95.5 KB | 53.8% | 90.9% |
-| `/en/settings` | 96.4 KB | 53.8% | 94.3% |
-| `/en/team` | 95.3 KB | 53.8% | 88.6% |
+| `/en/` | 95.0 KB | 53.8% | 81.8% |
+| `/en/about` | 96.0 KB | 53.8% | 88.6% |
+| `/en/blog` | 96.1 KB | 53.8% | 85.2% |
+| `/en/careers` | 96.5 KB | 53.8% | 87.5% |
+| `/en/contact` | 96.6 KB | 53.8% | 98.9% |
+| `/en/faq` | 96.0 KB | 53.8% | 88.6% |
+| `/en/pricing` | 96.5 KB | 53.8% | 95.5% |
+| `/en/products` | 96.2 KB | 53.8% | 90.9% |
+| `/en/settings` | 97.2 KB | 53.8% | 94.3% |
+| `/en/team` | 96.1 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 94.2 KB | 46.2% | 83.5% |
-| `/fr/about` | 95.3 KB | 46.2% | 86.4% |
-| `/fr/blog` | 95.4 KB | 46.2% | 87.4% |
-| `/fr/careers` | 95.8 KB | 46.2% | 87.4% |
-| `/fr/contact` | 95.8 KB | 46.2% | 99.0% |
-| `/fr/faq` | 95.2 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 95.7 KB | 46.2% | 91.3% |
-| `/fr/products` | 95.5 KB | 46.2% | 90.3% |
-| `/fr/settings` | 96.4 KB | 46.2% | 94.2% |
-| `/fr/team` | 95.3 KB | 46.2% | 90.3% |
+| `/fr/` | 95.0 KB | 46.2% | 83.5% |
+| `/fr/about` | 96.0 KB | 46.2% | 86.4% |
+| `/fr/blog` | 96.1 KB | 46.2% | 87.4% |
+| `/fr/careers` | 96.5 KB | 46.2% | 87.4% |
+| `/fr/contact` | 96.6 KB | 46.2% | 99.0% |
+| `/fr/faq` | 96.0 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 96.5 KB | 46.2% | 91.3% |
+| `/fr/products` | 96.2 KB | 46.2% | 90.3% |
+| `/fr/settings` | 97.2 KB | 46.2% | 94.2% |
+| `/fr/team` | 96.1 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-svelte-intlayer-compat-svelte-i18n-static/bundle/rollup-visualizer.html)
 
@@ -85,31 +86,31 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 94.2 KB | 53.8% | 81.8% |
-| `/en/about` | 95.3 KB | 53.8% | 88.6% |
-| `/en/blog` | 95.4 KB | 53.8% | 85.2% |
-| `/en/careers` | 95.8 KB | 53.8% | 87.5% |
-| `/en/contact` | 95.8 KB | 53.8% | 98.9% |
-| `/en/faq` | 95.2 KB | 53.8% | 88.6% |
-| `/en/pricing` | 95.7 KB | 53.8% | 95.5% |
-| `/en/products` | 95.5 KB | 53.8% | 90.9% |
-| `/en/settings` | 96.4 KB | 53.8% | 94.3% |
-| `/en/team` | 95.3 KB | 53.8% | 88.6% |
+| `/en/` | 95.0 KB | 53.8% | 81.8% |
+| `/en/about` | 96.0 KB | 53.8% | 88.6% |
+| `/en/blog` | 96.1 KB | 53.8% | 85.2% |
+| `/en/careers` | 96.5 KB | 53.8% | 87.5% |
+| `/en/contact` | 96.6 KB | 53.8% | 98.9% |
+| `/en/faq` | 96.0 KB | 53.8% | 88.6% |
+| `/en/pricing` | 96.5 KB | 53.8% | 95.5% |
+| `/en/products` | 96.2 KB | 53.8% | 90.9% |
+| `/en/settings` | 97.2 KB | 53.8% | 94.3% |
+| `/en/team` | 96.1 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 94.2 KB | 46.2% | 83.5% |
-| `/fr/about` | 95.3 KB | 46.2% | 86.4% |
-| `/fr/blog` | 95.4 KB | 46.2% | 87.4% |
-| `/fr/careers` | 95.8 KB | 46.2% | 87.4% |
-| `/fr/contact` | 95.8 KB | 46.2% | 99.0% |
-| `/fr/faq` | 95.2 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 95.7 KB | 46.2% | 91.3% |
-| `/fr/products` | 95.5 KB | 46.2% | 90.3% |
-| `/fr/settings` | 96.4 KB | 46.2% | 94.2% |
-| `/fr/team` | 95.3 KB | 46.2% | 90.3% |
+| `/fr/` | 95.0 KB | 46.2% | 83.5% |
+| `/fr/about` | 96.0 KB | 46.2% | 86.4% |
+| `/fr/blog` | 96.1 KB | 46.2% | 87.4% |
+| `/fr/careers` | 96.5 KB | 46.2% | 87.4% |
+| `/fr/contact` | 96.6 KB | 46.2% | 99.0% |
+| `/fr/faq` | 96.0 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 96.5 KB | 46.2% | 91.3% |
+| `/fr/products` | 96.2 KB | 46.2% | 90.3% |
+| `/fr/settings` | 97.2 KB | 46.2% | 94.2% |
+| `/fr/team` | 96.1 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-svelte-intlayer-compat-svelte-i18n-static/bundle/rollup-visualizer.html)
 
@@ -122,31 +123,31 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 94.2 KB | 53.8% | 81.8% |
-| `/en/about` | 95.3 KB | 53.8% | 88.6% |
-| `/en/blog` | 95.4 KB | 53.8% | 85.2% |
-| `/en/careers` | 95.8 KB | 53.8% | 87.5% |
-| `/en/contact` | 95.8 KB | 53.8% | 98.9% |
-| `/en/faq` | 95.2 KB | 53.8% | 88.6% |
-| `/en/pricing` | 95.7 KB | 53.8% | 95.5% |
-| `/en/products` | 95.5 KB | 53.8% | 90.9% |
-| `/en/settings` | 96.4 KB | 53.8% | 94.3% |
-| `/en/team` | 95.3 KB | 53.8% | 88.6% |
+| `/en/` | 95.0 KB | 53.8% | 81.8% |
+| `/en/about` | 96.0 KB | 53.8% | 88.6% |
+| `/en/blog` | 96.1 KB | 53.8% | 85.2% |
+| `/en/careers` | 96.5 KB | 53.8% | 87.5% |
+| `/en/contact` | 96.6 KB | 53.8% | 98.9% |
+| `/en/faq` | 96.0 KB | 53.8% | 88.6% |
+| `/en/pricing` | 96.5 KB | 53.8% | 95.5% |
+| `/en/products` | 96.2 KB | 53.8% | 90.9% |
+| `/en/settings` | 97.2 KB | 53.8% | 94.3% |
+| `/en/team` | 96.1 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 94.2 KB | 46.2% | 83.5% |
-| `/fr/about` | 95.3 KB | 46.2% | 86.4% |
-| `/fr/blog` | 95.4 KB | 46.2% | 87.4% |
-| `/fr/careers` | 95.8 KB | 46.2% | 87.4% |
-| `/fr/contact` | 95.8 KB | 46.2% | 99.0% |
-| `/fr/faq` | 95.2 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 95.7 KB | 46.2% | 91.3% |
-| `/fr/products` | 95.5 KB | 46.2% | 90.3% |
-| `/fr/settings` | 96.4 KB | 46.2% | 94.2% |
-| `/fr/team` | 95.3 KB | 46.2% | 90.3% |
+| `/fr/` | 95.0 KB | 46.2% | 83.5% |
+| `/fr/about` | 96.0 KB | 46.2% | 86.4% |
+| `/fr/blog` | 96.1 KB | 46.2% | 87.4% |
+| `/fr/careers` | 96.5 KB | 46.2% | 87.4% |
+| `/fr/contact` | 96.6 KB | 46.2% | 99.0% |
+| `/fr/faq` | 96.0 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 96.5 KB | 46.2% | 91.3% |
+| `/fr/products` | 96.2 KB | 46.2% | 90.3% |
+| `/fr/settings` | 97.2 KB | 46.2% | 94.2% |
+| `/fr/team` | 96.1 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-svelte-intlayer-compat-svelte-i18n-static/bundle/rollup-visualizer.html)
 
@@ -159,31 +160,31 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 94.2 KB | 53.8% | 81.8% |
-| `/en/about` | 95.3 KB | 53.8% | 88.6% |
-| `/en/blog` | 95.4 KB | 53.8% | 85.2% |
-| `/en/careers` | 95.8 KB | 53.8% | 87.5% |
-| `/en/contact` | 95.8 KB | 53.8% | 98.9% |
-| `/en/faq` | 95.2 KB | 53.8% | 88.6% |
-| `/en/pricing` | 95.7 KB | 53.8% | 95.5% |
-| `/en/products` | 95.5 KB | 53.8% | 90.9% |
-| `/en/settings` | 96.4 KB | 53.8% | 94.3% |
-| `/en/team` | 95.3 KB | 53.8% | 88.6% |
+| `/en/` | 95.0 KB | 53.8% | 81.8% |
+| `/en/about` | 96.0 KB | 53.8% | 88.6% |
+| `/en/blog` | 96.1 KB | 53.8% | 85.2% |
+| `/en/careers` | 96.5 KB | 53.8% | 87.5% |
+| `/en/contact` | 96.6 KB | 53.8% | 98.9% |
+| `/en/faq` | 96.0 KB | 53.8% | 88.6% |
+| `/en/pricing` | 96.5 KB | 53.8% | 95.5% |
+| `/en/products` | 96.2 KB | 53.8% | 90.9% |
+| `/en/settings` | 97.2 KB | 53.8% | 94.3% |
+| `/en/team` | 96.1 KB | 53.8% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 94.2 KB | 46.2% | 83.5% |
-| `/fr/about` | 95.3 KB | 46.2% | 86.4% |
-| `/fr/blog` | 95.4 KB | 46.2% | 87.4% |
-| `/fr/careers` | 95.8 KB | 46.2% | 87.4% |
-| `/fr/contact` | 95.8 KB | 46.2% | 99.0% |
-| `/fr/faq` | 95.2 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 95.7 KB | 46.2% | 91.3% |
-| `/fr/products` | 95.5 KB | 46.2% | 90.3% |
-| `/fr/settings` | 96.4 KB | 46.2% | 94.2% |
-| `/fr/team` | 95.3 KB | 46.2% | 90.3% |
+| `/fr/` | 95.0 KB | 46.2% | 83.5% |
+| `/fr/about` | 96.0 KB | 46.2% | 86.4% |
+| `/fr/blog` | 96.1 KB | 46.2% | 87.4% |
+| `/fr/careers` | 96.5 KB | 46.2% | 87.4% |
+| `/fr/contact` | 96.6 KB | 46.2% | 99.0% |
+| `/fr/faq` | 96.0 KB | 46.2% | 90.3% |
+| `/fr/pricing` | 96.5 KB | 46.2% | 91.3% |
+| `/fr/products` | 96.2 KB | 46.2% | 90.3% |
+| `/fr/settings` | 97.2 KB | 46.2% | 94.2% |
+| `/fr/team` | 96.1 KB | 46.2% | 90.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-svelte-intlayer-compat-svelte-i18n-static/bundle/rollup-visualizer.html)
 
@@ -941,8 +942,8 @@ _Generated: 2026-11-20_
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
 | `/en/` | 101.9 KB | 53.8% | 81.8% |
-| `/en/about` | 102.9 KB | 53.8% | 88.6% |
-| `/en/blog` | 103.0 KB | 53.8% | 85.2% |
+| `/en/about` | 103.0 KB | 53.8% | 88.6% |
+| `/en/blog` | 103.1 KB | 53.8% | 85.2% |
 | `/en/careers` | 103.5 KB | 53.8% | 87.5% |
 | `/en/contact` | 103.5 KB | 53.8% | 98.9% |
 | `/en/faq` | 102.9 KB | 53.8% | 88.6% |
@@ -956,8 +957,8 @@ _Generated: 2026-11-20_
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
 | `/fr/` | 101.9 KB | 46.2% | 83.5% |
-| `/fr/about` | 102.9 KB | 46.2% | 86.4% |
-| `/fr/blog` | 103.0 KB | 46.2% | 87.4% |
+| `/fr/about` | 103.0 KB | 46.2% | 86.4% |
+| `/fr/blog` | 103.1 KB | 46.2% | 87.4% |
 | `/fr/careers` | 103.5 KB | 46.2% | 87.4% |
 | `/fr/contact` | 103.5 KB | 46.2% | 99.0% |
 | `/fr/faq` | 102.9 KB | 46.2% | 90.3% |
@@ -1035,8 +1036,8 @@ _Generated: 2026-11-20_
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
 | `/en/` | 101.9 KB | 53.8% | 81.8% |
-| `/en/about` | 102.9 KB | 53.8% | 88.6% |
-| `/en/blog` | 103.0 KB | 53.8% | 85.2% |
+| `/en/about` | 103.0 KB | 53.8% | 88.6% |
+| `/en/blog` | 103.1 KB | 53.8% | 85.2% |
 | `/en/careers` | 103.5 KB | 53.8% | 87.5% |
 | `/en/contact` | 103.5 KB | 53.8% | 98.9% |
 | `/en/faq` | 102.9 KB | 53.8% | 88.6% |
@@ -1050,8 +1051,8 @@ _Generated: 2026-11-20_
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
 | `/fr/` | 101.9 KB | 46.2% | 83.5% |
-| `/fr/about` | 102.9 KB | 46.2% | 86.4% |
-| `/fr/blog` | 103.0 KB | 46.2% | 87.4% |
+| `/fr/about` | 103.0 KB | 46.2% | 86.4% |
+| `/fr/blog` | 103.1 KB | 46.2% | 87.4% |
 | `/fr/careers` | 103.5 KB | 46.2% | 87.4% |
 | `/fr/contact` | 103.5 KB | 46.2% | 99.0% |
 | `/fr/faq` | 102.9 KB | 46.2% | 90.3% |
@@ -1127,14 +1128,14 @@ _Generated: 2026-11-20_
 
 | Version | Lib size (gz) | Lib size (min) |
 | :--- | ---: | ---: |
-| 7.2.1 | 13.0 KB | 41.2 KB |
+| 7.2.1 | 13.1 KB | 41.3 KB |
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Static | ✅ | 100.8 KB | 50.0% | 90.0% | 73.2 KB | 0.5 ms | — | 13.0 ms | 6.2 ms |
-| Dynamic | ↳ Static | 100.8 KB | 50.0% | 90.0% | 73.2 KB | 0.5 ms | — | 13.0 ms | 6.2 ms |
+| Dynamic | 🔶 | 45.9 KB | 0.0% | 90.0% | 19.9 KB | — | — | — | — |
 | Scoped Static | ↳ Static | 100.8 KB | 50.0% | 90.0% | 73.2 KB | 0.5 ms | — | 13.0 ms | 6.2 ms |
-| Scoped Dynamic | ↳ Static | 100.8 KB | 50.0% | 90.0% | 73.2 KB | 0.5 ms | — | 13.0 ms | 6.2 ms |
+| Scoped Dynamic | ↳ Dynamic | 45.9 KB | 0.0% | 90.0% | 19.9 KB | — | — | — | — |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -1200,53 +1201,33 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 99.5 KB | 53.8% | 81.8% |
-| `/en/about` | 100.6 KB | 53.8% | 88.6% |
-| `/en/blog` | 100.7 KB | 53.8% | 85.2% |
-| `/en/careers` | 101.1 KB | 53.8% | 87.5% |
-| `/en/contact` | 101.1 KB | 53.8% | 98.9% |
-| `/en/faq` | 100.5 KB | 53.8% | 88.6% |
-| `/en/pricing` | 101.0 KB | 53.8% | 95.5% |
-| `/en/products` | 100.8 KB | 53.8% | 90.9% |
-| `/en/settings` | 101.7 KB | 53.8% | 94.3% |
-| `/en/team` | 100.6 KB | 53.8% | 88.6% |
+| `/en/` | 44.7 KB | 0.0% | 81.8% |
+| `/en/about` | 45.7 KB | 0.0% | 88.6% |
+| `/en/blog` | 45.8 KB | 0.0% | 85.2% |
+| `/en/careers` | 46.3 KB | 0.0% | 87.5% |
+| `/en/contact` | 46.3 KB | 0.0% | 98.9% |
+| `/en/faq` | 45.7 KB | 0.0% | 88.6% |
+| `/en/pricing` | 46.2 KB | 0.0% | 95.5% |
+| `/en/products` | 45.9 KB | 0.0% | 90.9% |
+| `/en/settings` | 46.9 KB | 0.0% | 94.3% |
+| `/en/team` | 45.8 KB | 0.0% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 99.5 KB | 46.2% | 83.5% |
-| `/fr/about` | 100.6 KB | 46.2% | 86.4% |
-| `/fr/blog` | 100.7 KB | 46.2% | 87.4% |
-| `/fr/careers` | 101.1 KB | 46.2% | 87.4% |
-| `/fr/contact` | 101.1 KB | 46.2% | 99.0% |
-| `/fr/faq` | 100.5 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 101.0 KB | 46.2% | 91.3% |
-| `/fr/products` | 100.8 KB | 46.2% | 90.3% |
-| `/fr/settings` | 101.7 KB | 46.2% | 94.2% |
-| `/fr/team` | 100.6 KB | 46.2% | 90.3% |
+| `/fr/` | 44.6 KB | 0.0% | 83.5% |
+| `/fr/about` | 45.7 KB | 0.0% | 86.4% |
+| `/fr/blog` | 45.8 KB | 0.0% | 87.4% |
+| `/fr/careers` | 46.2 KB | 0.0% | 87.4% |
+| `/fr/contact` | 46.2 KB | 0.0% | 99.0% |
+| `/fr/faq` | 45.6 KB | 0.0% | 90.3% |
+| `/fr/pricing` | 46.1 KB | 0.0% | 91.3% |
+| `/fr/products` | 45.9 KB | 0.0% | 90.3% |
+| `/fr/settings` | 46.8 KB | 0.0% | 94.2% |
+| `/fr/team` | 45.7 KB | 0.0% | 90.3% |
 
-**Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-svelte-tolgee-static/bundle/rollup-visualizer.html)
-
-</details>
-
-<details>
-<summary><strong>Dynamic</strong> — per-locale reactivity</summary>
-
-| Locale | E2E avg | E2E min | E2E max | Profiler avg |
-| :---: | ---: | ---: | ---: | ---: |
-| `en` | 0.7 ms | 0.3 ms | 1.9 ms | 0.0 ms |
-| `fr` | 0.4 ms | 0.3 ms | 0.6 ms | 0.0 ms |
-
-</details>
-
-<details>
-<summary><strong>Dynamic</strong> — per-locale rendering</summary>
-
-| Locale | Page load | Hydration | React mount |
-| :---: | ---: | ---: | ---: |
-| `en` | 13.0 ms | 6.2 ms | 2.0 ms |
-| `fr` | 13.0 ms | 6.3 ms | 2.0 ms |
+**Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-svelte-tolgee-dynamic/bundle/rollup-visualizer.html)
 
 </details>
 
@@ -1314,53 +1295,196 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 99.5 KB | 53.8% | 81.8% |
-| `/en/about` | 100.6 KB | 53.8% | 88.6% |
-| `/en/blog` | 100.7 KB | 53.8% | 85.2% |
-| `/en/careers` | 101.1 KB | 53.8% | 87.5% |
-| `/en/contact` | 101.1 KB | 53.8% | 98.9% |
-| `/en/faq` | 100.5 KB | 53.8% | 88.6% |
-| `/en/pricing` | 101.0 KB | 53.8% | 95.5% |
-| `/en/products` | 100.8 KB | 53.8% | 90.9% |
-| `/en/settings` | 101.7 KB | 53.8% | 94.3% |
-| `/en/team` | 100.6 KB | 53.8% | 88.6% |
+| `/en/` | 44.7 KB | 0.0% | 81.8% |
+| `/en/about` | 45.7 KB | 0.0% | 88.6% |
+| `/en/blog` | 45.8 KB | 0.0% | 85.2% |
+| `/en/careers` | 46.3 KB | 0.0% | 87.5% |
+| `/en/contact` | 46.3 KB | 0.0% | 98.9% |
+| `/en/faq` | 45.7 KB | 0.0% | 88.6% |
+| `/en/pricing` | 46.2 KB | 0.0% | 95.5% |
+| `/en/products` | 45.9 KB | 0.0% | 90.9% |
+| `/en/settings` | 46.9 KB | 0.0% | 94.3% |
+| `/en/team` | 45.8 KB | 0.0% | 88.6% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 99.5 KB | 46.2% | 83.5% |
-| `/fr/about` | 100.6 KB | 46.2% | 86.4% |
-| `/fr/blog` | 100.7 KB | 46.2% | 87.4% |
-| `/fr/careers` | 101.1 KB | 46.2% | 87.4% |
-| `/fr/contact` | 101.1 KB | 46.2% | 99.0% |
-| `/fr/faq` | 100.5 KB | 46.2% | 90.3% |
-| `/fr/pricing` | 101.0 KB | 46.2% | 91.3% |
-| `/fr/products` | 100.8 KB | 46.2% | 90.3% |
-| `/fr/settings` | 101.7 KB | 46.2% | 94.2% |
-| `/fr/team` | 100.6 KB | 46.2% | 90.3% |
+| `/fr/` | 44.6 KB | 0.0% | 83.5% |
+| `/fr/about` | 45.7 KB | 0.0% | 86.4% |
+| `/fr/blog` | 45.8 KB | 0.0% | 87.4% |
+| `/fr/careers` | 46.2 KB | 0.0% | 87.4% |
+| `/fr/contact` | 46.2 KB | 0.0% | 99.0% |
+| `/fr/faq` | 45.6 KB | 0.0% | 90.3% |
+| `/fr/pricing` | 46.1 KB | 0.0% | 91.3% |
+| `/fr/products` | 45.9 KB | 0.0% | 90.3% |
+| `/fr/settings` | 46.8 KB | 0.0% | 94.2% |
+| `/fr/team` | 45.7 KB | 0.0% | 90.3% |
 
-**Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-svelte-tolgee-static/bundle/rollup-visualizer.html)
+**Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-svelte-tolgee-dynamic/bundle/rollup-visualizer.html)
+
+</details>
+
+---
+
+## wuchale
+
+| Version | Lib size (gz) | Lib size (min) |
+| :--- | ---: | ---: |
+| 0.26.7 | — | — |
+
+| Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
+| :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Static | 🔶 | 75.4 KB | — | 89.8% | 48.6 KB | — | — | — | — |
+| Dynamic | ↳ Static | 75.4 KB | — | 89.8% | 48.6 KB | — | — | — | — |
+| Scoped Static | ↳ Static | 75.4 KB | — | 89.8% | 48.6 KB | — | — | — | — |
+| Scoped Dynamic | ↳ Static | 75.4 KB | — | 89.8% | 48.6 KB | — | — | — | — |
+
+<details>
+<summary><strong>Static</strong> — per-locale page bundle</summary>
+
+**Locale: `en`**
+
+| Page | JS (gz) | Locale leak % | Page leak % |
+| :--- | ---: | ---: | ---: |
+| `/en/` | 74.1 KB | — | 81.4% |
+| `/en/about` | 75.1 KB | — | 88.4% |
+| `/en/blog` | 75.4 KB | — | 84.9% |
+| `/en/careers` | 75.7 KB | — | 87.4% |
+| `/en/contact` | 75.9 KB | — | 98.8% |
+| `/en/faq` | 75.4 KB | — | 88.4% |
+| `/en/pricing` | 75.6 KB | — | 95.4% |
+| `/en/products` | 75.4 KB | — | 90.7% |
+| `/en/settings` | 76.3 KB | — | 94.2% |
+| `/en/team` | 75.3 KB | — | 88.4% |
+
+**Locale: `fr`**
+
+| Page | JS (gz) | Locale leak % | Page leak % |
+| :--- | ---: | ---: | ---: |
+| `/fr/` | 74.1 KB | — | 84.5% |
+| `/fr/about` | 75.1 KB | — | 86.4% |
+| `/fr/blog` | 75.4 KB | — | 87.4% |
+| `/fr/careers` | 75.7 KB | — | 86.5% |
+| `/fr/contact` | 75.9 KB | — | 98.1% |
+| `/fr/faq` | 75.4 KB | — | 91.3% |
+| `/fr/pricing` | 75.6 KB | — | 91.3% |
+| `/fr/products` | 75.4 KB | — | 90.3% |
+| `/fr/settings` | 76.3 KB | — | 93.2% |
+| `/fr/team` | 75.3 KB | — | 89.3% |
+
+**Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-svelte-wuchale-static/bundle/rollup-visualizer.html)
 
 </details>
 
 <details>
-<summary><strong>Scoped Dynamic</strong> — per-locale reactivity</summary>
+<summary><strong>Dynamic</strong> — per-locale page bundle</summary>
 
-| Locale | E2E avg | E2E min | E2E max | Profiler avg |
-| :---: | ---: | ---: | ---: | ---: |
-| `en` | 0.7 ms | 0.3 ms | 1.9 ms | 0.0 ms |
-| `fr` | 0.4 ms | 0.3 ms | 0.6 ms | 0.0 ms |
+**Locale: `en`**
+
+| Page | JS (gz) | Locale leak % | Page leak % |
+| :--- | ---: | ---: | ---: |
+| `/en/` | 74.1 KB | — | 81.4% |
+| `/en/about` | 75.1 KB | — | 88.4% |
+| `/en/blog` | 75.4 KB | — | 84.9% |
+| `/en/careers` | 75.7 KB | — | 87.4% |
+| `/en/contact` | 75.9 KB | — | 98.8% |
+| `/en/faq` | 75.4 KB | — | 88.4% |
+| `/en/pricing` | 75.6 KB | — | 95.4% |
+| `/en/products` | 75.4 KB | — | 90.7% |
+| `/en/settings` | 76.3 KB | — | 94.2% |
+| `/en/team` | 75.3 KB | — | 88.4% |
+
+**Locale: `fr`**
+
+| Page | JS (gz) | Locale leak % | Page leak % |
+| :--- | ---: | ---: | ---: |
+| `/fr/` | 74.1 KB | — | 84.5% |
+| `/fr/about` | 75.1 KB | — | 86.4% |
+| `/fr/blog` | 75.4 KB | — | 87.4% |
+| `/fr/careers` | 75.7 KB | — | 86.5% |
+| `/fr/contact` | 75.9 KB | — | 98.1% |
+| `/fr/faq` | 75.4 KB | — | 91.3% |
+| `/fr/pricing` | 75.6 KB | — | 91.3% |
+| `/fr/products` | 75.4 KB | — | 90.3% |
+| `/fr/settings` | 76.3 KB | — | 93.2% |
+| `/fr/team` | 75.3 KB | — | 89.3% |
+
+**Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-svelte-wuchale-static/bundle/rollup-visualizer.html)
 
 </details>
 
 <details>
-<summary><strong>Scoped Dynamic</strong> — per-locale rendering</summary>
+<summary><strong>Scoped Static</strong> — per-locale page bundle</summary>
 
-| Locale | Page load | Hydration | React mount |
-| :---: | ---: | ---: | ---: |
-| `en` | 13.0 ms | 6.2 ms | 2.0 ms |
-| `fr` | 13.0 ms | 6.3 ms | 2.0 ms |
+**Locale: `en`**
+
+| Page | JS (gz) | Locale leak % | Page leak % |
+| :--- | ---: | ---: | ---: |
+| `/en/` | 74.1 KB | — | 81.4% |
+| `/en/about` | 75.1 KB | — | 88.4% |
+| `/en/blog` | 75.4 KB | — | 84.9% |
+| `/en/careers` | 75.7 KB | — | 87.4% |
+| `/en/contact` | 75.9 KB | — | 98.8% |
+| `/en/faq` | 75.4 KB | — | 88.4% |
+| `/en/pricing` | 75.6 KB | — | 95.4% |
+| `/en/products` | 75.4 KB | — | 90.7% |
+| `/en/settings` | 76.3 KB | — | 94.2% |
+| `/en/team` | 75.3 KB | — | 88.4% |
+
+**Locale: `fr`**
+
+| Page | JS (gz) | Locale leak % | Page leak % |
+| :--- | ---: | ---: | ---: |
+| `/fr/` | 74.1 KB | — | 84.5% |
+| `/fr/about` | 75.1 KB | — | 86.4% |
+| `/fr/blog` | 75.4 KB | — | 87.4% |
+| `/fr/careers` | 75.7 KB | — | 86.5% |
+| `/fr/contact` | 75.9 KB | — | 98.1% |
+| `/fr/faq` | 75.4 KB | — | 91.3% |
+| `/fr/pricing` | 75.6 KB | — | 91.3% |
+| `/fr/products` | 75.4 KB | — | 90.3% |
+| `/fr/settings` | 76.3 KB | — | 93.2% |
+| `/fr/team` | 75.3 KB | — | 89.3% |
+
+**Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-svelte-wuchale-static/bundle/rollup-visualizer.html)
+
+</details>
+
+<details>
+<summary><strong>Scoped Dynamic</strong> — per-locale page bundle</summary>
+
+**Locale: `en`**
+
+| Page | JS (gz) | Locale leak % | Page leak % |
+| :--- | ---: | ---: | ---: |
+| `/en/` | 74.1 KB | — | 81.4% |
+| `/en/about` | 75.1 KB | — | 88.4% |
+| `/en/blog` | 75.4 KB | — | 84.9% |
+| `/en/careers` | 75.7 KB | — | 87.4% |
+| `/en/contact` | 75.9 KB | — | 98.8% |
+| `/en/faq` | 75.4 KB | — | 88.4% |
+| `/en/pricing` | 75.6 KB | — | 95.4% |
+| `/en/products` | 75.4 KB | — | 90.7% |
+| `/en/settings` | 76.3 KB | — | 94.2% |
+| `/en/team` | 75.3 KB | — | 88.4% |
+
+**Locale: `fr`**
+
+| Page | JS (gz) | Locale leak % | Page leak % |
+| :--- | ---: | ---: | ---: |
+| `/fr/` | 74.1 KB | — | 84.5% |
+| `/fr/about` | 75.1 KB | — | 86.4% |
+| `/fr/blog` | 75.4 KB | — | 87.4% |
+| `/fr/careers` | 75.7 KB | — | 86.5% |
+| `/fr/contact` | 75.9 KB | — | 98.1% |
+| `/fr/faq` | 75.4 KB | — | 91.3% |
+| `/fr/pricing` | 75.6 KB | — | 91.3% |
+| `/fr/products` | 75.4 KB | — | 90.3% |
+| `/fr/settings` | 76.3 KB | — | 93.2% |
+| `/fr/team` | 75.3 KB | — | 89.3% |
+
+**Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/vite-svelte-wuchale-static/bundle/rollup-visualizer.html)
 
 </details>
 
@@ -1370,10 +1494,10 @@ _Generated: 2026-11-20_
 
 | Metric | Count |
 | :--- | :--- |
-| Total libraries | 6 |
-| Total app entries | 8 |
+| Total libraries | 7 |
+| Total app entries | 10 |
 | With lib size data | 6 |
-| With page bundle data | 24 |
-| With component data | 24 |
-| With reactivity data | 18 |
-| With rendering data | 18 |
+| With page bundle data | 28 |
+| With component data | 28 |
+| With reactivity data | 16 |
+| With rendering data | 16 |

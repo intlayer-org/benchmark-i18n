@@ -2,7 +2,7 @@
   "library": "gt-react",
   "package": "gt-react",
   "version": "11.4.5",
-  "updatedAt": "2026-09-28T00:50:46.128Z",
+  "updatedAt": "2026-12-05T04:42:22.428Z",
   "frameworks": {
     "tanstack": {
       "global": {
@@ -16,8 +16,7 @@
           "react": "19.3.0",
           "vite": "8.2.2"
         },
-        "measuredAt": "2026-09-28T00:50:46.128Z",
-        "inferredFrom": "bun.lock@a9c0b413",
+        "measuredAt": "2026-12-05T04:42:22.428Z",
         "libSize": {
           "status": "ok",
           "gzip": 38041,
@@ -36,8 +35,8 @@
           "vite": "8.2.2"
         },
         "measuredAt": {
-          "pageBundle": "2026-09-28T00:50:27.340Z",
-          "components": "2026-09-28T00:50:45.060Z"
+          "pageBundle": "2026-12-05T04:42:07.534Z",
+          "components": "2026-12-05T04:42:21.609Z"
         },
         "overallStatus": "partial",
         "pageBundle": {
@@ -89,9 +88,9 @@
                   "path": "/en/blog",
                   "page": "blog",
                   "jsGzipSize": 201091,
-                  "totalGzipSize": 213425,
+                  "totalGzipSize": 213424,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 7324,
+                  "htmlGzipSize": 7323,
                   "fileCount": 8,
                   "jsFileCount": 6,
                   "localeLeakagePercent": null,
@@ -115,9 +114,9 @@
                   "path": "/en/contact",
                   "page": "contact",
                   "jsGzipSize": 200803,
-                  "totalGzipSize": 212912,
+                  "totalGzipSize": 212907,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 7099,
+                  "htmlGzipSize": 7094,
                   "fileCount": 8,
                   "jsFileCount": 6,
                   "localeLeakagePercent": null,
@@ -141,9 +140,9 @@
                   "path": "/en/pricing",
                   "page": "pricing",
                   "jsGzipSize": 200941,
-                  "totalGzipSize": 213087,
+                  "totalGzipSize": 213090,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 7136,
+                  "htmlGzipSize": 7139,
                   "fileCount": 8,
                   "jsFileCount": 6,
                   "localeLeakagePercent": null,
@@ -167,9 +166,9 @@
                   "path": "/en/settings",
                   "page": "settings",
                   "jsGzipSize": 202197,
-                  "totalGzipSize": 214588,
+                  "totalGzipSize": 214589,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 7381,
+                  "htmlGzipSize": 7382,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": null,
@@ -250,9 +249,9 @@
                   "path": "/fr/careers",
                   "page": "careers",
                   "jsGzipSize": 201508,
-                  "totalGzipSize": 216521,
+                  "totalGzipSize": 216522,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 10003,
+                  "htmlGzipSize": 10004,
                   "fileCount": 9,
                   "jsFileCount": 7,
                   "localeLeakagePercent": null,
@@ -289,9 +288,9 @@
                   "path": "/fr/pricing",
                   "page": "pricing",
                   "jsGzipSize": 200941,
-                  "totalGzipSize": 215982,
+                  "totalGzipSize": 215983,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 10031,
+                  "htmlGzipSize": 10032,
                   "fileCount": 8,
                   "jsFileCount": 6,
                   "localeLeakagePercent": null,
@@ -315,9 +314,9 @@
                   "path": "/fr/settings",
                   "page": "settings",
                   "jsGzipSize": 202197,
-                  "totalGzipSize": 217478,
+                  "totalGzipSize": 217477,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 10271,
+                  "htmlGzipSize": 10270,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": null,
@@ -347,10 +346,6 @@
           "pageLeakAvgPct": null,
           "otherPageContentLeakAvgPct": 82.08853921833148,
           "leakMetricsExcluded": true
-        },
-        "inferredFrom": {
-          "pageBundle": "bun.lock@a9c0b413",
-          "components": "bun.lock@a9c0b413"
         },
         "components": {
           "status": "ok",

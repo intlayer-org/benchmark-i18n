@@ -1,6 +1,24 @@
 {
-  "timestamp": "2026-09-26T22:29:05.315Z",
+  "timestamp": "2026-12-05T04:35:52.796Z",
   "packageName": "vite-svelte-paraglide-js-static",
+  "packages": {
+    "@inlang/paraglide-js": "2.25.1",
+    "@inlang/paraglide-vite": "1.4.0",
+    "@inlang/plugin-message-format": "4.4.0",
+    "@playwright/test": "1.63.0",
+    "@sveltejs/vite-plugin-svelte": "7.3.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tsconfig/svelte": "5.0.8",
+    "@types/node": "26.4.1",
+    "bun": "1.4.2",
+    "lucide-svelte": "1.0.1",
+    "svelte": "5.57.0",
+    "svelte-check": "4.7.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2"
+  },
   "framework": "svelte",
   "summary": {
     "totalComponents": 1,

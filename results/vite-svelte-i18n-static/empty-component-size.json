@@ -1,6 +1,22 @@
 {
-  "timestamp": "2026-09-09T19:21:25.247Z",
+  "timestamp": "2026-12-05T04:36:09.224Z",
   "packageName": "vite-svelte-i18n-static",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@sveltejs/vite-plugin-svelte": "7.3.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tsconfig/svelte": "5.0.8",
+    "@types/node": "26.4.1",
+    "bun": "1.4.2",
+    "lucide-svelte": "1.0.1",
+    "svelte": "5.57.0",
+    "svelte-check": "4.7.6",
+    "svelte-i18n": "4.0.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2"
+  },
   "framework": "svelte",
   "summary": {
     "totalComponents": 1,

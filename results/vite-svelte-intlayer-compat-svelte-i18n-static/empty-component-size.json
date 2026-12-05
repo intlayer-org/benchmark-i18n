@@ -1,21 +1,42 @@
 {
-  "timestamp": "2026-11-20T18:38:38.636Z",
+  "timestamp": "2026-12-05T04:41:21.585Z",
   "packageName": "vite-svelte-intlayer-compat-svelte-i18n-static",
+  "packages": {
+    "@intlayer/svelte-i18n": "9.8.3",
+    "@intlayer/sync-json-plugin": "9.8.3",
+    "@playwright/test": "1.63.0",
+    "@sveltejs/vite-plugin-svelte": "7.3.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tsconfig/svelte": "5.0.8",
+    "@types/node": "26.4.1",
+    "bun": "1.4.2",
+    "intlayer": "9.8.3",
+    "lucide-svelte": "1.0.1",
+    "svelte": "5.57.0",
+    "svelte-check": "4.7.6",
+    "svelte-i18n": "4.0.1",
+    "svelte-intlayer": "9.8.3",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vite-intlayer": "9.8.3"
+  },
   "framework": "svelte",
   "summary": {
     "totalComponents": 1,
     "totalUnminifiedBytes": 36983,
     "totalMinifiedBytes": 21461,
-    "totalGzipBytes": 7274
+    "totalGzipBytes": 7275
   },
   "components": [
     {
       "name": "EmptyComponent.svelte",
       "category": "Synthetic",
       "unminifiedBytes": 36983,
-      "unminifiedGzipBytes": 9961,
+      "unminifiedGzipBytes": 9965,
       "minifiedBytes": 21461,
-      "minifiedGzipBytes": 7274
+      "minifiedGzipBytes": 7275
     }
   ]
 }

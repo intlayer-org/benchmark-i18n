@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-12-05T04:37:25.490Z",
+  "packageName": "vite-react-tolgee-static",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/react": "16.3.3",
+    "@tolgee/react": "7.2.0",
+    "@tolgee/web": "7.2.1",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "bun": "1.4.2",
+    "jsdom": "30.0.1",
+    "lucide-react": "1.43.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-router-dom": "7.14.2",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2"
+  },
+  "summary": {
+    "totalComponents": 1,
+    "totalUnminifiedBytes": 77009,
+    "totalMinifiedBytes": 50520,
+    "totalGzipBytes": 15762
+  },
+  "components": [
+    {
+      "name": "EmptyComponent.tsx",
+      "category": "Synthetic",
+      "unminifiedBytes": 77009,
+      "unminifiedGzipBytes": 20195,
+      "minifiedBytes": 50520,
+      "minifiedGzipBytes": 15762
+    }
+  ]
+}

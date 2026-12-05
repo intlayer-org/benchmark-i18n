@@ -2,7 +2,7 @@
   "library": "react-intl",
   "package": "react-intl",
   "version": "10.1.26",
-  "updatedAt": "2026-09-28T00:52:58.093Z",
+  "updatedAt": "2026-12-05T04:39:17.196Z",
   "frameworks": {
     "tanstack": {
       "global": {
@@ -15,8 +15,7 @@
           "react-intl": "10.1.26",
           "vite": "8.2.2"
         },
-        "measuredAt": "2026-09-28T00:52:45.059Z",
-        "inferredFrom": "bun.lock@a9c0b413",
+        "measuredAt": "2026-12-05T04:36:34.019Z",
         "libSize": {
           "status": "ok",
           "gzip": 15476,
@@ -34,8 +33,8 @@
           "vite": "8.2.2"
         },
         "measuredAt": {
-          "pageBundle": "2026-09-28T00:52:33.375Z",
-          "components": "2026-09-28T00:52:44.147Z"
+          "pageBundle": "2026-12-05T04:36:25.962Z",
+          "components": "2026-12-05T04:36:33.342Z"
         },
         "overallStatus": "partial",
         "pageBundle": {
@@ -71,9 +70,9 @@
                   "path": "/en/",
                   "page": "home",
                   "jsGzipSize": 201780,
-                  "totalGzipSize": 218082,
+                  "totalGzipSize": 218085,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 11292,
+                  "htmlGzipSize": 11295,
                   "fileCount": 9,
                   "jsFileCount": 7,
                   "localeLeakagePercent": 54.123711340206185,
@@ -136,9 +135,9 @@
                   "path": "/en/faq",
                   "page": "faq",
                   "jsGzipSize": 200801,
-                  "totalGzipSize": 216683,
+                  "totalGzipSize": 216684,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 10872,
+                  "htmlGzipSize": 10873,
                   "fileCount": 8,
                   "jsFileCount": 6,
                   "localeLeakagePercent": 54.123711340206185,
@@ -149,9 +148,9 @@
                   "path": "/en/pricing",
                   "page": "pricing",
                   "jsGzipSize": 201039,
-                  "totalGzipSize": 217081,
+                  "totalGzipSize": 217082,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 11032,
+                  "htmlGzipSize": 11033,
                   "fileCount": 8,
                   "jsFileCount": 6,
                   "localeLeakagePercent": 53.84615384615385,
@@ -162,9 +161,9 @@
                   "path": "/en/products",
                   "page": "products",
                   "jsGzipSize": 200859,
-                  "totalGzipSize": 216760,
+                  "totalGzipSize": 216759,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 10891,
+                  "htmlGzipSize": 10890,
                   "fileCount": 8,
                   "jsFileCount": 6,
                   "localeLeakagePercent": 54.123711340206185,
@@ -175,9 +174,9 @@
                   "path": "/en/settings",
                   "page": "settings",
                   "jsGzipSize": 202346,
-                  "totalGzipSize": 218580,
+                  "totalGzipSize": 218581,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 11224,
+                  "htmlGzipSize": 11225,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": 54.123711340206185,
@@ -229,9 +228,9 @@
                   "path": "/fr/",
                   "page": "home",
                   "jsGzipSize": 201780,
-                  "totalGzipSize": 219334,
+                  "totalGzipSize": 219335,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 12544,
+                  "htmlGzipSize": 12545,
                   "fileCount": 9,
                   "jsFileCount": 7,
                   "localeLeakagePercent": 45.876288659793815,
@@ -255,9 +254,9 @@
                   "path": "/fr/blog",
                   "page": "blog",
                   "jsGzipSize": 200927,
-                  "totalGzipSize": 218124,
+                  "totalGzipSize": 218125,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 12187,
+                  "htmlGzipSize": 12188,
                   "fileCount": 8,
                   "jsFileCount": 6,
                   "localeLeakagePercent": 45.876288659793815,
@@ -294,9 +293,9 @@
                   "path": "/fr/faq",
                   "page": "faq",
                   "jsGzipSize": 200801,
-                  "totalGzipSize": 217916,
+                  "totalGzipSize": 217915,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 12105,
+                  "htmlGzipSize": 12104,
                   "fileCount": 8,
                   "jsFileCount": 6,
                   "localeLeakagePercent": 45.876288659793815,
@@ -320,9 +319,9 @@
                   "path": "/fr/products",
                   "page": "products",
                   "jsGzipSize": 200859,
-                  "totalGzipSize": 218026,
+                  "totalGzipSize": 218025,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 12157,
+                  "htmlGzipSize": 12156,
                   "fileCount": 8,
                   "jsFileCount": 6,
                   "localeLeakagePercent": 45.876288659793815,
@@ -364,10 +363,6 @@
           "localeLeakAvgPct": 49.97435897435896,
           "pageLeakAvgPct": 89.71453274410125,
           "otherPageContentLeakAvgPct": 89.71453274410125
-        },
-        "inferredFrom": {
-          "pageBundle": "bun.lock@a9c0b413",
-          "components": "bun.lock@a9c0b413"
         },
         "components": {
           "status": "ok",
@@ -645,8 +640,8 @@
           "vite": "8.2.2"
         },
         "measuredAt": {
-          "pageBundle": "2026-09-28T00:52:47.230Z",
-          "components": "2026-09-28T00:52:58.093Z"
+          "pageBundle": "2026-12-05T04:33:39.507Z",
+          "components": "2026-12-05T04:33:48.411Z"
         },
         "overallStatus": "partial",
         "pageBundle": {
@@ -708,9 +703,9 @@
                   "path": "/en/blog",
                   "page": "blog",
                   "jsGzipSize": 133824,
-                  "totalGzipSize": 149783,
+                  "totalGzipSize": 149784,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 10949,
+                  "htmlGzipSize": 10950,
                   "fileCount": 8,
                   "jsFileCount": 6,
                   "localeLeakagePercent": 0,
@@ -721,9 +716,9 @@
                   "path": "/en/careers",
                   "page": "careers",
                   "jsGzipSize": 134291,
-                  "totalGzipSize": 150386,
+                  "totalGzipSize": 150387,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 11085,
+                  "htmlGzipSize": 11086,
                   "fileCount": 9,
                   "jsFileCount": 7,
                   "localeLeakagePercent": 0,
@@ -760,9 +755,9 @@
                   "path": "/en/pricing",
                   "page": "pricing",
                   "jsGzipSize": 133934,
-                  "totalGzipSize": 149977,
+                  "totalGzipSize": 149976,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 11033,
+                  "htmlGzipSize": 11032,
                   "fileCount": 8,
                   "jsFileCount": 6,
                   "localeLeakagePercent": 0,
@@ -866,9 +861,9 @@
                   "path": "/fr/blog",
                   "page": "blog",
                   "jsGzipSize": 133824,
-                  "totalGzipSize": 151023,
+                  "totalGzipSize": 151024,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 12189,
+                  "htmlGzipSize": 12190,
                   "fileCount": 8,
                   "jsFileCount": 6,
                   "localeLeakagePercent": 0,
@@ -944,9 +939,9 @@
                   "path": "/fr/settings",
                   "page": "settings",
                   "jsGzipSize": 135233,
-                  "totalGzipSize": 152702,
+                  "totalGzipSize": 152701,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 12459,
+                  "htmlGzipSize": 12458,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": 0,
@@ -975,10 +970,6 @@
           "localeLeakAvgPct": 0,
           "pageLeakAvgPct": 89.71453274410125,
           "otherPageContentLeakAvgPct": 89.71453274410125
-        },
-        "inferredFrom": {
-          "pageBundle": "bun.lock@a9c0b413",
-          "components": "bun.lock@a9c0b413"
         },
         "components": {
           "status": "ok",
@@ -1256,8 +1247,8 @@
           "vite": "8.2.2"
         },
         "measuredAt": {
-          "pageBundle": "2026-09-28T00:52:02.987Z",
-          "components": "2026-09-28T00:52:18.129Z"
+          "pageBundle": "2026-12-05T04:31:07.610Z",
+          "components": "2026-12-05T04:31:22.964Z"
         },
         "overallStatus": "partial",
         "pageBundle": {
@@ -1332,9 +1323,9 @@
                   "path": "/en/careers",
                   "page": "careers",
                   "jsGzipSize": 138594,
-                  "totalGzipSize": 148387,
+                  "totalGzipSize": 148381,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 4783,
+                  "htmlGzipSize": 4777,
                   "fileCount": 12,
                   "jsFileCount": 10,
                   "localeLeakagePercent": 0,
@@ -1345,9 +1336,9 @@
                   "path": "/en/contact",
                   "page": "contact",
                   "jsGzipSize": 138075,
-                  "totalGzipSize": 147306,
+                  "totalGzipSize": 147305,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 4221,
+                  "htmlGzipSize": 4220,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": 0,
@@ -1397,9 +1388,9 @@
                   "path": "/en/settings",
                   "page": "settings",
                   "jsGzipSize": 139591,
-                  "totalGzipSize": 149270,
+                  "totalGzipSize": 149269,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 4669,
+                  "htmlGzipSize": 4668,
                   "fileCount": 14,
                   "jsFileCount": 12,
                   "localeLeakagePercent": 0,
@@ -1451,9 +1442,9 @@
                   "path": "/fr/",
                   "page": "home",
                   "jsGzipSize": 138986,
-                  "totalGzipSize": 150489,
+                  "totalGzipSize": 150490,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 6493,
+                  "htmlGzipSize": 6494,
                   "fileCount": 12,
                   "jsFileCount": 10,
                   "localeLeakagePercent": 0,
@@ -1516,9 +1507,9 @@
                   "path": "/fr/faq",
                   "page": "faq",
                   "jsGzipSize": 137987,
-                  "totalGzipSize": 148327,
+                  "totalGzipSize": 148324,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 5330,
+                  "htmlGzipSize": 5327,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": 0,
@@ -1542,9 +1533,9 @@
                   "path": "/fr/products",
                   "page": "products",
                   "jsGzipSize": 138042,
-                  "totalGzipSize": 147738,
+                  "totalGzipSize": 147737,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 4686,
+                  "htmlGzipSize": 4685,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": 0,
@@ -1555,9 +1546,9 @@
                   "path": "/fr/settings",
                   "page": "settings",
                   "jsGzipSize": 139591,
-                  "totalGzipSize": 149510,
+                  "totalGzipSize": 149509,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 4909,
+                  "htmlGzipSize": 4908,
                   "fileCount": 14,
                   "jsFileCount": 12,
                   "localeLeakagePercent": 0,
@@ -1568,9 +1559,9 @@
                   "path": "/fr/team",
                   "page": "team",
                   "jsGzipSize": 138049,
-                  "totalGzipSize": 147937,
+                  "totalGzipSize": 147936,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 4878,
+                  "htmlGzipSize": 4877,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": 0,
@@ -1586,10 +1577,6 @@
           "localeLeakAvgPct": 0,
           "pageLeakAvgPct": 0,
           "otherPageContentLeakAvgPct": 0
-        },
-        "inferredFrom": {
-          "pageBundle": "bun.lock@a9c0b413",
-          "components": "bun.lock@a9c0b413"
         },
         "components": {
           "status": "ok",
@@ -1867,8 +1854,8 @@
           "vite": "8.2.2"
         },
         "measuredAt": {
-          "pageBundle": "2026-09-28T00:47:38.705Z",
-          "components": "2026-09-28T00:47:45.527Z"
+          "pageBundle": "2026-12-05T04:36:13.223Z",
+          "components": "2026-12-05T04:36:20.178Z"
         },
         "overallStatus": "partial",
         "pageBundle": {
@@ -1904,9 +1891,9 @@
                   "path": "/en/",
                   "page": "home",
                   "jsGzipSize": 138986,
-                  "totalGzipSize": 149983,
+                  "totalGzipSize": 149984,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 5987,
+                  "htmlGzipSize": 5988,
                   "fileCount": 12,
                   "jsFileCount": 10,
                   "localeLeakagePercent": 0,
@@ -1917,9 +1904,9 @@
                   "path": "/en/about",
                   "page": "about",
                   "jsGzipSize": 138032,
-                  "totalGzipSize": 148056,
+                  "totalGzipSize": 148057,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 5014,
+                  "htmlGzipSize": 5015,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": 0,
@@ -1956,9 +1943,9 @@
                   "path": "/en/contact",
                   "page": "contact",
                   "jsGzipSize": 138075,
-                  "totalGzipSize": 147306,
+                  "totalGzipSize": 147305,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 4221,
+                  "htmlGzipSize": 4220,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": 0,
@@ -1969,9 +1956,9 @@
                   "path": "/en/faq",
                   "page": "faq",
                   "jsGzipSize": 137987,
-                  "totalGzipSize": 147958,
+                  "totalGzipSize": 147957,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 4961,
+                  "htmlGzipSize": 4960,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": 0,
@@ -1995,9 +1982,9 @@
                   "path": "/en/products",
                   "page": "products",
                   "jsGzipSize": 138042,
-                  "totalGzipSize": 147470,
+                  "totalGzipSize": 147469,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 4418,
+                  "htmlGzipSize": 4417,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": 0,
@@ -2021,9 +2008,9 @@
                   "path": "/en/team",
                   "page": "team",
                   "jsGzipSize": 138049,
-                  "totalGzipSize": 147655,
+                  "totalGzipSize": 147652,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 4596,
+                  "htmlGzipSize": 4593,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": 0,
@@ -2153,9 +2140,9 @@
                   "path": "/fr/products",
                   "page": "products",
                   "jsGzipSize": 138042,
-                  "totalGzipSize": 147738,
+                  "totalGzipSize": 147737,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 4686,
+                  "htmlGzipSize": 4685,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": 0,
@@ -2166,9 +2153,9 @@
                   "path": "/fr/settings",
                   "page": "settings",
                   "jsGzipSize": 139591,
-                  "totalGzipSize": 149509,
+                  "totalGzipSize": 149510,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 4908,
+                  "htmlGzipSize": 4909,
                   "fileCount": 14,
                   "jsFileCount": 12,
                   "localeLeakagePercent": 0,
@@ -2179,9 +2166,9 @@
                   "path": "/fr/team",
                   "page": "team",
                   "jsGzipSize": 138049,
-                  "totalGzipSize": 147937,
+                  "totalGzipSize": 147936,
                   "cssGzipSize": 5010,
-                  "htmlGzipSize": 4878,
+                  "htmlGzipSize": 4877,
                   "fileCount": 11,
                   "jsFileCount": 9,
                   "localeLeakagePercent": 0,
@@ -2197,10 +2184,6 @@
           "localeLeakAvgPct": 0,
           "pageLeakAvgPct": 0,
           "otherPageContentLeakAvgPct": 0
-        },
-        "inferredFrom": {
-          "pageBundle": "bun.lock@a9c0b413",
-          "components": "bun.lock@a9c0b413"
         },
         "components": {
           "status": "ok",
@@ -2464,6 +2447,1250 @@
               "minified": 93741,
               "unminified": 122132,
               "unminifiedGzip": 28714
+            }
+          ]
+        }
+      }
+    },
+    "vite-react": {
+      "global": {
+        "version": "10.1.26",
+        "appName": "vite-react-react-intl-static",
+        "packages": {
+          "react": "19.3.0",
+          "react-intl": "10.1.26",
+          "vite": "8.2.2"
+        },
+        "measuredAt": "2026-12-05T04:38:02.534Z",
+        "libSize": {
+          "status": "ok",
+          "gzip": 15515,
+          "minified": 62420,
+          "unminified": 90298
+        }
+      },
+      "static": {
+        "appName": "vite-react-react-intl-static",
+        "packages": {
+          "react": "19.3.0",
+          "react-intl": "10.1.26",
+          "vite": "8.2.2"
+        },
+        "measuredAt": {
+          "pageBundle": "2026-12-05T04:37:52.963Z",
+          "components": "2026-12-05T04:38:02.112Z"
+        },
+        "overallStatus": "partial",
+        "pageBundle": {
+          "status": "ok",
+          "byLocale": {
+            "en": {
+              "jsGzip": {
+                "avg": 173094.3,
+                "median": 172879,
+                "min": 172767,
+                "max": 174304
+              },
+              "localeLeakPct": {
+                "avg": 54.123711340206185,
+                "median": 54.123711340206185,
+                "min": 54.123711340206185,
+                "max": 54.123711340206185
+              },
+              "pageLeakPct": {
+                "avg": 89.79915433403804,
+                "median": 88.37209302325581,
+                "min": 81.3953488372093,
+                "max": 98.83720930232558
+              },
+              "otherPageContentLeakPct": {
+                "avg": 89.79915433403804,
+                "median": 88.37209302325581,
+                "min": 81.3953488372093,
+                "max": 98.83720930232558
+              },
+              "pages": [
+                {
+                  "path": "/en/",
+                  "page": "home",
+                  "jsGzipSize": 173264,
+                  "totalGzipSize": 178899,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 54.123711340206185,
+                  "pageLeakagePercent": 81.3953488372093,
+                  "otherPageContentLeakagePercent": 81.3953488372093
+                },
+                {
+                  "path": "/en/about",
+                  "page": "about",
+                  "jsGzipSize": 172821,
+                  "totalGzipSize": 178456,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 54.123711340206185,
+                  "pageLeakagePercent": 88.37209302325581,
+                  "otherPageContentLeakagePercent": 88.37209302325581
+                },
+                {
+                  "path": "/en/blog",
+                  "page": "blog",
+                  "jsGzipSize": 172899,
+                  "totalGzipSize": 178534,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 54.123711340206185,
+                  "pageLeakagePercent": 84.88372093023256,
+                  "otherPageContentLeakagePercent": 84.88372093023256
+                },
+                {
+                  "path": "/en/careers",
+                  "page": "careers",
+                  "jsGzipSize": 173360,
+                  "totalGzipSize": 178995,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 54.123711340206185,
+                  "pageLeakagePercent": 86.36363636363636,
+                  "otherPageContentLeakagePercent": 86.36363636363636
+                },
+                {
+                  "path": "/en/contact",
+                  "page": "contact",
+                  "jsGzipSize": 172859,
+                  "totalGzipSize": 178494,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 54.123711340206185,
+                  "pageLeakagePercent": 98.83720930232558,
+                  "otherPageContentLeakagePercent": 98.83720930232558
+                },
+                {
+                  "path": "/en/faq",
+                  "page": "faq",
+                  "jsGzipSize": 172767,
+                  "totalGzipSize": 178402,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 54.123711340206185,
+                  "pageLeakagePercent": 88.37209302325581,
+                  "otherPageContentLeakagePercent": 88.37209302325581
+                },
+                {
+                  "path": "/en/pricing",
+                  "page": "pricing",
+                  "jsGzipSize": 173009,
+                  "totalGzipSize": 178644,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 54.123711340206185,
+                  "pageLeakagePercent": 96.51162790697676,
+                  "otherPageContentLeakagePercent": 96.51162790697676
+                },
+                {
+                  "path": "/en/products",
+                  "page": "products",
+                  "jsGzipSize": 172826,
+                  "totalGzipSize": 178461,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 54.123711340206185,
+                  "pageLeakagePercent": 90.69767441860465,
+                  "otherPageContentLeakagePercent": 90.69767441860465
+                },
+                {
+                  "path": "/en/settings",
+                  "page": "settings",
+                  "jsGzipSize": 174304,
+                  "totalGzipSize": 179939,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 10,
+                  "jsFileCount": 8,
+                  "localeLeakagePercent": 54.123711340206185,
+                  "pageLeakagePercent": 94.18604651162791,
+                  "otherPageContentLeakagePercent": 94.18604651162791
+                },
+                {
+                  "path": "/en/team",
+                  "page": "team",
+                  "jsGzipSize": 172834,
+                  "totalGzipSize": 178469,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 54.123711340206185,
+                  "pageLeakagePercent": 88.37209302325581,
+                  "otherPageContentLeakagePercent": 88.37209302325581
+                }
+              ]
+            },
+            "fr": {
+              "jsGzip": {
+                "avg": 173094.3,
+                "median": 172879,
+                "min": 172767,
+                "max": 174304
+              },
+              "localeLeakPct": {
+                "avg": 45.87628865979382,
+                "median": 45.876288659793815,
+                "min": 45.876288659793815,
+                "max": 45.876288659793815
+              },
+              "pageLeakPct": {
+                "avg": 89.83031674208145,
+                "median": 89.70588235294119,
+                "min": 84.31372549019608,
+                "max": 98.0392156862745
+              },
+              "otherPageContentLeakPct": {
+                "avg": 89.83031674208145,
+                "median": 89.70588235294119,
+                "min": 84.31372549019608,
+                "max": 98.0392156862745
+              },
+              "pages": [
+                {
+                  "path": "/fr/",
+                  "page": "home",
+                  "jsGzipSize": 173264,
+                  "totalGzipSize": 178899,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 45.876288659793815,
+                  "pageLeakagePercent": 84.31372549019608,
+                  "otherPageContentLeakagePercent": 84.31372549019608
+                },
+                {
+                  "path": "/fr/about",
+                  "page": "about",
+                  "jsGzipSize": 172821,
+                  "totalGzipSize": 178456,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 45.876288659793815,
+                  "pageLeakagePercent": 86.27450980392157,
+                  "otherPageContentLeakagePercent": 86.27450980392157
+                },
+                {
+                  "path": "/fr/blog",
+                  "page": "blog",
+                  "jsGzipSize": 172899,
+                  "totalGzipSize": 178534,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 45.876288659793815,
+                  "pageLeakagePercent": 87.25490196078431,
+                  "otherPageContentLeakagePercent": 87.25490196078431
+                },
+                {
+                  "path": "/fr/careers",
+                  "page": "careers",
+                  "jsGzipSize": 173360,
+                  "totalGzipSize": 178995,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 45.876288659793815,
+                  "pageLeakagePercent": 86.53846153846155,
+                  "otherPageContentLeakagePercent": 86.53846153846155
+                },
+                {
+                  "path": "/fr/contact",
+                  "page": "contact",
+                  "jsGzipSize": 172859,
+                  "totalGzipSize": 178494,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 45.876288659793815,
+                  "pageLeakagePercent": 98.0392156862745,
+                  "otherPageContentLeakagePercent": 98.0392156862745
+                },
+                {
+                  "path": "/fr/faq",
+                  "page": "faq",
+                  "jsGzipSize": 172767,
+                  "totalGzipSize": 178402,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 45.876288659793815,
+                  "pageLeakagePercent": 91.17647058823529,
+                  "otherPageContentLeakagePercent": 91.17647058823529
+                },
+                {
+                  "path": "/fr/pricing",
+                  "page": "pricing",
+                  "jsGzipSize": 173009,
+                  "totalGzipSize": 178644,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 45.876288659793815,
+                  "pageLeakagePercent": 92.15686274509804,
+                  "otherPageContentLeakagePercent": 92.15686274509804
+                },
+                {
+                  "path": "/fr/products",
+                  "page": "products",
+                  "jsGzipSize": 172826,
+                  "totalGzipSize": 178461,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 45.876288659793815,
+                  "pageLeakagePercent": 90.19607843137256,
+                  "otherPageContentLeakagePercent": 90.19607843137256
+                },
+                {
+                  "path": "/fr/settings",
+                  "page": "settings",
+                  "jsGzipSize": 174304,
+                  "totalGzipSize": 179939,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 10,
+                  "jsFileCount": 8,
+                  "localeLeakagePercent": 45.876288659793815,
+                  "pageLeakagePercent": 93.13725490196079,
+                  "otherPageContentLeakagePercent": 93.13725490196079
+                },
+                {
+                  "path": "/fr/team",
+                  "page": "team",
+                  "jsGzipSize": 172834,
+                  "totalGzipSize": 178469,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 625,
+                  "fileCount": 7,
+                  "jsFileCount": 5,
+                  "localeLeakagePercent": 45.876288659793815,
+                  "pageLeakagePercent": 89.2156862745098,
+                  "otherPageContentLeakagePercent": 89.2156862745098
+                }
+              ]
+            }
+          },
+          "jsGzipMin": 172767,
+          "jsGzipAvg": 173094.3,
+          "jsGzipMax": 174304,
+          "localeLeakAvgPct": 49.99999999999998,
+          "pageLeakAvgPct": 89.81473553805975,
+          "otherPageContentLeakAvgPct": 89.81473553805975
+        },
+        "components": {
+          "status": "ok",
+          "gzipMin": 20,
+          "gzipAvg": 73119.39393939394,
+          "gzipMax": 83538,
+          "count": 33,
+          "items": [
+            {
+              "name": "OpenPositions.tsx",
+              "category": "pages",
+              "minifiedGzip": 83414,
+              "minified": 316475,
+              "unminified": 344481,
+              "unminifiedGzip": 87162
+            },
+            {
+              "name": "PricingTiers.tsx",
+              "category": "pages",
+              "minifiedGzip": 83538,
+              "minified": 316448,
+              "unminified": 344439,
+              "unminifiedGzip": 87268
+            },
+            {
+              "name": "PreferencesSection.tsx",
+              "category": "pages",
+              "minifiedGzip": 83412,
+              "minified": 316259,
+              "unminified": 344272,
+              "unminifiedGzip": 87155
+            },
+            {
+              "name": "UnderstandingImpact.tsx",
+              "category": "pages",
+              "minifiedGzip": 83269,
+              "minified": 316206,
+              "unminified": 344528,
+              "unminifiedGzip": 87029
+            },
+            {
+              "name": "ContactForm.tsx",
+              "category": "pages",
+              "minifiedGzip": 83384,
+              "minified": 316110,
+              "unminified": 344173,
+              "unminifiedGzip": 87132
+            },
+            {
+              "name": "BlogList.tsx",
+              "category": "pages",
+              "minifiedGzip": 83364,
+              "minified": 315734,
+              "unminified": 343680,
+              "unminifiedGzip": 87112
+            },
+            {
+              "name": "TeamGrid.tsx",
+              "category": "pages",
+              "minifiedGzip": 83292,
+              "minified": 315394,
+              "unminified": 343339,
+              "unminifiedGzip": 87058
+            },
+            {
+              "name": "ResultsTable.tsx",
+              "category": "pages",
+              "minifiedGzip": 83308,
+              "minified": 315365,
+              "unminified": 343283,
+              "unminifiedGzip": 87048
+            },
+            {
+              "name": "ProductsGrid.tsx",
+              "category": "pages",
+              "minifiedGzip": 83344,
+              "minified": 315330,
+              "unminified": 343279,
+              "unminifiedGzip": 87082
+            },
+            {
+              "name": "ThemeToggle.tsx",
+              "category": "Shared",
+              "minifiedGzip": 83389,
+              "minified": 315057,
+              "unminified": 343352,
+              "unminifiedGzip": 87203
+            },
+            {
+              "name": "FAQList.tsx",
+              "category": "pages",
+              "minifiedGzip": 83220,
+              "minified": 314971,
+              "unminified": 342898,
+              "unminifiedGzip": 86984
+            },
+            {
+              "name": "WhyItMatters.tsx",
+              "category": "pages",
+              "minifiedGzip": 83111,
+              "minified": 314792,
+              "unminified": 342851,
+              "unminifiedGzip": 86886
+            },
+            {
+              "name": "WhatWeMeasure.tsx",
+              "category": "pages",
+              "minifiedGzip": 83185,
+              "minified": 314757,
+              "unminified": 342692,
+              "unminifiedGzip": 86935
+            },
+            {
+              "name": "Hero.tsx",
+              "category": "pages",
+              "minifiedGzip": 83270,
+              "minified": 314579,
+              "unminified": 342601,
+              "unminifiedGzip": 87025
+            },
+            {
+              "name": "ProfileSection.tsx",
+              "category": "pages",
+              "minifiedGzip": 83193,
+              "minified": 314507,
+              "unminified": 342478,
+              "unminifiedGzip": 86949
+            },
+            {
+              "name": "ApiAccessSection.tsx",
+              "category": "pages",
+              "minifiedGzip": 83241,
+              "minified": 314487,
+              "unminified": 342420,
+              "unminifiedGzip": 86992
+            },
+            {
+              "name": "CareersBenefits.tsx",
+              "category": "pages",
+              "minifiedGzip": 83127,
+              "minified": 314182,
+              "unminified": 342100,
+              "unminifiedGzip": 86900
+            },
+            {
+              "name": "AboutGrid.tsx",
+              "category": "pages",
+              "minifiedGzip": 83068,
+              "minified": 314174,
+              "unminified": 342064,
+              "unminifiedGzip": 86830
+            },
+            {
+              "name": "ContactHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 83137,
+              "minified": 314034,
+              "unminified": 341970,
+              "unminifiedGzip": 86902
+            },
+            {
+              "name": "AboutHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 83090,
+              "minified": 314028,
+              "unminified": 342007,
+              "unminifiedGzip": 86861
+            },
+            {
+              "name": "PricingHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 83067,
+              "minified": 313922,
+              "unminified": 341858,
+              "unminifiedGzip": 86838
+            },
+            {
+              "name": "SettingsFooter.tsx",
+              "category": "pages",
+              "minifiedGzip": 83080,
+              "minified": 313895,
+              "unminified": 341779,
+              "unminifiedGzip": 86847
+            },
+            {
+              "name": "FAQHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 83066,
+              "minified": 313870,
+              "unminified": 341795,
+              "unminifiedGzip": 86837
+            },
+            {
+              "name": "SettingsHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 83070,
+              "minified": 313860,
+              "unminified": 341795,
+              "unminifiedGzip": 86845
+            },
+            {
+              "name": "ProductsHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 83063,
+              "minified": 313858,
+              "unminified": 341793,
+              "unminifiedGzip": 86837
+            },
+            {
+              "name": "CareersHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 83062,
+              "minified": 313856,
+              "unminified": 341789,
+              "unminifiedGzip": 86834
+            },
+            {
+              "name": "BlogHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 83064,
+              "minified": 313854,
+              "unminified": 341781,
+              "unminifiedGzip": 86835
+            },
+            {
+              "name": "TeamHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 83071,
+              "minified": 313853,
+              "unminified": 341780,
+              "unminifiedGzip": 86834
+            },
+            {
+              "name": "MockBanner.tsx",
+              "category": "Shared",
+              "minifiedGzip": 82961,
+              "minified": 313484,
+              "unminified": 341374,
+              "unminifiedGzip": 86734
+            },
+            {
+              "name": "Footer.tsx",
+              "category": "Shared",
+              "minifiedGzip": 20,
+              "minified": 0,
+              "unminified": 0,
+              "unminifiedGzip": 20
+            },
+            {
+              "name": "Layout.tsx",
+              "category": "Shared",
+              "minifiedGzip": 20,
+              "minified": 0,
+              "unminified": 0,
+              "unminifiedGzip": 20
+            },
+            {
+              "name": "LocaleSwitcher.tsx",
+              "category": "Shared",
+              "minifiedGzip": 20,
+              "minified": 0,
+              "unminified": 0,
+              "unminifiedGzip": 20
+            },
+            {
+              "name": "Header.tsx",
+              "category": "Shared",
+              "minifiedGzip": 20,
+              "minified": 0,
+              "unminified": 0,
+              "unminifiedGzip": 20
+            }
+          ]
+        }
+      },
+      "dynamic": {
+        "appName": "vite-react-react-intl-dynamic",
+        "packages": {
+          "react": "19.3.0",
+          "react-intl": "10.1.26",
+          "vite": "8.2.2"
+        },
+        "measuredAt": {
+          "pageBundle": "2026-12-05T04:39:07.967Z",
+          "components": "2026-12-05T04:39:17.196Z"
+        },
+        "overallStatus": "partial",
+        "pageBundle": {
+          "status": "ok",
+          "byLocale": {
+            "en": {
+              "jsGzip": {
+                "avg": 114123.6,
+                "median": 113907.5,
+                "min": 113795,
+                "max": 115339
+              },
+              "localeLeakPct": {
+                "avg": 0,
+                "median": 0,
+                "min": 0,
+                "max": 0
+              },
+              "pageLeakPct": {
+                "avg": 89.79915433403804,
+                "median": 88.37209302325581,
+                "min": 81.3953488372093,
+                "max": 98.83720930232558
+              },
+              "otherPageContentLeakPct": {
+                "avg": 89.79915433403804,
+                "median": 88.37209302325581,
+                "min": 81.3953488372093,
+                "max": 98.83720930232558
+              },
+              "pages": [
+                {
+                  "path": "/en/",
+                  "page": "home",
+                  "jsGzipSize": 114294,
+                  "totalGzipSize": 119930,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 81.3953488372093,
+                  "otherPageContentLeakagePercent": 81.3953488372093
+                },
+                {
+                  "path": "/en/about",
+                  "page": "about",
+                  "jsGzipSize": 113849,
+                  "totalGzipSize": 119485,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 88.37209302325581,
+                  "otherPageContentLeakagePercent": 88.37209302325581
+                },
+                {
+                  "path": "/en/blog",
+                  "page": "blog",
+                  "jsGzipSize": 113929,
+                  "totalGzipSize": 119565,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 84.88372093023256,
+                  "otherPageContentLeakagePercent": 84.88372093023256
+                },
+                {
+                  "path": "/en/careers",
+                  "page": "careers",
+                  "jsGzipSize": 114392,
+                  "totalGzipSize": 120028,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 9,
+                  "jsFileCount": 7,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 86.36363636363636,
+                  "otherPageContentLeakagePercent": 86.36363636363636
+                },
+                {
+                  "path": "/en/contact",
+                  "page": "contact",
+                  "jsGzipSize": 113886,
+                  "totalGzipSize": 119522,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 98.83720930232558,
+                  "otherPageContentLeakagePercent": 98.83720930232558
+                },
+                {
+                  "path": "/en/faq",
+                  "page": "faq",
+                  "jsGzipSize": 113795,
+                  "totalGzipSize": 119431,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 88.37209302325581,
+                  "otherPageContentLeakagePercent": 88.37209302325581
+                },
+                {
+                  "path": "/en/pricing",
+                  "page": "pricing",
+                  "jsGzipSize": 114036,
+                  "totalGzipSize": 119672,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 96.51162790697676,
+                  "otherPageContentLeakagePercent": 96.51162790697676
+                },
+                {
+                  "path": "/en/products",
+                  "page": "products",
+                  "jsGzipSize": 113854,
+                  "totalGzipSize": 119490,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 90.69767441860465,
+                  "otherPageContentLeakagePercent": 90.69767441860465
+                },
+                {
+                  "path": "/en/settings",
+                  "page": "settings",
+                  "jsGzipSize": 115339,
+                  "totalGzipSize": 120975,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 11,
+                  "jsFileCount": 9,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 94.18604651162791,
+                  "otherPageContentLeakagePercent": 94.18604651162791
+                },
+                {
+                  "path": "/en/team",
+                  "page": "team",
+                  "jsGzipSize": 113862,
+                  "totalGzipSize": 119498,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 88.37209302325581,
+                  "otherPageContentLeakagePercent": 88.37209302325581
+                }
+              ]
+            },
+            "fr": {
+              "jsGzip": {
+                "avg": 115258.6,
+                "median": 115042.5,
+                "min": 114930,
+                "max": 116474
+              },
+              "localeLeakPct": {
+                "avg": 0,
+                "median": 0,
+                "min": 0,
+                "max": 0
+              },
+              "pageLeakPct": {
+                "avg": 89.83031674208145,
+                "median": 89.70588235294119,
+                "min": 84.31372549019608,
+                "max": 98.0392156862745
+              },
+              "otherPageContentLeakPct": {
+                "avg": 89.83031674208145,
+                "median": 89.70588235294119,
+                "min": 84.31372549019608,
+                "max": 98.0392156862745
+              },
+              "pages": [
+                {
+                  "path": "/fr/",
+                  "page": "home",
+                  "jsGzipSize": 115429,
+                  "totalGzipSize": 121065,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 84.31372549019608,
+                  "otherPageContentLeakagePercent": 84.31372549019608
+                },
+                {
+                  "path": "/fr/about",
+                  "page": "about",
+                  "jsGzipSize": 114984,
+                  "totalGzipSize": 120620,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 86.27450980392157,
+                  "otherPageContentLeakagePercent": 86.27450980392157
+                },
+                {
+                  "path": "/fr/blog",
+                  "page": "blog",
+                  "jsGzipSize": 115064,
+                  "totalGzipSize": 120700,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 87.25490196078431,
+                  "otherPageContentLeakagePercent": 87.25490196078431
+                },
+                {
+                  "path": "/fr/careers",
+                  "page": "careers",
+                  "jsGzipSize": 115527,
+                  "totalGzipSize": 121163,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 9,
+                  "jsFileCount": 7,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 86.53846153846155,
+                  "otherPageContentLeakagePercent": 86.53846153846155
+                },
+                {
+                  "path": "/fr/contact",
+                  "page": "contact",
+                  "jsGzipSize": 115021,
+                  "totalGzipSize": 120657,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 98.0392156862745,
+                  "otherPageContentLeakagePercent": 98.0392156862745
+                },
+                {
+                  "path": "/fr/faq",
+                  "page": "faq",
+                  "jsGzipSize": 114930,
+                  "totalGzipSize": 120566,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 91.17647058823529,
+                  "otherPageContentLeakagePercent": 91.17647058823529
+                },
+                {
+                  "path": "/fr/pricing",
+                  "page": "pricing",
+                  "jsGzipSize": 115171,
+                  "totalGzipSize": 120807,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 92.15686274509804,
+                  "otherPageContentLeakagePercent": 92.15686274509804
+                },
+                {
+                  "path": "/fr/products",
+                  "page": "products",
+                  "jsGzipSize": 114989,
+                  "totalGzipSize": 120625,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 90.19607843137256,
+                  "otherPageContentLeakagePercent": 90.19607843137256
+                },
+                {
+                  "path": "/fr/settings",
+                  "page": "settings",
+                  "jsGzipSize": 116474,
+                  "totalGzipSize": 122110,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 11,
+                  "jsFileCount": 9,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 93.13725490196079,
+                  "otherPageContentLeakagePercent": 93.13725490196079
+                },
+                {
+                  "path": "/fr/team",
+                  "page": "team",
+                  "jsGzipSize": 114997,
+                  "totalGzipSize": 120633,
+                  "cssGzipSize": 5010,
+                  "htmlGzipSize": 626,
+                  "fileCount": 8,
+                  "jsFileCount": 6,
+                  "localeLeakagePercent": 0,
+                  "pageLeakagePercent": 89.2156862745098,
+                  "otherPageContentLeakagePercent": 89.2156862745098
+                }
+              ]
+            }
+          },
+          "jsGzipMin": 113795,
+          "jsGzipAvg": 114691.1,
+          "jsGzipMax": 116474,
+          "localeLeakAvgPct": 0,
+          "pageLeakAvgPct": 89.81473553805975,
+          "otherPageContentLeakAvgPct": 89.81473553805975
+        },
+        "components": {
+          "status": "ok",
+          "gzipMin": 7777,
+          "gzipAvg": 21864.484848484848,
+          "gzipMax": 24176,
+          "count": 33,
+          "items": [
+            {
+              "name": "OpenPositions.tsx",
+              "category": "pages",
+              "minifiedGzip": 24037,
+              "minified": 87850,
+              "unminified": 116006,
+              "unminifiedGzip": 28076
+            },
+            {
+              "name": "PricingTiers.tsx",
+              "category": "pages",
+              "minifiedGzip": 24176,
+              "minified": 87823,
+              "unminified": 115964,
+              "unminifiedGzip": 28208
+            },
+            {
+              "name": "PreferencesSection.tsx",
+              "category": "pages",
+              "minifiedGzip": 24046,
+              "minified": 87634,
+              "unminified": 115797,
+              "unminifiedGzip": 28079
+            },
+            {
+              "name": "UnderstandingImpact.tsx",
+              "category": "pages",
+              "minifiedGzip": 23888,
+              "minified": 87581,
+              "unminified": 116053,
+              "unminifiedGzip": 27936
+            },
+            {
+              "name": "ContactForm.tsx",
+              "category": "pages",
+              "minifiedGzip": 24011,
+              "minified": 87485,
+              "unminified": 115698,
+              "unminifiedGzip": 28050
+            },
+            {
+              "name": "BlogList.tsx",
+              "category": "pages",
+              "minifiedGzip": 23974,
+              "minified": 87109,
+              "unminified": 115205,
+              "unminifiedGzip": 27997
+            },
+            {
+              "name": "TeamGrid.tsx",
+              "category": "pages",
+              "minifiedGzip": 23909,
+              "minified": 86769,
+              "unminified": 114864,
+              "unminifiedGzip": 27965
+            },
+            {
+              "name": "ResultsTable.tsx",
+              "category": "pages",
+              "minifiedGzip": 23908,
+              "minified": 86740,
+              "unminified": 114808,
+              "unminifiedGzip": 27934
+            },
+            {
+              "name": "ProductsGrid.tsx",
+              "category": "pages",
+              "minifiedGzip": 23955,
+              "minified": 86705,
+              "unminified": 114804,
+              "unminifiedGzip": 27981
+            },
+            {
+              "name": "ThemeToggle.tsx",
+              "category": "Shared",
+              "minifiedGzip": 23996,
+              "minified": 86378,
+              "unminified": 114823,
+              "unminifiedGzip": 28094
+            },
+            {
+              "name": "FAQList.tsx",
+              "category": "pages",
+              "minifiedGzip": 23829,
+              "minified": 86346,
+              "unminified": 114423,
+              "unminifiedGzip": 27867
+            },
+            {
+              "name": "WhyItMatters.tsx",
+              "category": "pages",
+              "minifiedGzip": 23725,
+              "minified": 86167,
+              "unminified": 114376,
+              "unminifiedGzip": 27761
+            },
+            {
+              "name": "WhatWeMeasure.tsx",
+              "category": "pages",
+              "minifiedGzip": 23793,
+              "minified": 86132,
+              "unminified": 114217,
+              "unminifiedGzip": 27822
+            },
+            {
+              "name": "Hero.tsx",
+              "category": "pages",
+              "minifiedGzip": 23875,
+              "minified": 85954,
+              "unminified": 114126,
+              "unminifiedGzip": 27920
+            },
+            {
+              "name": "ProfileSection.tsx",
+              "category": "pages",
+              "minifiedGzip": 23791,
+              "minified": 85882,
+              "unminified": 114003,
+              "unminifiedGzip": 27823
+            },
+            {
+              "name": "ApiAccessSection.tsx",
+              "category": "pages",
+              "minifiedGzip": 23848,
+              "minified": 85862,
+              "unminified": 113945,
+              "unminifiedGzip": 27878
+            },
+            {
+              "name": "CareersBenefits.tsx",
+              "category": "pages",
+              "minifiedGzip": 23725,
+              "minified": 85557,
+              "unminified": 113625,
+              "unminifiedGzip": 27767
+            },
+            {
+              "name": "AboutGrid.tsx",
+              "category": "pages",
+              "minifiedGzip": 23667,
+              "minified": 85549,
+              "unminified": 113589,
+              "unminifiedGzip": 27687
+            },
+            {
+              "name": "ContactHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 23732,
+              "minified": 85409,
+              "unminified": 113495,
+              "unminifiedGzip": 27772
+            },
+            {
+              "name": "AboutHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 23689,
+              "minified": 85403,
+              "unminified": 113532,
+              "unminifiedGzip": 27725
+            },
+            {
+              "name": "PricingHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 23665,
+              "minified": 85297,
+              "unminified": 113383,
+              "unminifiedGzip": 27704
+            },
+            {
+              "name": "SettingsFooter.tsx",
+              "category": "pages",
+              "minifiedGzip": 23679,
+              "minified": 85270,
+              "unminified": 113304,
+              "unminifiedGzip": 27709
+            },
+            {
+              "name": "FAQHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 23662,
+              "minified": 85245,
+              "unminified": 113320,
+              "unminifiedGzip": 27697
+            },
+            {
+              "name": "SettingsHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 23667,
+              "minified": 85235,
+              "unminified": 113320,
+              "unminifiedGzip": 27703
+            },
+            {
+              "name": "ProductsHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 23656,
+              "minified": 85233,
+              "unminified": 113318,
+              "unminifiedGzip": 27694
+            },
+            {
+              "name": "CareersHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 23655,
+              "minified": 85231,
+              "unminified": 113314,
+              "unminifiedGzip": 27690
+            },
+            {
+              "name": "BlogHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 23658,
+              "minified": 85229,
+              "unminified": 113306,
+              "unminifiedGzip": 27693
+            },
+            {
+              "name": "TeamHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 23657,
+              "minified": 85228,
+              "unminified": 113305,
+              "unminifiedGzip": 27697
+            },
+            {
+              "name": "MockBanner.tsx",
+              "category": "Shared",
+              "minifiedGzip": 23547,
+              "minified": 84805,
+              "unminified": 112845,
+              "unminifiedGzip": 27580
+            },
+            {
+              "name": "Footer.tsx",
+              "category": "Shared",
+              "minifiedGzip": 7777,
+              "minified": 21746,
+              "unminified": 21769,
+              "unminifiedGzip": 7787
+            },
+            {
+              "name": "Layout.tsx",
+              "category": "Shared",
+              "minifiedGzip": 7777,
+              "minified": 21746,
+              "unminified": 21769,
+              "unminifiedGzip": 7787
+            },
+            {
+              "name": "LocaleSwitcher.tsx",
+              "category": "Shared",
+              "minifiedGzip": 7777,
+              "minified": 21746,
+              "unminified": 21769,
+              "unminifiedGzip": 7787
+            },
+            {
+              "name": "Header.tsx",
+              "category": "Shared",
+              "minifiedGzip": 7777,
+              "minified": 21746,
+              "unminified": 21769,
+              "unminifiedGzip": 7787
             }
           ]
         }

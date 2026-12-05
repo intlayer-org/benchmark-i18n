@@ -1,19 +1,39 @@
 {
   "app": "nextjs-scoped-dynamic-next-international-app",
   "locale": "en",
-  "timestamp": "2026-09-09T19:12:05.638Z",
+  "timestamp": "2026-12-05T04:28:38.014Z",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/postcss": "4.2.4",
+    "@tailwindcss/typography": "0.5.20",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "bun": "1.4.2",
+    "eslint": "10.10.0",
+    "eslint-config-next": "16.3.4",
+    "lucide-react": "1.43.0",
+    "next": "16.3.4",
+    "next-international": "1.3.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2"
+  },
   "fingerprintCounts": {
     "locale": {
-      "en": 99,
-      "fr": 116
+      "en": 95,
+      "fr": 112
     },
     "page": {
       "home": 24,
       "about": 10,
       "blog": 13,
-      "careers": 6,
+      "careers": 10,
       "contact": 2,
-      "faq": 18,
+      "faq": 10,
       "pricing": 4,
       "products": 8,
       "settings": 5,
@@ -25,27 +45,27 @@
       "path": "/en/",
       "page": "home",
       "locale": "en",
-      "totalSize": 558924,
-      "totalGzipSize": 166808,
-      "jsSize": 515657,
-      "jsGzipSize": 156015,
-      "cssSize": 22351,
-      "cssGzipSize": 4748,
+      "totalSize": 559312,
+      "totalGzipSize": 166857,
+      "jsSize": 515703,
+      "jsGzipSize": 156026,
+      "cssSize": 22693,
+      "cssGzipSize": 4787,
       "htmlSize": 20916,
-      "htmlGzipSize": 6045,
+      "htmlGzipSize": 6044,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en",
           "size": 20916,
-          "gzipSize": 6045,
+          "gzipSize": 6044,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/28lr43v2z2xq0.css",
-          "size": 22351,
-          "gzipSize": 4748,
+          "url": "/_next/static/chunks/0v6vl_ktnt28u.css",
+          "size": 22693,
+          "gzipSize": 4787,
           "type": "css"
         },
         {
@@ -61,21 +81,33 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/turbopack-22undkmdofglq.js",
           "size": 9721,
           "gzipSize": 3848,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/34lxe3mu1j9fm.js",
+          "url": "/_next/static/chunks/41nnjtztg-wx1.js",
           "size": 1124,
           "gzipSize": 399,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
+          "size": 19466,
+          "gzipSize": 5163,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
+          "size": 155449,
+          "gzipSize": 42734,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/33e_c8w7pfqqc.js",
+          "size": 24756,
+          "gzipSize": 9244,
           "type": "js"
         },
         {
@@ -85,33 +117,21 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/33e_c8w7pfqqc.js",
-          "size": 24756,
-          "gzipSize": 9244,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
-          "size": 155449,
-          "gzipSize": 42734,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/11_tt99f4d9un.js",
           "size": 227963,
           "gzipSize": 71337,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/12ei4u0_ykewz.js",
-          "size": 22727,
-          "gzipSize": 8469,
+          "url": "/_next/static/chunks/3jjnm7p0dibdf.js",
+          "size": 22773,
+          "gzipSize": 8480,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 93,
+          "count": 89,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -161,25 +181,21 @@
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
             "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation.",
             "methodology question",
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
             "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details.",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
             "dedicated account manager",
@@ -270,14 +286,18 @@
           ]
         },
         "careers": {
-          "count": 6,
+          "count": 10,
           "found": [
             "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
-            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily."
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
           ]
         },
         "contact": {
@@ -287,26 +307,18 @@
           ]
         },
         "faq": {
-          "count": 18,
+          "count": 10,
           "found": [
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
-            "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details."
+            "how can i contribute?"
           ]
         },
         "pricing": {
@@ -356,33 +368,33 @@
           ]
         }
       },
-      "pageLeakagePercent": 82.22222222222221
+      "pageLeakagePercent": 81.3953488372093
     },
     {
       "path": "/en/about",
       "page": "about",
       "locale": "en",
-      "totalSize": 552105,
-      "totalGzipSize": 165468,
-      "jsSize": 511968,
-      "jsGzipSize": 155394,
-      "cssSize": 22351,
-      "cssGzipSize": 4748,
+      "totalSize": 552493,
+      "totalGzipSize": 165519,
+      "jsSize": 512014,
+      "jsGzipSize": 155405,
+      "cssSize": 22693,
+      "cssGzipSize": 4787,
       "htmlSize": 17786,
-      "htmlGzipSize": 5326,
+      "htmlGzipSize": 5327,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/about",
           "size": 17786,
-          "gzipSize": 5326,
+          "gzipSize": 5327,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/28lr43v2z2xq0.css",
-          "size": 22351,
-          "gzipSize": 4748,
+          "url": "/_next/static/chunks/0v6vl_ktnt28u.css",
+          "size": 22693,
+          "gzipSize": 4787,
           "type": "css"
         },
         {
@@ -404,15 +416,27 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/34lxe3mu1j9fm.js",
+          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
+          "size": 19466,
+          "gzipSize": 5163,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
+          "size": 155449,
+          "gzipSize": 42734,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/41nnjtztg-wx1.js",
           "size": 1124,
           "gzipSize": 399,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/33e_c8w7pfqqc.js",
+          "size": 24756,
+          "gzipSize": 9244,
           "type": "js"
         },
         {
@@ -422,33 +446,21 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/33e_c8w7pfqqc.js",
-          "size": 24756,
-          "gzipSize": 9244,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
-          "size": 155449,
-          "gzipSize": 42734,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/11_tt99f4d9un.js",
           "size": 227963,
           "gzipSize": 71337,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/12ei4u0_ykewz.js",
-          "size": 22727,
-          "gzipSize": 8469,
+          "url": "/_next/static/chunks/3jjnm7p0dibdf.js",
+          "size": 22773,
+          "gzipSize": 8480,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 93,
+          "count": 89,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -498,25 +510,21 @@
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
             "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation.",
             "methodology question",
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
             "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details.",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
             "dedicated account manager",
@@ -607,14 +615,18 @@
           ]
         },
         "careers": {
-          "count": 6,
+          "count": 10,
           "found": [
             "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
-            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily."
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
           ]
         },
         "contact": {
@@ -624,26 +636,18 @@
           ]
         },
         "faq": {
-          "count": 18,
+          "count": 10,
           "found": [
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
-            "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details."
+            "how can i contribute?"
           ]
         },
         "pricing": {
@@ -693,33 +697,33 @@
           ]
         }
       },
-      "pageLeakagePercent": 88.88888888888889
+      "pageLeakagePercent": 88.37209302325581
     },
     {
       "path": "/en/blog",
       "page": "blog",
       "locale": "en",
-      "totalSize": 552948,
-      "totalGzipSize": 165239,
-      "jsSize": 512124,
-      "jsGzipSize": 155519,
-      "cssSize": 22351,
-      "cssGzipSize": 4748,
+      "totalSize": 553336,
+      "totalGzipSize": 165287,
+      "jsSize": 512170,
+      "jsGzipSize": 155530,
+      "cssSize": 22693,
+      "cssGzipSize": 4787,
       "htmlSize": 18473,
-      "htmlGzipSize": 4972,
+      "htmlGzipSize": 4970,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/blog",
           "size": 18473,
-          "gzipSize": 4972,
+          "gzipSize": 4970,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/28lr43v2z2xq0.css",
-          "size": 22351,
-          "gzipSize": 4748,
+          "url": "/_next/static/chunks/0v6vl_ktnt28u.css",
+          "size": 22693,
+          "gzipSize": 4787,
           "type": "css"
         },
         {
@@ -741,15 +745,27 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/34lxe3mu1j9fm.js",
+          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
+          "size": 19466,
+          "gzipSize": 5163,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/41nnjtztg-wx1.js",
           "size": 1124,
           "gzipSize": 399,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
+          "size": 155449,
+          "gzipSize": 42734,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/33e_c8w7pfqqc.js",
+          "size": 24756,
+          "gzipSize": 9244,
           "type": "js"
         },
         {
@@ -759,33 +775,21 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
-          "size": 155449,
-          "gzipSize": 42734,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/33e_c8w7pfqqc.js",
-          "size": 24756,
-          "gzipSize": 9244,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/11_tt99f4d9un.js",
           "size": 227963,
           "gzipSize": 71337,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/12ei4u0_ykewz.js",
-          "size": 22727,
-          "gzipSize": 8469,
+          "url": "/_next/static/chunks/3jjnm7p0dibdf.js",
+          "size": 22773,
+          "gzipSize": 8480,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 93,
+          "count": 89,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -835,25 +839,21 @@
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
             "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation.",
             "methodology question",
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
             "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details.",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
             "dedicated account manager",
@@ -944,14 +944,18 @@
           ]
         },
         "careers": {
-          "count": 6,
+          "count": 10,
           "found": [
             "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
-            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily."
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
           ]
         },
         "contact": {
@@ -961,26 +965,18 @@
           ]
         },
         "faq": {
-          "count": 18,
+          "count": 10,
           "found": [
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
-            "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details."
+            "how can i contribute?"
           ]
         },
         "pricing": {
@@ -1030,33 +1026,33 @@
           ]
         }
       },
-      "pageLeakagePercent": 85.55555555555556
+      "pageLeakagePercent": 84.88372093023256
     },
     {
       "path": "/en/careers",
       "page": "careers",
       "locale": "en",
-      "totalSize": 552324,
-      "totalGzipSize": 165099,
-      "jsSize": 512701,
-      "jsGzipSize": 155555,
-      "cssSize": 22351,
-      "cssGzipSize": 4748,
-      "htmlSize": 17272,
-      "htmlGzipSize": 4796,
+      "totalSize": 555608,
+      "totalGzipSize": 165520,
+      "jsSize": 513098,
+      "jsGzipSize": 155678,
+      "cssSize": 22693,
+      "cssGzipSize": 4787,
+      "htmlSize": 19817,
+      "htmlGzipSize": 5055,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/careers",
-          "size": 17272,
-          "gzipSize": 4796,
+          "size": 19817,
+          "gzipSize": 5055,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/28lr43v2z2xq0.css",
-          "size": 22351,
-          "gzipSize": 4748,
+          "url": "/_next/static/chunks/0v6vl_ktnt28u.css",
+          "size": 22693,
+          "gzipSize": 4787,
           "type": "css"
         },
         {
@@ -1078,21 +1074,15 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/34lxe3mu1j9fm.js",
+          "url": "/_next/static/chunks/41nnjtztg-wx1.js",
           "size": 1124,
           "gzipSize": 399,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2hoeg77qv4gd9.js",
-          "size": 5678,
-          "gzipSize": 1900,
+          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
+          "size": 19466,
+          "gzipSize": 5163,
           "type": "js"
         },
         {
@@ -1114,15 +1104,21 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/12ei4u0_ykewz.js",
-          "size": 22727,
-          "gzipSize": 8469,
+          "url": "/_next/static/chunks/2_u8_fbx6yqif.js",
+          "size": 6029,
+          "gzipSize": 2012,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/3jjnm7p0dibdf.js",
+          "size": 22773,
+          "gzipSize": 8480,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 93,
+          "count": 89,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1172,25 +1168,21 @@
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
             "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation.",
             "methodology question",
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
             "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details.",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
             "dedicated account manager",
@@ -1281,14 +1273,18 @@
           ]
         },
         "careers": {
-          "count": 6,
+          "count": 10,
           "found": [
             "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
-            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily."
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
           ]
         },
         "contact": {
@@ -1298,26 +1294,18 @@
           ]
         },
         "faq": {
-          "count": 18,
+          "count": 10,
           "found": [
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
-            "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details."
+            "how can i contribute?"
           ]
         },
         "pricing": {
@@ -1367,33 +1355,33 @@
           ]
         }
       },
-      "pageLeakagePercent": 93.33333333333333
+      "pageLeakagePercent": 88.37209302325581
     },
     {
       "path": "/en/contact",
       "page": "contact",
       "locale": "en",
-      "totalSize": 551653,
-      "totalGzipSize": 164911,
-      "jsSize": 512842,
-      "jsGzipSize": 155472,
-      "cssSize": 22351,
-      "cssGzipSize": 4748,
+      "totalSize": 552041,
+      "totalGzipSize": 164960,
+      "jsSize": 512888,
+      "jsGzipSize": 155483,
+      "cssSize": 22693,
+      "cssGzipSize": 4787,
       "htmlSize": 16460,
-      "htmlGzipSize": 4691,
+      "htmlGzipSize": 4690,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/contact",
           "size": 16460,
-          "gzipSize": 4691,
+          "gzipSize": 4690,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/28lr43v2z2xq0.css",
-          "size": 22351,
-          "gzipSize": 4748,
+          "url": "/_next/static/chunks/0v6vl_ktnt28u.css",
+          "size": 22693,
+          "gzipSize": 4787,
           "type": "css"
         },
         {
@@ -1415,15 +1403,33 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/34lxe3mu1j9fm.js",
+          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
+          "size": 19466,
+          "gzipSize": 5163,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/41nnjtztg-wx1.js",
           "size": 1124,
           "gzipSize": 399,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/33e_c8w7pfqqc.js",
+          "size": 24756,
+          "gzipSize": 9244,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
+          "size": 155449,
+          "gzipSize": 42734,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/11_tt99f4d9un.js",
+          "size": 227963,
+          "gzipSize": 71337,
           "type": "js"
         },
         {
@@ -1433,33 +1439,15 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/33e_c8w7pfqqc.js",
-          "size": 24756,
-          "gzipSize": 9244,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
-          "size": 155449,
-          "gzipSize": 42734,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/12ei4u0_ykewz.js",
-          "size": 22727,
-          "gzipSize": 8469,
+          "url": "/_next/static/chunks/3jjnm7p0dibdf.js",
+          "size": 22773,
+          "gzipSize": 8480,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 93,
+          "count": 89,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1509,25 +1497,21 @@
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
             "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation.",
             "methodology question",
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
             "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details.",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
             "dedicated account manager",
@@ -1618,14 +1602,18 @@
           ]
         },
         "careers": {
-          "count": 6,
+          "count": 10,
           "found": [
             "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
-            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily."
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
           ]
         },
         "contact": {
@@ -1635,26 +1623,18 @@
           ]
         },
         "faq": {
-          "count": 18,
+          "count": 10,
           "found": [
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
-            "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details."
+            "how can i contribute?"
           ]
         },
         "pricing": {
@@ -1704,40 +1684,40 @@
           ]
         }
       },
-      "pageLeakagePercent": 98.88888888888889
+      "pageLeakagePercent": 98.83720930232558
     },
     {
       "path": "/en/faq",
       "page": "faq",
       "locale": "en",
-      "totalSize": 551362,
-      "totalGzipSize": 165292,
-      "jsSize": 511445,
-      "jsGzipSize": 155344,
-      "cssSize": 22351,
-      "cssGzipSize": 4748,
-      "htmlSize": 17566,
-      "htmlGzipSize": 5200,
+      "totalSize": 552542,
+      "totalGzipSize": 165470,
+      "jsSize": 511585,
+      "jsGzipSize": 155424,
+      "cssSize": 22693,
+      "cssGzipSize": 4787,
+      "htmlSize": 18264,
+      "htmlGzipSize": 5259,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/faq",
-          "size": 17566,
-          "gzipSize": 5200,
+          "size": 18264,
+          "gzipSize": 5259,
           "type": "html"
-        },
-        {
-          "url": "/_next/static/chunks/28lr43v2z2xq0.css",
-          "size": 22351,
-          "gzipSize": 4748,
-          "type": "css"
         },
         {
           "url": "/_next/static/chunks/3ksbwbozf9cbl.js",
           "size": 13848,
           "gzipSize": 3926,
           "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/0v6vl_ktnt28u.css",
+          "size": 22693,
+          "gzipSize": 4787,
+          "type": "css"
         },
         {
           "url": "/_next/static/chunks/3t1hwm1xm6h18.js",
@@ -1752,27 +1732,15 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/34lxe3mu1j9fm.js",
-          "size": 1124,
-          "gzipSize": 399,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/33e_c8w7pfqqc.js",
-          "size": 24756,
-          "gzipSize": 9244,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/35tznhdmx237q.js",
-          "size": 4422,
-          "gzipSize": 1689,
+          "url": "/_next/static/chunks/41nnjtztg-wx1.js",
+          "size": 1124,
+          "gzipSize": 399,
           "type": "js"
         },
         {
@@ -1782,21 +1750,33 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/0q04awsmz4jnw.js",
+          "size": 4516,
+          "gzipSize": 1758,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/33e_c8w7pfqqc.js",
+          "size": 24756,
+          "gzipSize": 9244,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/11_tt99f4d9un.js",
           "size": 227963,
           "gzipSize": 71337,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/12ei4u0_ykewz.js",
-          "size": 22727,
-          "gzipSize": 8469,
+          "url": "/_next/static/chunks/3jjnm7p0dibdf.js",
+          "size": 22773,
+          "gzipSize": 8480,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 93,
+          "count": 89,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1846,25 +1826,21 @@
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
             "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation.",
             "methodology question",
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
             "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details.",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
             "dedicated account manager",
@@ -1955,14 +1931,18 @@
           ]
         },
         "careers": {
-          "count": 6,
+          "count": 10,
           "found": [
             "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
-            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily."
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
           ]
         },
         "contact": {
@@ -1972,26 +1952,18 @@
           ]
         },
         "faq": {
-          "count": 18,
+          "count": 10,
           "found": [
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
-            "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details."
+            "how can i contribute?"
           ]
         },
         "pricing": {
@@ -2041,18 +2013,18 @@
           ]
         }
       },
-      "pageLeakagePercent": 80
+      "pageLeakagePercent": 88.37209302325581
     },
     {
       "path": "/en/pricing",
       "page": "pricing",
       "locale": "en",
-      "totalSize": 553007,
-      "totalGzipSize": 165122,
-      "jsSize": 512330,
-      "jsGzipSize": 155618,
-      "cssSize": 22351,
-      "cssGzipSize": 4748,
+      "totalSize": 553395,
+      "totalGzipSize": 165172,
+      "jsSize": 512376,
+      "jsGzipSize": 155629,
+      "cssSize": 22693,
+      "cssGzipSize": 4787,
       "htmlSize": 18326,
       "htmlGzipSize": 4756,
       "fileCount": 12,
@@ -2065,9 +2037,9 @@
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/28lr43v2z2xq0.css",
-          "size": 22351,
-          "gzipSize": 4748,
+          "url": "/_next/static/chunks/0v6vl_ktnt28u.css",
+          "size": 22693,
+          "gzipSize": 4787,
           "type": "css"
         },
         {
@@ -2083,21 +2055,27 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
+          "size": 19466,
+          "gzipSize": 5163,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/turbopack-22undkmdofglq.js",
           "size": 9721,
           "gzipSize": 3848,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/34lxe3mu1j9fm.js",
+          "url": "/_next/static/chunks/41nnjtztg-wx1.js",
           "size": 1124,
           "gzipSize": 399,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
+          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
+          "size": 155449,
+          "gzipSize": 42734,
           "type": "js"
         },
         {
@@ -2113,27 +2091,21 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
-          "size": 155449,
-          "gzipSize": 42734,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/11_tt99f4d9un.js",
           "size": 227963,
           "gzipSize": 71337,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/12ei4u0_ykewz.js",
-          "size": 22727,
-          "gzipSize": 8469,
+          "url": "/_next/static/chunks/3jjnm7p0dibdf.js",
+          "size": 22773,
+          "gzipSize": 8480,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 94,
+          "count": 90,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2183,25 +2155,21 @@
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
             "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation.",
             "methodology question",
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
             "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details.",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
             "5 benchmark runs/day",
@@ -2293,14 +2261,18 @@
           ]
         },
         "careers": {
-          "count": 6,
+          "count": 10,
           "found": [
             "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
-            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily."
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
           ]
         },
         "contact": {
@@ -2310,26 +2282,18 @@
           ]
         },
         "faq": {
-          "count": 18,
+          "count": 10,
           "found": [
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
-            "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details."
+            "how can i contribute?"
           ]
         },
         "pricing": {
@@ -2380,18 +2344,18 @@
           ]
         }
       },
-      "pageLeakagePercent": 95.6043956043956
+      "pageLeakagePercent": 95.40229885057471
     },
     {
       "path": "/en/products",
       "page": "products",
       "locale": "en",
-      "totalSize": 552360,
-      "totalGzipSize": 165007,
-      "jsSize": 511912,
-      "jsGzipSize": 155450,
-      "cssSize": 22351,
-      "cssGzipSize": 4748,
+      "totalSize": 552748,
+      "totalGzipSize": 165057,
+      "jsSize": 511958,
+      "jsGzipSize": 155461,
+      "cssSize": 22693,
+      "cssGzipSize": 4787,
       "htmlSize": 18097,
       "htmlGzipSize": 4809,
       "fileCount": 12,
@@ -2404,9 +2368,9 @@
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/28lr43v2z2xq0.css",
-          "size": 22351,
-          "gzipSize": 4748,
+          "url": "/_next/static/chunks/0v6vl_ktnt28u.css",
+          "size": 22693,
+          "gzipSize": 4787,
           "type": "css"
         },
         {
@@ -2434,9 +2398,15 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/34lxe3mu1j9fm.js",
+          "url": "/_next/static/chunks/41nnjtztg-wx1.js",
           "size": 1124,
           "gzipSize": 399,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
+          "size": 155449,
+          "gzipSize": 42734,
           "type": "js"
         },
         {
@@ -2452,27 +2422,21 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
-          "size": 155449,
-          "gzipSize": 42734,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/11_tt99f4d9un.js",
           "size": 227963,
           "gzipSize": 71337,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/12ei4u0_ykewz.js",
-          "size": 22727,
-          "gzipSize": 8469,
+          "url": "/_next/static/chunks/3jjnm7p0dibdf.js",
+          "size": 22773,
+          "gzipSize": 8480,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 93,
+          "count": 89,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2522,25 +2486,21 @@
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
             "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation.",
             "methodology question",
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
             "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details.",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
             "dedicated account manager",
@@ -2631,14 +2591,18 @@
           ]
         },
         "careers": {
-          "count": 6,
+          "count": 10,
           "found": [
             "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
-            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily."
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
           ]
         },
         "contact": {
@@ -2648,26 +2612,18 @@
           ]
         },
         "faq": {
-          "count": 18,
+          "count": 10,
           "found": [
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
-            "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details."
+            "how can i contribute?"
           ]
         },
         "pricing": {
@@ -2717,33 +2673,33 @@
           ]
         }
       },
-      "pageLeakagePercent": 91.11111111111111
+      "pageLeakagePercent": 90.69767441860465
     },
     {
       "path": "/en/settings",
       "page": "settings",
       "locale": "en",
-      "totalSize": 556690,
-      "totalGzipSize": 165674,
-      "jsSize": 515371,
-      "jsGzipSize": 155814,
-      "cssSize": 22351,
-      "cssGzipSize": 4748,
+      "totalSize": 557078,
+      "totalGzipSize": 165723,
+      "jsSize": 515417,
+      "jsGzipSize": 155825,
+      "cssSize": 22693,
+      "cssGzipSize": 4787,
       "htmlSize": 18968,
-      "htmlGzipSize": 5112,
+      "htmlGzipSize": 5111,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/settings",
           "size": 18968,
-          "gzipSize": 5112,
+          "gzipSize": 5111,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/28lr43v2z2xq0.css",
-          "size": 22351,
-          "gzipSize": 4748,
+          "url": "/_next/static/chunks/0v6vl_ktnt28u.css",
+          "size": 22693,
+          "gzipSize": 4787,
           "type": "css"
         },
         {
@@ -2759,27 +2715,33 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-22undkmdofglq.js",
-          "size": 9721,
-          "gzipSize": 3848,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/34lxe3mu1j9fm.js",
-          "size": 1124,
-          "gzipSize": 399,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/33e_c8w7pfqqc.js",
-          "size": 24756,
-          "gzipSize": 9244,
+          "url": "/_next/static/chunks/41nnjtztg-wx1.js",
+          "size": 1124,
+          "gzipSize": 399,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-22undkmdofglq.js",
+          "size": 9721,
+          "gzipSize": 3848,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
+          "size": 155449,
+          "gzipSize": 42734,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/11_tt99f4d9un.js",
+          "size": 227963,
+          "gzipSize": 71337,
           "type": "js"
         },
         {
@@ -2789,27 +2751,21 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
-          "size": 155449,
-          "gzipSize": 42734,
+          "url": "/_next/static/chunks/33e_c8w7pfqqc.js",
+          "size": 24756,
+          "gzipSize": 9244,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/12ei4u0_ykewz.js",
-          "size": 22727,
-          "gzipSize": 8469,
+          "url": "/_next/static/chunks/3jjnm7p0dibdf.js",
+          "size": 22773,
+          "gzipSize": 8480,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 93,
+          "count": 89,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2859,25 +2815,21 @@
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
             "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation.",
             "methodology question",
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
             "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details.",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
             "dedicated account manager",
@@ -2968,14 +2920,18 @@
           ]
         },
         "careers": {
-          "count": 6,
+          "count": 10,
           "found": [
             "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
-            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily."
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
           ]
         },
         "contact": {
@@ -2985,26 +2941,18 @@
           ]
         },
         "faq": {
-          "count": 18,
+          "count": 10,
           "found": [
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
-            "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details."
+            "how can i contribute?"
           ]
         },
         "pricing": {
@@ -3054,33 +3002,33 @@
           ]
         }
       },
-      "pageLeakagePercent": 94.44444444444444
+      "pageLeakagePercent": 94.18604651162791
     },
     {
       "path": "/en/team",
       "page": "team",
       "locale": "en",
-      "totalSize": 550613,
-      "totalGzipSize": 164959,
-      "jsSize": 511602,
-      "jsGzipSize": 155386,
-      "cssSize": 22351,
-      "cssGzipSize": 4748,
+      "totalSize": 551001,
+      "totalGzipSize": 165008,
+      "jsSize": 511648,
+      "jsGzipSize": 155397,
+      "cssSize": 22693,
+      "cssGzipSize": 4787,
       "htmlSize": 16660,
-      "htmlGzipSize": 4825,
+      "htmlGzipSize": 4824,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/team",
           "size": 16660,
-          "gzipSize": 4825,
+          "gzipSize": 4824,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/28lr43v2z2xq0.css",
-          "size": 22351,
-          "gzipSize": 4748,
+          "url": "/_next/static/chunks/0v6vl_ktnt28u.css",
+          "size": 22693,
+          "gzipSize": 4787,
           "type": "css"
         },
         {
@@ -3096,21 +3044,27 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-22undkmdofglq.js",
-          "size": 9721,
-          "gzipSize": 3848,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/34lxe3mu1j9fm.js",
+          "url": "/_next/static/chunks/41nnjtztg-wx1.js",
           "size": 1124,
           "gzipSize": 399,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-22undkmdofglq.js",
+          "size": 9721,
+          "gzipSize": 3848,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
+          "size": 155449,
+          "gzipSize": 42734,
           "type": "js"
         },
         {
@@ -3126,27 +3080,21 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3qgfo-zwkfg9k.js",
-          "size": 155449,
-          "gzipSize": 42734,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/11_tt99f4d9un.js",
           "size": 227963,
           "gzipSize": 71337,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/12ei4u0_ykewz.js",
-          "size": 22727,
-          "gzipSize": 8469,
+          "url": "/_next/static/chunks/3jjnm7p0dibdf.js",
+          "size": 22773,
+          "gzipSize": 8480,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 93,
+          "count": 89,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -3196,25 +3144,21 @@
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
             "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation.",
             "methodology question",
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
             "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details.",
             "simple, transparent pricing",
             "choose the plan that fits your team. no hidden fees.",
             "dedicated account manager",
@@ -3305,14 +3249,18 @@
           ]
         },
         "careers": {
-          "count": 6,
+          "count": 10,
           "found": [
             "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
             "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
-            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily."
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
           ]
         },
         "contact": {
@@ -3322,26 +3270,18 @@
           ]
         },
         "faq": {
-          "count": 18,
+          "count": 10,
           "found": [
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
             "what is i18n benchmark?",
-            "i18n benchmark is an open-source benchmarking suite that measures and compares the performance, bundle size, and developer experience of internationalization libraries for javascript and react applications.",
             "how are benchmarks conducted?",
-            "we run standardized tests in isolated environments using consistent hardware. each benchmark is repeated multiple times to ensure statistical significance. all test configurations are publicly available in our github repository.",
             "which libraries are currently supported?",
-            "we support react-i18next, react-intl (formatjs), lingui, typesafe-i18n, next-intl, paraglide, rosetta, i18n-js, polyglot.js, vue-i18n, @fluent/react, and tolgee.",
             "can i submit my own benchmarks?",
-            "yes! community benchmark submissions are welcome. fork our repository, add your benchmark following our contribution guide, and submit a pull request. our team will review and merge qualifying submissions.",
             "how often are benchmarks updated?",
-            "we re-run all benchmarks weekly against the latest stable versions of each library. major version releases trigger an immediate re-benchmark cycle.",
             "is the data reliable?",
-            "we follow rigorous statistical methodology including warm-up runs, outlier detection, and confidence intervals. all raw data is published alongside our analysis for full transparency.",
             "do you offer consulting services?",
-            "yes, our enterprise plan includes consulting hours for teams evaluating i18n solutions. we can provide tailored recommendations based on your specific use case, scale, and constraints.",
-            "how can i contribute?",
-            "there are many ways to contribute: submit benchmarks, improve documentation, report bugs, suggest new metrics, or sponsor the project. visit our github repository for more details."
+            "how can i contribute?"
           ]
         },
         "pricing": {
@@ -3391,7 +3331,7 @@
           ]
         }
       },
-      "pageLeakagePercent": 88.88888888888889
+      "pageLeakagePercent": 88.37209302325581
     }
   ]
 }

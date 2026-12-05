@@ -1,20 +1,43 @@
 {
   "app": "nextjs-scoped-dynamic-next-i18next-app",
   "locale": "en",
-  "timestamp": "2026-09-09T19:11:18.846Z",
+  "timestamp": "2026-12-05T04:30:58.079Z",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/postcss": "4.2.4",
+    "@tailwindcss/typography": "0.5.20",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "bun": "1.4.2",
+    "eslint": "10.10.0",
+    "eslint-config-next": "16.3.4",
+    "i18next": "26.4.2",
+    "i18next-resources-to-backend": "1.2.3",
+    "lucide-react": "1.43.0",
+    "next": "16.3.4",
+    "next-i18next": "16.3.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-i18next": "17.0.13",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2"
+  },
   "fingerprintCounts": {
     "locale": {
-      "en": 85,
-      "fr": 101
+      "en": 95,
+      "fr": 110
     },
     "page": {
       "home": 24,
-      "about": 12,
+      "about": 10,
       "blog": 13,
-      "careers": 4,
+      "careers": 11,
       "contact": 3,
-      "faq": 7,
-      "pricing": 3,
+      "faq": 10,
+      "pricing": 4,
       "products": 8,
       "settings": 5,
       "team": 10
@@ -25,27 +48,27 @@
       "path": "/en/",
       "page": "home",
       "locale": "en",
-      "totalSize": 620448,
-      "totalGzipSize": 179784,
+      "totalSize": 620424,
+      "totalGzipSize": 179761,
       "jsSize": 570199,
-      "jsGzipSize": 167970,
-      "cssSize": 22778,
-      "cssGzipSize": 4806,
+      "jsGzipSize": 167958,
+      "cssSize": 22754,
+      "cssGzipSize": 4798,
       "htmlSize": 27471,
-      "htmlGzipSize": 7008,
+      "htmlGzipSize": 7005,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en",
           "size": 27471,
-          "gzipSize": 7008,
+          "gzipSize": 7005,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2tuqump789od4.css",
-          "size": 22778,
-          "gzipSize": 4806,
+          "url": "/_next/static/chunks/2md86jqr13ym4.css",
+          "size": 22754,
+          "gzipSize": 4798,
           "type": "css"
         },
         {
@@ -55,15 +78,15 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0s33ptsixwcij.js",
-          "size": 31965,
-          "gzipSize": 8534,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/turbopack-2pulekeqtxgum.js",
           "size": 9721,
           "gzipSize": 3848,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/0s33ptsixwcij.js",
+          "size": 31965,
+          "gzipSize": 8534,
           "type": "js"
         },
         {
@@ -73,21 +96,9 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0e5fvg4ig7gn1.js",
+          "url": "/_next/static/chunks/43j5d7yqt-8yo.js",
           "size": 12215,
-          "gzipSize": 2533,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/151byp7nzbcu_.js",
-          "size": 9290,
-          "gzipSize": 2531,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/2f8xucl1p1-37.js",
-          "size": 37718,
-          "gzipSize": 10195,
+          "gzipSize": 2521,
           "type": "js"
         },
         {
@@ -106,6 +117,18 @@
           "url": "/_next/static/chunks/11_tt99f4d9un.js",
           "size": 227963,
           "gzipSize": 71337,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/151byp7nzbcu_.js",
+          "size": 9290,
+          "gzipSize": 2531,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/2f8xucl1p1-37.js",
+          "size": 37718,
+          "gzipSize": 10195,
           "type": "js"
         }
       ],
@@ -202,27 +225,27 @@
       "path": "/en/about",
       "page": "about",
       "locale": "en",
-      "totalSize": 612588,
-      "totalGzipSize": 178238,
-      "jsSize": 566705,
-      "jsGzipSize": 167239,
-      "cssSize": 22778,
-      "cssGzipSize": 4806,
-      "htmlSize": 23105,
-      "htmlGzipSize": 6193,
+      "totalSize": 611365,
+      "totalGzipSize": 178029,
+      "jsSize": 566075,
+      "jsGzipSize": 167170,
+      "cssSize": 22754,
+      "cssGzipSize": 4798,
+      "htmlSize": 22536,
+      "htmlGzipSize": 6061,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/about",
-          "size": 23105,
-          "gzipSize": 6193,
+          "size": 22536,
+          "gzipSize": 6061,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2tuqump789od4.css",
-          "size": 22778,
-          "gzipSize": 4806,
+          "url": "/_next/static/chunks/2md86jqr13ym4.css",
+          "size": 22754,
+          "gzipSize": 4798,
           "type": "css"
         },
         {
@@ -244,33 +267,9 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0e5fvg4ig7gn1.js",
+          "url": "/_next/static/chunks/43j5d7yqt-8yo.js",
           "size": 12215,
-          "gzipSize": 2533,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
-          "size": 19466,
-          "gzipSize": 5163,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/0rdfncgwiy456.js",
-          "size": 5796,
-          "gzipSize": 1800,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/2f8xucl1p1-37.js",
-          "size": 37718,
-          "gzipSize": 10195,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/01tyn_e2g5nyy.js",
-          "size": 52564,
-          "gzipSize": 17168,
+          "gzipSize": 2521,
           "type": "js"
         },
         {
@@ -280,26 +279,48 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
+          "size": 19466,
+          "gzipSize": 5163,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/2f8xucl1p1-37.js",
+          "size": 37718,
+          "gzipSize": 10195,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/11_tt99f4d9un.js",
           "size": 227963,
           "gzipSize": 71337,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/3amg80y8bl931.js",
+          "size": 5166,
+          "gzipSize": 1743,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/01tyn_e2g5nyy.js",
+          "size": 52564,
+          "gzipSize": 17168,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 14,
+          "count": 12,
           "found": [
             "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
-            "we designed this benchmark to provide fair, reproducible, and meaningful comparisons of i18n libraries. here's our approach.",
-            "all benchmarks run on the same hardware (m2 macbook pro, 16 gb ram), same browser (chromium 120 via playwright), and same network conditions (simulated 4g). each test is repeated 50 times and we report the median with p95/p99 percentiles.",
-            "the benchmark app has 10 pages with realistic content — navigation, forms, dynamic lists, and static text. each page uses 15–30 translation keys to represent real-world usage patterns rather than synthetic micro-benchmarks.",
-            "measurement methodology",
-            "we use browser-native apis (performance timeline, resource timing, layout instability) combined with react profiler data. bundle sizes are measured post-gzip using source-map-explorer for accuracy.",
-            "each i18n library is integrated following its official documentation and best practices. we consult maintainers when possible to ensure optimal configuration. the same react app, same vite config, same deployment.",
-            "the additional javascript bytes sent to the client specifically due to the i18n library runtime, plus the translation files for the current locale.",
-            "how much extra time the i18n layer adds to each component render — measured using react profiler's actualduration.",
-            "during ssr, translation data is serialized into the html. large dictionaries increase the html payload and slow down hydration — the moment the page becomes interactive.",
+            "about this benchmark",
+            "this is an open-source test application — not a product or a company. its sole purpose is to provide a realistic, multi-page react app where different i18n libraries can be integrated and measured under identical conditions.",
+            "choosing an i18n library is an architectural decision with long-term consequences. most comparisons focus on api ergonomics, but few measure the performance cost: how much weight does the library add to the bundle? how does it affect rendering when thousands of translation keys are loaded? does lazy loading actually help or just shift the cost? this benchmark answers those questions with real data.",
+            "the same 10-page app is built once per library. we measure the production bundle (via rollup-plugin-visualizer), run lighthouse audits for loading metrics, and use react profiler to capture render times during locale switches. all tests run in ci on consistent hardware to ensure reproducible results.",
+            "the additional javascript bytes sent to users when the i18n library and its translation files are included. this directly affects download time on slow networks.",
+            "how much extra time the library adds to react's render cycle. libraries that inject translations via a single context provider can cause unnecessary re-renders across the component tree.",
+            "during ssr, translation data is serialized into html. large dictionaries increase the html payload and slow down hydration — the moment the page becomes interactive.",
             "lazy loading effectiveness",
             "whether splitting translations by route or namespace actually reduces the initial load, and what trade-offs it introduces (waterfall requests, fouc, cache complexity).",
             "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom.",
@@ -318,17 +339,15 @@
           "found": []
         },
         "about": {
-          "count": 12,
+          "count": 10,
           "found": [
-            "we designed this benchmark to provide fair, reproducible, and meaningful comparisons of i18n libraries. here's our approach.",
-            "all benchmarks run on the same hardware (m2 macbook pro, 16 gb ram), same browser (chromium 120 via playwright), and same network conditions (simulated 4g). each test is repeated 50 times and we report the median with p95/p99 percentiles.",
-            "the benchmark app has 10 pages with realistic content — navigation, forms, dynamic lists, and static text. each page uses 15–30 translation keys to represent real-world usage patterns rather than synthetic micro-benchmarks.",
-            "measurement methodology",
-            "we use browser-native apis (performance timeline, resource timing, layout instability) combined with react profiler data. bundle sizes are measured post-gzip using source-map-explorer for accuracy.",
-            "each i18n library is integrated following its official documentation and best practices. we consult maintainers when possible to ensure optimal configuration. the same react app, same vite config, same deployment.",
-            "the additional javascript bytes sent to the client specifically due to the i18n library runtime, plus the translation files for the current locale.",
-            "how much extra time the i18n layer adds to each component render — measured using react profiler's actualduration.",
-            "during ssr, translation data is serialized into the html. large dictionaries increase the html payload and slow down hydration — the moment the page becomes interactive.",
+            "about this benchmark",
+            "this is an open-source test application — not a product or a company. its sole purpose is to provide a realistic, multi-page react app where different i18n libraries can be integrated and measured under identical conditions.",
+            "choosing an i18n library is an architectural decision with long-term consequences. most comparisons focus on api ergonomics, but few measure the performance cost: how much weight does the library add to the bundle? how does it affect rendering when thousands of translation keys are loaded? does lazy loading actually help or just shift the cost? this benchmark answers those questions with real data.",
+            "the same 10-page app is built once per library. we measure the production bundle (via rollup-plugin-visualizer), run lighthouse audits for loading metrics, and use react profiler to capture render times during locale switches. all tests run in ci on consistent hardware to ensure reproducible results.",
+            "the additional javascript bytes sent to users when the i18n library and its translation files are included. this directly affects download time on slow networks.",
+            "how much extra time the library adds to react's render cycle. libraries that inject translations via a single context provider can cause unnecessary re-renders across the component tree.",
+            "during ssr, translation data is serialized into html. large dictionaries increase the html payload and slow down hydration — the moment the page becomes interactive.",
             "lazy loading effectiveness",
             "whether splitting translations by route or namespace actually reduces the initial load, and what trade-offs it introduces (waterfall requests, fouc, cache complexity).",
             "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom."
@@ -373,27 +392,27 @@
       "path": "/en/blog",
       "page": "blog",
       "locale": "en",
-      "totalSize": 611486,
-      "totalGzipSize": 177806,
-      "jsSize": 566202,
-      "jsGzipSize": 167313,
-      "cssSize": 22778,
-      "cssGzipSize": 4806,
-      "htmlSize": 22506,
-      "htmlGzipSize": 5687,
+      "totalSize": 611712,
+      "totalGzipSize": 177819,
+      "jsSize": 566278,
+      "jsGzipSize": 167305,
+      "cssSize": 22754,
+      "cssGzipSize": 4798,
+      "htmlSize": 22680,
+      "htmlGzipSize": 5716,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/blog",
-          "size": 22506,
-          "gzipSize": 5687,
+          "size": 22680,
+          "gzipSize": 5716,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2tuqump789od4.css",
-          "size": 22778,
-          "gzipSize": 4806,
+          "url": "/_next/static/chunks/2md86jqr13ym4.css",
+          "size": 22754,
+          "gzipSize": 4798,
           "type": "css"
         },
         {
@@ -415,21 +434,21 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/43j5d7yqt-8yo.js",
+          "size": 12215,
+          "gzipSize": 2521,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0e5fvg4ig7gn1.js",
-          "size": 12215,
-          "gzipSize": 2533,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/01tyn_e2g5nyy.js",
-          "size": 52564,
-          "gzipSize": 17168,
+          "url": "/_next/static/chunks/11_tt99f4d9un.js",
+          "size": 227963,
+          "gzipSize": 71337,
           "type": "js"
         },
         {
@@ -439,9 +458,9 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/1gders0160j_a.js",
-          "size": 5293,
-          "gzipSize": 1874,
+          "url": "/_next/static/chunks/01tyn_e2g5nyy.js",
+          "size": 52564,
+          "gzipSize": 17168,
           "type": "js"
         },
         {
@@ -451,9 +470,9 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/2zy8hfyp18b86.js",
+          "size": 5369,
+          "gzipSize": 1878,
           "type": "js"
         }
       ],
@@ -464,14 +483,14 @@
             "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
             "insights, deep dives, and updates from the i18n benchmarking community.",
-            "i18n benchmark 2026 results",
-            "we tested 12 different internationalization libraries across 10 pages. here are the detailed results with interactive charts.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
             "how to reduce your i18n bundle by 60%",
-            "practical strategies for optimizing translation file loading, tree-shaking unused locales, and leveraging build-time compilation.",
-            "the state of internationalization in 2026",
-            "an overview of the current i18n ecosystem, comparing approaches from message catalogs to compiler-based solutions.",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
             "migrating from react-i18next to lingui",
-            "a step-by-step guide for migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
             "server components and i18n: what changes?",
             "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
             "benchmark methodology: how we test",
@@ -497,14 +516,14 @@
           "count": 13,
           "found": [
             "insights, deep dives, and updates from the i18n benchmarking community.",
-            "i18n benchmark 2026 results",
-            "we tested 12 different internationalization libraries across 10 pages. here are the detailed results with interactive charts.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
             "how to reduce your i18n bundle by 60%",
-            "practical strategies for optimizing translation file loading, tree-shaking unused locales, and leveraging build-time compilation.",
-            "the state of internationalization in 2026",
-            "an overview of the current i18n ecosystem, comparing approaches from message catalogs to compiler-based solutions.",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
             "migrating from react-i18next to lingui",
-            "a step-by-step guide for migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
             "server components and i18n: what changes?",
             "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
             "benchmark methodology: how we test",
@@ -546,27 +565,27 @@
       "path": "/en/careers",
       "page": "careers",
       "locale": "en",
-      "totalSize": 608321,
-      "totalGzipSize": 177237,
-      "jsSize": 566554,
-      "jsGzipSize": 167267,
-      "cssSize": 22778,
-      "cssGzipSize": 4806,
-      "htmlSize": 18989,
-      "htmlGzipSize": 5164,
+      "totalSize": 614333,
+      "totalGzipSize": 178099,
+      "jsSize": 567584,
+      "jsGzipSize": 167477,
+      "cssSize": 22754,
+      "cssGzipSize": 4798,
+      "htmlSize": 23995,
+      "htmlGzipSize": 5824,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/careers",
-          "size": 18989,
-          "gzipSize": 5164,
+          "size": 23995,
+          "gzipSize": 5824,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2tuqump789od4.css",
-          "size": 22778,
-          "gzipSize": 4806,
+          "url": "/_next/static/chunks/2md86jqr13ym4.css",
+          "size": 22754,
+          "gzipSize": 4798,
           "type": "css"
         },
         {
@@ -576,39 +595,33 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-2pulekeqtxgum.js",
-          "size": 9721,
-          "gzipSize": 3848,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/0s33ptsixwcij.js",
           "size": 31965,
           "gzipSize": 8534,
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/turbopack-2pulekeqtxgum.js",
+          "size": 9721,
+          "gzipSize": 3848,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/11_tt99f4d9un.js",
+          "size": 227963,
+          "gzipSize": 71337,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/43j5d7yqt-8yo.js",
+          "size": 12215,
+          "gzipSize": 2521,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/0e5fvg4ig7gn1.js",
-          "size": 12215,
-          "gzipSize": 2533,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/3ldfo8j113mln.js",
-          "size": 5645,
-          "gzipSize": 1828,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/2f8xucl1p1-37.js",
-          "size": 37718,
-          "gzipSize": 10195,
           "type": "js"
         },
         {
@@ -624,22 +637,35 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/2f8xucl1p1-37.js",
+          "size": 37718,
+          "gzipSize": 10195,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/0j4mi0fc7tu_x.js",
+          "size": 6675,
+          "gzipSize": 2050,
           "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 6,
+          "count": 13,
           "found": [
             "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
-            "from anywhere in the world",
+            "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
+            "work from anywhere in the world",
             "top-of-market compensation",
+            "20% time for oss contributions",
             "senior frontend engineer",
-            "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite."
+            "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
           ]
         },
         "fr": {
@@ -662,12 +688,19 @@
           "found": []
         },
         "careers": {
-          "count": 4,
+          "count": 11,
           "found": [
-            "from anywhere in the world",
+            "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
+            "work from anywhere in the world",
             "top-of-market compensation",
+            "20% time for oss contributions",
             "senior frontend engineer",
-            "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite."
+            "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
           ]
         },
         "contact": {
@@ -701,27 +734,27 @@
       "path": "/en/contact",
       "page": "contact",
       "locale": "en",
-      "totalSize": 608717,
-      "totalGzipSize": 177264,
-      "jsSize": 566950,
-      "jsGzipSize": 167290,
-      "cssSize": 22778,
-      "cssGzipSize": 4806,
-      "htmlSize": 18989,
-      "htmlGzipSize": 5168,
+      "totalSize": 608714,
+      "totalGzipSize": 177253,
+      "jsSize": 566948,
+      "jsGzipSize": 167283,
+      "cssSize": 22754,
+      "cssGzipSize": 4798,
+      "htmlSize": 19012,
+      "htmlGzipSize": 5172,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/contact",
-          "size": 18989,
-          "gzipSize": 5168,
+          "size": 19012,
+          "gzipSize": 5172,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2tuqump789od4.css",
-          "size": 22778,
-          "gzipSize": 4806,
+          "url": "/_next/static/chunks/2md86jqr13ym4.css",
+          "size": 22754,
+          "gzipSize": 4798,
           "type": "css"
         },
         {
@@ -749,27 +782,9 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0e5fvg4ig7gn1.js",
+          "url": "/_next/static/chunks/43j5d7yqt-8yo.js",
           "size": 12215,
-          "gzipSize": 2533,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/0-xi21gi093--.js",
-          "size": 6041,
-          "gzipSize": 1851,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/01tyn_e2g5nyy.js",
-          "size": 52564,
-          "gzipSize": 17168,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/2f8xucl1p1-37.js",
-          "size": 37718,
-          "gzipSize": 10195,
+          "gzipSize": 2521,
           "type": "js"
         },
         {
@@ -779,9 +794,27 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/2f8xucl1p1-37.js",
+          "size": 37718,
+          "gzipSize": 10195,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/2tksjmnz2puld.js",
+          "size": 6039,
+          "gzipSize": 1856,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/11_tt99f4d9un.js",
           "size": 227963,
           "gzipSize": 71337,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/01tyn_e2g5nyy.js",
+          "size": 52564,
+          "gzipSize": 17168,
           "type": "js"
         }
       ],
@@ -851,27 +884,27 @@
       "path": "/en/faq",
       "page": "faq",
       "locale": "en",
-      "totalSize": 608582,
-      "totalGzipSize": 177443,
-      "jsSize": 565343,
-      "jsGzipSize": 167111,
-      "cssSize": 22778,
-      "cssGzipSize": 4806,
-      "htmlSize": 20461,
-      "htmlGzipSize": 5526,
+      "totalSize": 611218,
+      "totalGzipSize": 177974,
+      "jsSize": 565621,
+      "jsGzipSize": 167215,
+      "cssSize": 22754,
+      "cssGzipSize": 4798,
+      "htmlSize": 22843,
+      "htmlGzipSize": 5961,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/faq",
-          "size": 20461,
-          "gzipSize": 5526,
+          "size": 22843,
+          "gzipSize": 5961,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2tuqump789od4.css",
-          "size": 22778,
-          "gzipSize": 4806,
+          "url": "/_next/static/chunks/2md86jqr13ym4.css",
+          "size": 22754,
+          "gzipSize": 4798,
           "type": "css"
         },
         {
@@ -899,27 +932,9 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0e5fvg4ig7gn1.js",
+          "url": "/_next/static/chunks/43j5d7yqt-8yo.js",
           "size": 12215,
-          "gzipSize": 2533,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/01tyn_e2g5nyy.js",
-          "size": 52564,
-          "gzipSize": 17168,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/30u31h1ge7f2t.js",
-          "size": 4434,
-          "gzipSize": 1672,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/2f8xucl1p1-37.js",
-          "size": 37718,
-          "gzipSize": 10195,
+          "gzipSize": 2521,
           "type": "js"
         },
         {
@@ -933,21 +948,42 @@
           "size": 227963,
           "gzipSize": 71337,
           "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/2f8xucl1p1-37.js",
+          "size": 37718,
+          "gzipSize": 10195,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/01tyn_e2g5nyy.js",
+          "size": 52564,
+          "gzipSize": 17168,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/1qj2w9btqaihd.js",
+          "size": 4712,
+          "gzipSize": 1788,
+          "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 9,
+          "count": 12,
           "found": [
             "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
-            "how are the benchmarks run?",
-            "what libraries are currently tested?",
-            "can i contribute a new library integration?",
-            "how often are results updated?",
-            "are the results statistically significant?"
+            "what is i18n benchmark?",
+            "how are benchmarks conducted?",
+            "which libraries are currently supported?",
+            "can i submit my own benchmarks?",
+            "how often are benchmarks updated?",
+            "is the data reliable?",
+            "do you offer consulting services?",
+            "how can i contribute?"
           ]
         },
         "fr": {
@@ -978,15 +1014,18 @@
           "found": []
         },
         "faq": {
-          "count": 7,
+          "count": 10,
           "found": [
             "frequently asked questions",
             "everything you need to know about i18n benchmark.",
-            "how are the benchmarks run?",
-            "what libraries are currently tested?",
-            "can i contribute a new library integration?",
-            "how often are results updated?",
-            "are the results statistically significant?"
+            "what is i18n benchmark?",
+            "how are benchmarks conducted?",
+            "which libraries are currently supported?",
+            "can i submit my own benchmarks?",
+            "how often are benchmarks updated?",
+            "is the data reliable?",
+            "do you offer consulting services?",
+            "how can i contribute?"
           ]
         },
         "pricing": {
@@ -1012,27 +1051,27 @@
       "path": "/en/pricing",
       "page": "pricing",
       "locale": "en",
-      "totalSize": 611245,
-      "totalGzipSize": 177656,
-      "jsSize": 566663,
-      "jsGzipSize": 167397,
-      "cssSize": 22778,
-      "cssGzipSize": 4806,
-      "htmlSize": 21804,
-      "htmlGzipSize": 5453,
+      "totalSize": 611275,
+      "totalGzipSize": 177680,
+      "jsSize": 566675,
+      "jsGzipSize": 167396,
+      "cssSize": 22754,
+      "cssGzipSize": 4798,
+      "htmlSize": 21846,
+      "htmlGzipSize": 5486,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/pricing",
-          "size": 21804,
-          "gzipSize": 5453,
+          "size": 21846,
+          "gzipSize": 5486,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2tuqump789od4.css",
-          "size": 22778,
-          "gzipSize": 4806,
+          "url": "/_next/static/chunks/2md86jqr13ym4.css",
+          "size": 22754,
+          "gzipSize": 4798,
           "type": "css"
         },
         {
@@ -1054,27 +1093,15 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/43j5d7yqt-8yo.js",
+          "size": 12215,
+          "gzipSize": 2521,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/0e5fvg4ig7gn1.js",
-          "size": 12215,
-          "gzipSize": 2533,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/124w-tqvakd32.js",
-          "size": 155449,
-          "gzipSize": 42735,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/1sfkxrjo20-hl.js",
-          "size": 5754,
-          "gzipSize": 1958,
           "type": "js"
         },
         {
@@ -1084,9 +1111,9 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2f8xucl1p1-37.js",
-          "size": 37718,
-          "gzipSize": 10195,
+          "url": "/_next/static/chunks/124w-tqvakd32.js",
+          "size": 155449,
+          "gzipSize": 42735,
           "type": "js"
         },
         {
@@ -1094,15 +1121,28 @@
           "size": 227963,
           "gzipSize": 71337,
           "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/3qdnbygpfhyld.js",
+          "size": 5766,
+          "gzipSize": 1969,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/2f8xucl1p1-37.js",
+          "size": 37718,
+          "gzipSize": 10195,
+          "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 5,
+          "count": 6,
           "found": [
             "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
-            "transparent pricing for every stage of your i18n journey.",
+            "simple, transparent pricing",
+            "choose the plan that fits your team. no hidden fees.",
             "5 benchmark runs/day",
             "dedicated account manager"
           ]
@@ -1139,9 +1179,10 @@
           "found": []
         },
         "pricing": {
-          "count": 3,
+          "count": 4,
           "found": [
-            "transparent pricing for every stage of your i18n journey.",
+            "simple, transparent pricing",
+            "choose the plan that fits your team. no hidden fees.",
             "5 benchmark runs/day",
             "dedicated account manager"
           ]
@@ -1165,27 +1206,27 @@
       "path": "/en/products",
       "page": "products",
       "locale": "en",
-      "totalSize": 610532,
-      "totalGzipSize": 177371,
-      "jsSize": 566020,
-      "jsGzipSize": 167152,
-      "cssSize": 22778,
-      "cssGzipSize": 4806,
-      "htmlSize": 21734,
-      "htmlGzipSize": 5413,
+      "totalSize": 610486,
+      "totalGzipSize": 177536,
+      "jsSize": 566009,
+      "jsGzipSize": 167231,
+      "cssSize": 22754,
+      "cssGzipSize": 4798,
+      "htmlSize": 21723,
+      "htmlGzipSize": 5507,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/products",
-          "size": 21734,
-          "gzipSize": 5413,
+          "size": 21723,
+          "gzipSize": 5507,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2tuqump789od4.css",
-          "size": 22778,
-          "gzipSize": 4806,
+          "url": "/_next/static/chunks/2md86jqr13ym4.css",
+          "size": 22754,
+          "gzipSize": 4798,
           "type": "css"
         },
         {
@@ -1201,9 +1242,9 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-2pulekeqtxgum.js",
-          "size": 9721,
-          "gzipSize": 3848,
+          "url": "/_next/static/chunks/43j5d7yqt-8yo.js",
+          "size": 12215,
+          "gzipSize": 2521,
           "type": "js"
         },
         {
@@ -1213,15 +1254,9 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0e5fvg4ig7gn1.js",
-          "size": 12215,
-          "gzipSize": 2533,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/0criz0darb7ox.js",
-          "size": 5111,
-          "gzipSize": 1713,
+          "url": "/_next/static/chunks/turbopack-2pulekeqtxgum.js",
+          "size": 9721,
+          "gzipSize": 3848,
           "type": "js"
         },
         {
@@ -1231,15 +1266,21 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/124w-tqvakd32.js",
+          "size": 155449,
+          "gzipSize": 42735,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/2f8xucl1p1-37.js",
           "size": 37718,
           "gzipSize": 10195,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/124w-tqvakd32.js",
-          "size": 155449,
-          "gzipSize": 42735,
+          "url": "/_next/static/chunks/1xg7wbl-f0l3k.js",
+          "size": 5100,
+          "gzipSize": 1804,
           "type": "js"
         },
         {
@@ -1251,13 +1292,14 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 9,
+          "count": 10,
           "found": [
             "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
             "explore our suite of tools designed to help you build better i18n apps.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -1327,39 +1369,33 @@
       "path": "/en/settings",
       "page": "settings",
       "locale": "en",
-      "totalSize": 614478,
-      "totalGzipSize": 178143,
+      "totalSize": 614454,
+      "totalGzipSize": 178124,
       "jsSize": 569575,
-      "jsGzipSize": 167643,
-      "cssSize": 22778,
-      "cssGzipSize": 4806,
+      "jsGzipSize": 167631,
+      "cssSize": 22754,
+      "cssGzipSize": 4798,
       "htmlSize": 22125,
-      "htmlGzipSize": 5694,
+      "htmlGzipSize": 5695,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/settings",
           "size": 22125,
-          "gzipSize": 5694,
+          "gzipSize": 5695,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2tuqump789od4.css",
-          "size": 22778,
-          "gzipSize": 4806,
+          "url": "/_next/static/chunks/2md86jqr13ym4.css",
+          "size": 22754,
+          "gzipSize": 4798,
           "type": "css"
         },
         {
           "url": "/_next/static/chunks/3ksbwbozf9cbl.js",
           "size": 13848,
           "gzipSize": 3926,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/0s33ptsixwcij.js",
-          "size": 31965,
-          "gzipSize": 8534,
           "type": "js"
         },
         {
@@ -1375,15 +1411,15 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0e5fvg4ig7gn1.js",
-          "size": 12215,
-          "gzipSize": 2533,
+          "url": "/_next/static/chunks/0s33ptsixwcij.js",
+          "size": 31965,
+          "gzipSize": 8534,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3pvefcqdy9fk0.js",
-          "size": 8666,
-          "gzipSize": 2204,
+          "url": "/_next/static/chunks/43j5d7yqt-8yo.js",
+          "size": 12215,
+          "gzipSize": 2521,
           "type": "js"
         },
         {
@@ -1393,21 +1429,27 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/3pvefcqdy9fk0.js",
+          "size": 8666,
+          "gzipSize": 2204,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/2f8xucl1p1-37.js",
           "size": 37718,
           "gzipSize": 10195,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/01tyn_e2g5nyy.js",
-          "size": 52564,
-          "gzipSize": 17168,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/11_tt99f4d9un.js",
           "size": 227963,
           "gzipSize": 71337,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/01tyn_e2g5nyy.js",
+          "size": 52564,
+          "gzipSize": 17168,
           "type": "js"
         }
       ],
@@ -1483,34 +1525,28 @@
       "path": "/en/team",
       "page": "team",
       "locale": "en",
-      "totalSize": 610021,
-      "totalGzipSize": 177681,
+      "totalSize": 609997,
+      "totalGzipSize": 177662,
       "jsSize": 565926,
-      "jsGzipSize": 167268,
-      "cssSize": 22778,
-      "cssGzipSize": 4806,
+      "jsGzipSize": 167256,
+      "cssSize": 22754,
+      "cssGzipSize": 4798,
       "htmlSize": 21317,
-      "htmlGzipSize": 5607,
+      "htmlGzipSize": 5608,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/team",
           "size": 21317,
-          "gzipSize": 5607,
+          "gzipSize": 5608,
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/2tuqump789od4.css",
-          "size": 22778,
-          "gzipSize": 4806,
+          "url": "/_next/static/chunks/2md86jqr13ym4.css",
+          "size": 22754,
+          "gzipSize": 4798,
           "type": "css"
-        },
-        {
-          "url": "/_next/static/chunks/3ksbwbozf9cbl.js",
-          "size": 13848,
-          "gzipSize": 3926,
-          "type": "js"
         },
         {
           "url": "/_next/static/chunks/0s33ptsixwcij.js",
@@ -1519,9 +1555,21 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-2pulekeqtxgum.js",
-          "size": 9721,
-          "gzipSize": 3848,
+          "url": "/_next/static/chunks/3ksbwbozf9cbl.js",
+          "size": 13848,
+          "gzipSize": 3926,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/11_tt99f4d9un.js",
+          "size": 227963,
+          "gzipSize": 71337,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/43j5d7yqt-8yo.js",
+          "size": 12215,
+          "gzipSize": 2521,
           "type": "js"
         },
         {
@@ -1531,9 +1579,9 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0e5fvg4ig7gn1.js",
-          "size": 12215,
-          "gzipSize": 2533,
+          "url": "/_next/static/chunks/124w-tqvakd32.js",
+          "size": 155449,
+          "gzipSize": 42735,
           "type": "js"
         },
         {
@@ -1543,27 +1591,21 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3eh8pbzgkeqm5.js",
-          "size": 5017,
-          "gzipSize": 1829,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/2f8xucl1p1-37.js",
           "size": 37718,
           "gzipSize": 10195,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/124w-tqvakd32.js",
-          "size": 155449,
-          "gzipSize": 42735,
+          "url": "/_next/static/chunks/3eh8pbzgkeqm5.js",
+          "size": 5017,
+          "gzipSize": 1829,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/11_tt99f4d9un.js",
-          "size": 227963,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/turbopack-2pulekeqtxgum.js",
+          "size": 9721,
+          "gzipSize": 3848,
           "type": "js"
         }
       ],

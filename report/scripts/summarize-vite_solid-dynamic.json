@@ -2,7 +2,7 @@
   "meta": {
     "framework": "vite-solid",
     "frameworkLabel": "Vite + Solid",
-    "generatedAt": "2026-11-20T18:51:35.072Z",
+    "generatedAt": "2026-12-05T04:43:30.700Z",
     "counts": {
       "totalLibs": 6,
       "totalApps": 11
@@ -1549,20 +1549,20 @@
               "unminifiedGzip": 26686
             },
             {
-              "name": "BlogHeader.tsx",
-              "category": "pages",
-              "minifiedGzip": 22984,
-              "minified": 73950,
-              "unminified": 97282,
-              "unminifiedGzip": 26687
-            },
-            {
               "name": "PricingHeader.tsx",
               "category": "pages",
               "minifiedGzip": 23003,
               "minified": 73950,
               "unminified": 97273,
               "unminifiedGzip": 26708
+            },
+            {
+              "name": "BlogHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 22984,
+              "minified": 73950,
+              "unminified": 97282,
+              "unminifiedGzip": 26687
             },
             {
               "name": "SettingsFooter.tsx",
@@ -4017,20 +4017,20 @@
               "unminifiedGzip": 63639
             },
             {
-              "name": "TeamHeader.tsx",
-              "category": "pages",
-              "minifiedGzip": 63288,
-              "minified": 210124,
-              "unminified": 216715,
-              "unminifiedGzip": 63616
-            },
-            {
               "name": "BlogHeader.tsx",
               "category": "pages",
               "minifiedGzip": 63288,
               "minified": 210124,
               "unminified": 216715,
               "unminifiedGzip": 63617
+            },
+            {
+              "name": "TeamHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 63288,
+              "minified": 210124,
+              "unminified": 216715,
+              "unminifiedGzip": 63616
             },
             {
               "name": "FAQHeader.tsx",
@@ -4909,20 +4909,20 @@
               "unminifiedGzip": 24009
             },
             {
-              "name": "BlogHeader.tsx",
-              "category": "pages",
-              "minifiedGzip": 20384,
-              "minified": 60501,
-              "unminified": 84225,
-              "unminifiedGzip": 24009
-            },
-            {
               "name": "PricingHeader.tsx",
               "category": "pages",
               "minifiedGzip": 20406,
               "minified": 60501,
               "unminified": 84216,
               "unminifiedGzip": 24025
+            },
+            {
+              "name": "BlogHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 20384,
+              "minified": 60501,
+              "unminified": 84225,
+              "unminifiedGzip": 24009
             },
             {
               "name": "TeamHeader.tsx",

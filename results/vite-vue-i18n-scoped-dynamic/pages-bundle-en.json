@@ -1,0 +1,1842 @@
+{
+  "app": "vite-vue-i18n-scoped-dynamic",
+  "locale": "en",
+  "timestamp": "2026-12-05T04:42:22.269Z",
+  "packages": {
+    "@intlify/unplugin-vue-i18n": "11.1.2",
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "26.4.1",
+    "@vitejs/plugin-vue": "6.0.8",
+    "@vue/tsconfig": "0.9.1",
+    "lucide-vue-next": "1.0.0",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vue": "3.5.42",
+    "vue-i18n": "11.4.0",
+    "vue-router": "5.3.1"
+  },
+  "fingerprintCounts": {
+    "locale": {
+      "en": 100,
+      "fr": 115
+    },
+    "page": {
+      "home": 24,
+      "about": 10,
+      "blog": 13,
+      "careers": 11,
+      "contact": 2,
+      "faq": 10,
+      "pricing": 4,
+      "products": 8,
+      "settings": 5,
+      "team": 10
+    }
+  },
+  "results": [
+    {
+      "path": "/en/",
+      "page": "home",
+      "locale": "en",
+      "totalSize": 248916,
+      "totalGzipSize": 84746,
+      "jsSize": 222181,
+      "jsGzipSize": 78881,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 624,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/en/",
+          "size": 1342,
+          "gzipSize": 624,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-ClgQngHQ.js",
+          "size": 209612,
+          "gzipSize": 73808,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-D8i-eXsw.js",
+          "size": 254,
+          "gzipSize": 168,
+          "type": "js"
+        },
+        {
+          "url": "/assets/themeToggle-Bt-1PQQz.js",
+          "size": 363,
+          "gzipSize": 191,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-BR3ScgDo.js",
+          "size": 504,
+          "gzipSize": 202,
+          "type": "js"
+        },
+        {
+          "url": "/assets/notFound-Bev1Kv7w.js",
+          "size": 182,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-C1l21wli.js",
+          "size": 633,
+          "gzipSize": 326,
+          "type": "js"
+        },
+        {
+          "url": "/assets/_root-xv0TjuEa.js",
+          "size": 187,
+          "gzipSize": 177,
+          "type": "js"
+        },
+        {
+          "url": "/assets/home-NA2J08IK.js",
+          "size": 4545,
+          "gzipSize": 1744,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Hero-DWP0TVHF.js",
+          "size": 869,
+          "gzipSize": 466,
+          "type": "js"
+        },
+        {
+          "url": "/assets/UnderstandingImpact-CLcFKAPp.js",
+          "size": 2119,
+          "gzipSize": 576,
+          "type": "js"
+        },
+        {
+          "url": "/assets/WhyItMatters-BoZ4RKIJ.js",
+          "size": 1223,
+          "gzipSize": 439,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ResultsTable-DToyb9vJ.js",
+          "size": 1690,
+          "gzipSize": 646,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 19,
+          "found": [
+            "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
+            "why these metrics matter",
+            "the bundle is the data shipped to every user across the globe. a larger bundle means longer download times — especially on slow 3g connections common in many regions. i18n libraries vary dramatically in their weight: from a few kilobytes to tens of kilobytes of runtime code, plus the translation files themselves.",
+            "rendering & hydration",
+            "connecting a large json dictionary to every component creates a hidden dependency: any change in the translation context can trigger re-renders across the entire tree. during ssr hydration, parsing and attaching massive translation objects adds latency before the page becomes interactive — directly impacting time to interactive (tti).",
+            "loading all translations upfront overloads the initial payload. dynamic (lazy) loading splits translations by route or namespace, sending only what the current page needs. however, lazy loading introduces its own trade-offs: waterfall requests, flash of untranslated content, and caching complexity. measuring both strategies is essential.",
+            "understanding the impact",
+            "why a single large json can hurt performance",
+            "many i18n libraries store translations in a single json object provided via react context. when this object is large (thousands of keys), every component that consumes translations holds a reference to the entire dictionary. this means:",
+            "the json must be parsed on every page load — blocking the main thread.",
+            "context-based architectures can cause cascading re-renders when the locale changes, because every consumer is notified even if their specific keys didn't change.",
+            "during server-side rendering, the full dictionary is serialized into the html payload, increasing the document size that must be downloaded and hydrated.",
+            "the trade-offs of dynamic loading",
+            "splitting translations into per-route or per-namespace chunks can dramatically reduce the initial payload. but it introduces new challenges:",
+            "what this benchmark measures",
+            "this test app provides a controlled environment — 10 pages with realistic content — to compare i18n libraries across three axes: the weight they add to your javascript bundle, the time spent parsing and rendering translated content, and the effectiveness of their code-splitting and lazy-loading strategies. each library is integrated into the same app so results are directly comparable.",
+            "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
+            "i18n benchmark — open-source project. built with vue, vite & a client-side router.",
+            "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service."
+          ]
+        },
+        "fr": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 16,
+          "found": [
+            "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
+            "why these metrics matter",
+            "the bundle is the data shipped to every user across the globe. a larger bundle means longer download times — especially on slow 3g connections common in many regions. i18n libraries vary dramatically in their weight: from a few kilobytes to tens of kilobytes of runtime code, plus the translation files themselves.",
+            "rendering & hydration",
+            "connecting a large json dictionary to every component creates a hidden dependency: any change in the translation context can trigger re-renders across the entire tree. during ssr hydration, parsing and attaching massive translation objects adds latency before the page becomes interactive — directly impacting time to interactive (tti).",
+            "loading all translations upfront overloads the initial payload. dynamic (lazy) loading splits translations by route or namespace, sending only what the current page needs. however, lazy loading introduces its own trade-offs: waterfall requests, flash of untranslated content, and caching complexity. measuring both strategies is essential.",
+            "understanding the impact",
+            "why a single large json can hurt performance",
+            "many i18n libraries store translations in a single json object provided via react context. when this object is large (thousands of keys), every component that consumes translations holds a reference to the entire dictionary. this means:",
+            "the json must be parsed on every page load — blocking the main thread.",
+            "context-based architectures can cause cascading re-renders when the locale changes, because every consumer is notified even if their specific keys didn't change.",
+            "during server-side rendering, the full dictionary is serialized into the html payload, increasing the document size that must be downloaded and hydrated.",
+            "the trade-offs of dynamic loading",
+            "splitting translations into per-route or per-namespace chunks can dramatically reduce the initial payload. but it introduces new challenges:",
+            "what this benchmark measures",
+            "this test app provides a controlled environment — 10 pages with realistic content — to compare i18n libraries across three axes: the weight they add to your javascript bundle, the time spent parsing and rendering translated content, and the effectiveness of their code-splitting and lazy-loading strategies. each library is integrated into the same app so results are directly comparable."
+          ]
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/en/about",
+      "page": "about",
+      "locale": "en",
+      "totalSize": 244642,
+      "totalGzipSize": 83742,
+      "jsSize": 217907,
+      "jsGzipSize": 77877,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 624,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/en/about",
+          "size": 1342,
+          "gzipSize": 624,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-ClgQngHQ.js",
+          "size": 209612,
+          "gzipSize": 73808,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-D8i-eXsw.js",
+          "size": 254,
+          "gzipSize": 168,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-BR3ScgDo.js",
+          "size": 504,
+          "gzipSize": 202,
+          "type": "js"
+        },
+        {
+          "url": "/assets/themeToggle-Bt-1PQQz.js",
+          "size": 363,
+          "gzipSize": 191,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-C1l21wli.js",
+          "size": 633,
+          "gzipSize": 326,
+          "type": "js"
+        },
+        {
+          "url": "/assets/notFound-Bev1Kv7w.js",
+          "size": 182,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/_root-xv0TjuEa.js",
+          "size": 187,
+          "gzipSize": 177,
+          "type": "js"
+        },
+        {
+          "url": "/assets/about-DClVl93j.js",
+          "size": 2728,
+          "gzipSize": 1213,
+          "type": "js"
+        },
+        {
+          "url": "/assets/About-Buc9eCt8.js",
+          "size": 1099,
+          "gzipSize": 482,
+          "type": "js"
+        },
+        {
+          "url": "/assets/AboutHeader-DZ4tiH6X.js",
+          "size": 408,
+          "gzipSize": 281,
+          "type": "js"
+        },
+        {
+          "url": "/assets/AboutGrid-C1l6avat.js",
+          "size": 771,
+          "gzipSize": 369,
+          "type": "js"
+        },
+        {
+          "url": "/assets/WhatWeMeasure-D-Z_L-lG.js",
+          "size": 1166,
+          "gzipSize": 522,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 13,
+          "found": [
+            "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
+            "i18n benchmark — open-source project. built with vue, vite & a client-side router.",
+            "about this benchmark",
+            "this is an open-source test application — not a product or a company. its sole purpose is to provide a realistic, multi-page react app where different i18n libraries can be integrated and measured under identical conditions.",
+            "choosing an i18n library is an architectural decision with long-term consequences. most comparisons focus on api ergonomics, but few measure the performance cost: how much weight does the library add to the bundle? how does it affect rendering when thousands of translation keys are loaded? does lazy loading actually help or just shift the cost? this benchmark answers those questions with real data.",
+            "the same 10-page app is built once per library. we measure the production bundle (via rollup-plugin-visualizer), run lighthouse audits for loading metrics, and use react profiler to capture render times during locale switches. all tests run in ci on consistent hardware to ensure reproducible results.",
+            "the additional javascript bytes sent to users when the i18n library and its translation files are included. this directly affects download time on slow networks.",
+            "how much extra time the library adds to react's render cycle. libraries that inject translations via a single context provider can cause unnecessary re-renders across the component tree.",
+            "during ssr, translation data is serialized into html. large dictionaries increase the html payload and slow down hydration — the moment the page becomes interactive.",
+            "lazy loading effectiveness",
+            "whether splitting translations by route or namespace actually reduces the initial load, and what trade-offs it introduces (waterfall requests, fouc, cache complexity).",
+            "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom.",
+            "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service."
+          ]
+        },
+        "fr": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 10,
+          "found": [
+            "about this benchmark",
+            "this is an open-source test application — not a product or a company. its sole purpose is to provide a realistic, multi-page react app where different i18n libraries can be integrated and measured under identical conditions.",
+            "choosing an i18n library is an architectural decision with long-term consequences. most comparisons focus on api ergonomics, but few measure the performance cost: how much weight does the library add to the bundle? how does it affect rendering when thousands of translation keys are loaded? does lazy loading actually help or just shift the cost? this benchmark answers those questions with real data.",
+            "the same 10-page app is built once per library. we measure the production bundle (via rollup-plugin-visualizer), run lighthouse audits for loading metrics, and use react profiler to capture render times during locale switches. all tests run in ci on consistent hardware to ensure reproducible results.",
+            "the additional javascript bytes sent to users when the i18n library and its translation files are included. this directly affects download time on slow networks.",
+            "how much extra time the library adds to react's render cycle. libraries that inject translations via a single context provider can cause unnecessary re-renders across the component tree.",
+            "during ssr, translation data is serialized into html. large dictionaries increase the html payload and slow down hydration — the moment the page becomes interactive.",
+            "lazy loading effectiveness",
+            "whether splitting translations by route or namespace actually reduces the initial load, and what trade-offs it introduces (waterfall requests, fouc, cache complexity).",
+            "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom."
+          ]
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/en/blog",
+      "page": "blog",
+      "locale": "en",
+      "totalSize": 243452,
+      "totalGzipSize": 83279,
+      "jsSize": 216717,
+      "jsGzipSize": 77414,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 624,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/en/blog",
+          "size": 1342,
+          "gzipSize": 624,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-ClgQngHQ.js",
+          "size": 209612,
+          "gzipSize": 73808,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-D8i-eXsw.js",
+          "size": 254,
+          "gzipSize": 168,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-BR3ScgDo.js",
+          "size": 504,
+          "gzipSize": 202,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-C1l21wli.js",
+          "size": 633,
+          "gzipSize": 326,
+          "type": "js"
+        },
+        {
+          "url": "/assets/themeToggle-Bt-1PQQz.js",
+          "size": 363,
+          "gzipSize": 191,
+          "type": "js"
+        },
+        {
+          "url": "/assets/notFound-Bev1Kv7w.js",
+          "size": 182,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/_root-xv0TjuEa.js",
+          "size": 187,
+          "gzipSize": 177,
+          "type": "js"
+        },
+        {
+          "url": "/assets/blog-YZIAUIUO.js",
+          "size": 2312,
+          "gzipSize": 836,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Blog-lR4fAzpJ.js",
+          "size": 879,
+          "gzipSize": 461,
+          "type": "js"
+        },
+        {
+          "url": "/assets/BlogHeader-1vzHABf_.js",
+          "size": 429,
+          "gzipSize": 299,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-uYlX8j_X.js",
+          "size": 303,
+          "gzipSize": 237,
+          "type": "js"
+        },
+        {
+          "url": "/assets/BlogList-Bnga_ILw.js",
+          "size": 1059,
+          "gzipSize": 571,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 16,
+          "found": [
+            "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
+            "i18n benchmark — open-source project. built with vue, vite & a client-side router.",
+            "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
+            "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility."
+          ]
+        },
+        "fr": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 13,
+          "found": [
+            "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility."
+          ]
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/en/careers",
+      "page": "careers",
+      "locale": "en",
+      "totalSize": 245165,
+      "totalGzipSize": 83843,
+      "jsSize": 218430,
+      "jsGzipSize": 77978,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 624,
+      "fileCount": 15,
+      "jsFileCount": 13,
+      "bundleFiles": [
+        {
+          "url": "/en/careers",
+          "size": 1342,
+          "gzipSize": 624,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-ClgQngHQ.js",
+          "size": 209612,
+          "gzipSize": 73808,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-BR3ScgDo.js",
+          "size": 504,
+          "gzipSize": 202,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-C1l21wli.js",
+          "size": 633,
+          "gzipSize": 326,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-D8i-eXsw.js",
+          "size": 254,
+          "gzipSize": 168,
+          "type": "js"
+        },
+        {
+          "url": "/assets/themeToggle-Bt-1PQQz.js",
+          "size": 363,
+          "gzipSize": 191,
+          "type": "js"
+        },
+        {
+          "url": "/assets/notFound-Bev1Kv7w.js",
+          "size": 182,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/_root-xv0TjuEa.js",
+          "size": 187,
+          "gzipSize": 177,
+          "type": "js"
+        },
+        {
+          "url": "/assets/careers-Cvt4ryAo.js",
+          "size": 2076,
+          "gzipSize": 792,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Careers-DCEE_Ji7.js",
+          "size": 1156,
+          "gzipSize": 513,
+          "type": "js"
+        },
+        {
+          "url": "/assets/CareersHeader-DMGeWE8H.js",
+          "size": 437,
+          "gzipSize": 300,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-uYlX8j_X.js",
+          "size": 303,
+          "gzipSize": 237,
+          "type": "js"
+        },
+        {
+          "url": "/assets/CareersBenefits-0BwvlTIm.js",
+          "size": 758,
+          "gzipSize": 399,
+          "type": "js"
+        },
+        {
+          "url": "/assets/OpenPositions-DQ5n0bfQ.js",
+          "size": 1965,
+          "gzipSize": 727,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 14,
+          "found": [
+            "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
+            "i18n benchmark — open-source project. built with vue, vite & a client-side router.",
+            "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
+            "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
+            "work from anywhere in the world",
+            "top-of-market compensation",
+            "20% time for oss contributions",
+            "senior frontend engineer",
+            "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
+          ]
+        },
+        "fr": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 11,
+          "found": [
+            "join our mission to improve the internationalization ecosystem. we're a remote-first team that values impact, transparency, and continuous learning.",
+            "work from anywhere in the world",
+            "top-of-market compensation",
+            "20% time for oss contributions",
+            "senior frontend engineer",
+            "build and maintain our benchmarking dashboard and developer tools using react, typescript, and vite.",
+            "design and scale our cloud benchmarking infrastructure handling thousands of automated runs daily.",
+            "create comprehensive guides, api references, and tutorials for our benchmarking platform.",
+            "engage with the i18n community through talks, workshops, blog posts, and open source contributions.",
+            "san francisco / remote",
+            "ensure the accuracy and reliability of benchmark results through rigorous testing and validation."
+          ]
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/en/contact",
+      "page": "contact",
+      "locale": "en",
+      "totalSize": 243440,
+      "totalGzipSize": 83119,
+      "jsSize": 216705,
+      "jsGzipSize": 77254,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 624,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/en/contact",
+          "size": 1342,
+          "gzipSize": 624,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-ClgQngHQ.js",
+          "size": 209612,
+          "gzipSize": 73808,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-BR3ScgDo.js",
+          "size": 504,
+          "gzipSize": 202,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-D8i-eXsw.js",
+          "size": 254,
+          "gzipSize": 168,
+          "type": "js"
+        },
+        {
+          "url": "/assets/themeToggle-Bt-1PQQz.js",
+          "size": 363,
+          "gzipSize": 191,
+          "type": "js"
+        },
+        {
+          "url": "/assets/notFound-Bev1Kv7w.js",
+          "size": 182,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-C1l21wli.js",
+          "size": 633,
+          "gzipSize": 326,
+          "type": "js"
+        },
+        {
+          "url": "/assets/_root-xv0TjuEa.js",
+          "size": 187,
+          "gzipSize": 177,
+          "type": "js"
+        },
+        {
+          "url": "/assets/contact-BjZbwOux.js",
+          "size": 903,
+          "gzipSize": 367,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Contact-COwkVEHH.js",
+          "size": 937,
+          "gzipSize": 489,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-uYlX8j_X.js",
+          "size": 303,
+          "gzipSize": 237,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ContactHeader-DEoXYqbG.js",
+          "size": 584,
+          "gzipSize": 390,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ContactForm-CnZUKQeT.js",
+          "size": 2243,
+          "gzipSize": 761,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 4,
+          "found": [
+            "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
+            "i18n benchmark — open-source project. built with vue, vite & a client-side router.",
+            "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
+            "methodology question"
+          ]
+        },
+        "fr": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 1,
+          "found": [
+            "methodology question"
+          ]
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/en/faq",
+      "page": "faq",
+      "locale": "en",
+      "totalSize": 243153,
+      "totalGzipSize": 83414,
+      "jsSize": 216418,
+      "jsGzipSize": 77549,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 624,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/en/faq",
+          "size": 1342,
+          "gzipSize": 624,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-ClgQngHQ.js",
+          "size": 209612,
+          "gzipSize": 73808,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-D8i-eXsw.js",
+          "size": 254,
+          "gzipSize": 168,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-BR3ScgDo.js",
+          "size": 504,
+          "gzipSize": 202,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-C1l21wli.js",
+          "size": 633,
+          "gzipSize": 326,
+          "type": "js"
+        },
+        {
+          "url": "/assets/themeToggle-Bt-1PQQz.js",
+          "size": 363,
+          "gzipSize": 191,
+          "type": "js"
+        },
+        {
+          "url": "/assets/_root-xv0TjuEa.js",
+          "size": 187,
+          "gzipSize": 177,
+          "type": "js"
+        },
+        {
+          "url": "/assets/faq-BmWBM03G.js",
+          "size": 2445,
+          "gzipSize": 1110,
+          "type": "js"
+        },
+        {
+          "url": "/assets/notFound-Bev1Kv7w.js",
+          "size": 182,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/FAQ-B0GqUi8Y.js",
+          "size": 874,
+          "gzipSize": 465,
+          "type": "js"
+        },
+        {
+          "url": "/assets/FAQHeader-DjDEuuPS.js",
+          "size": 426,
+          "gzipSize": 299,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-uYlX8j_X.js",
+          "size": 303,
+          "gzipSize": 237,
+          "type": "js"
+        },
+        {
+          "url": "/assets/FAQList-O7zYzIav.js",
+          "size": 635,
+          "gzipSize": 428,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 13,
+          "found": [
+            "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
+            "i18n benchmark — open-source project. built with vue, vite & a client-side router.",
+            "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
+            "frequently asked questions",
+            "everything you need to know about i18n benchmark.",
+            "what is i18n benchmark?",
+            "how are benchmarks conducted?",
+            "which libraries are currently supported?",
+            "can i submit my own benchmarks?",
+            "how often are benchmarks updated?",
+            "is the data reliable?",
+            "do you offer consulting services?",
+            "how can i contribute?"
+          ]
+        },
+        "fr": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 10,
+          "found": [
+            "frequently asked questions",
+            "everything you need to know about i18n benchmark.",
+            "what is i18n benchmark?",
+            "how are benchmarks conducted?",
+            "which libraries are currently supported?",
+            "can i submit my own benchmarks?",
+            "how often are benchmarks updated?",
+            "is the data reliable?",
+            "do you offer consulting services?",
+            "how can i contribute?"
+          ]
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/en/pricing",
+      "page": "pricing",
+      "locale": "en",
+      "totalSize": 243780,
+      "totalGzipSize": 83242,
+      "jsSize": 217045,
+      "jsGzipSize": 77377,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 624,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/en/pricing",
+          "size": 1342,
+          "gzipSize": 624,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-ClgQngHQ.js",
+          "size": 209612,
+          "gzipSize": 73808,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-D8i-eXsw.js",
+          "size": 254,
+          "gzipSize": 168,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-C1l21wli.js",
+          "size": 633,
+          "gzipSize": 326,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-BR3ScgDo.js",
+          "size": 504,
+          "gzipSize": 202,
+          "type": "js"
+        },
+        {
+          "url": "/assets/themeToggle-Bt-1PQQz.js",
+          "size": 363,
+          "gzipSize": 191,
+          "type": "js"
+        },
+        {
+          "url": "/assets/notFound-Bev1Kv7w.js",
+          "size": 182,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/_root-xv0TjuEa.js",
+          "size": 187,
+          "gzipSize": 177,
+          "type": "js"
+        },
+        {
+          "url": "/assets/pricing-DjcZZ4WB.js",
+          "size": 1698,
+          "gzipSize": 520,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Pricing-DJoFOak2.js",
+          "size": 896,
+          "gzipSize": 467,
+          "type": "js"
+        },
+        {
+          "url": "/assets/PricingHeader-Myeu2czu.js",
+          "size": 475,
+          "gzipSize": 322,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-uYlX8j_X.js",
+          "size": 303,
+          "gzipSize": 237,
+          "type": "js"
+        },
+        {
+          "url": "/assets/PricingTiers-BXxsSCYR.js",
+          "size": 1938,
+          "gzipSize": 821,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 7,
+          "found": [
+            "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
+            "i18n benchmark — open-source project. built with vue, vite & a client-side router.",
+            "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
+            "simple, transparent pricing",
+            "choose the plan that fits your team. no hidden fees.",
+            "5 benchmark runs/day",
+            "dedicated account manager"
+          ]
+        },
+        "fr": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 4,
+          "found": [
+            "simple, transparent pricing",
+            "choose the plan that fits your team. no hidden fees.",
+            "5 benchmark runs/day",
+            "dedicated account manager"
+          ]
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/en/products",
+      "page": "products",
+      "locale": "en",
+      "totalSize": 242758,
+      "totalGzipSize": 83058,
+      "jsSize": 216023,
+      "jsGzipSize": 77193,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 624,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/en/products",
+          "size": 1342,
+          "gzipSize": 624,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-ClgQngHQ.js",
+          "size": 209612,
+          "gzipSize": 73808,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-D8i-eXsw.js",
+          "size": 254,
+          "gzipSize": 168,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-BR3ScgDo.js",
+          "size": 504,
+          "gzipSize": 202,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-C1l21wli.js",
+          "size": 633,
+          "gzipSize": 326,
+          "type": "js"
+        },
+        {
+          "url": "/assets/themeToggle-Bt-1PQQz.js",
+          "size": 363,
+          "gzipSize": 191,
+          "type": "js"
+        },
+        {
+          "url": "/assets/notFound-Bev1Kv7w.js",
+          "size": 182,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/_root-xv0TjuEa.js",
+          "size": 187,
+          "gzipSize": 177,
+          "type": "js"
+        },
+        {
+          "url": "/assets/products-DhoIEd-E.js",
+          "size": 1655,
+          "gzipSize": 633,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Products-BLZpn6Pr.js",
+          "size": 899,
+          "gzipSize": 467,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ProductsHeader-D5D09x2E.js",
+          "size": 441,
+          "gzipSize": 303,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-uYlX8j_X.js",
+          "size": 303,
+          "gzipSize": 237,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ProductsGrid-CGa-qKpZ.js",
+          "size": 990,
+          "gzipSize": 543,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 11,
+          "found": [
+            "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
+            "i18n benchmark — open-source project. built with vue, vite & a client-side router.",
+            "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
+            "tools and services to streamline your internationalization workflow.",
+            "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
+            "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
+            "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
+            "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
+            "automated quality checks for missing translations, pluralization issues, and context errors.",
+            "analyzes and optimizes your i18n bundle for production with tree-shaking and code splitting."
+          ]
+        },
+        "fr": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 8,
+          "found": [
+            "tools and services to streamline your internationalization workflow.",
+            "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
+            "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
+            "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
+            "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
+            "automated quality checks for missing translations, pluralization issues, and context errors.",
+            "analyzes and optimizes your i18n bundle for production with tree-shaking and code splitting."
+          ]
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/en/settings",
+      "page": "settings",
+      "locale": "en",
+      "totalSize": 247497,
+      "totalGzipSize": 84693,
+      "jsSize": 220762,
+      "jsGzipSize": 78828,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 624,
+      "fileCount": 17,
+      "jsFileCount": 15,
+      "bundleFiles": [
+        {
+          "url": "/en/settings",
+          "size": 1342,
+          "gzipSize": 624,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-ClgQngHQ.js",
+          "size": 209612,
+          "gzipSize": 73808,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-D8i-eXsw.js",
+          "size": 254,
+          "gzipSize": 168,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-BR3ScgDo.js",
+          "size": 504,
+          "gzipSize": 202,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-C1l21wli.js",
+          "size": 633,
+          "gzipSize": 326,
+          "type": "js"
+        },
+        {
+          "url": "/assets/themeToggle-Bt-1PQQz.js",
+          "size": 363,
+          "gzipSize": 191,
+          "type": "js"
+        },
+        {
+          "url": "/assets/notFound-Bev1Kv7w.js",
+          "size": 182,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/_root-xv0TjuEa.js",
+          "size": 187,
+          "gzipSize": 177,
+          "type": "js"
+        },
+        {
+          "url": "/assets/settings-CDpsbCBe.js",
+          "size": 1519,
+          "gzipSize": 513,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Settings-PsuXdH_G.js",
+          "size": 1796,
+          "gzipSize": 660,
+          "type": "js"
+        },
+        {
+          "url": "/assets/SettingsHeader-CRYX83qW.js",
+          "size": 440,
+          "gzipSize": 302,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-uYlX8j_X.js",
+          "size": 303,
+          "gzipSize": 237,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ProfileSection-OXTmXFlt.js",
+          "size": 1086,
+          "gzipSize": 485,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ApiAccessSection-koeGSx6s.js",
+          "size": 1005,
+          "gzipSize": 502,
+          "type": "js"
+        },
+        {
+          "url": "/assets/SettingsFooter-CRf2tFGc.js",
+          "size": 604,
+          "gzipSize": 362,
+          "type": "js"
+        },
+        {
+          "url": "/assets/PreferencesSection-DKEeLa2-.js",
+          "size": 2274,
+          "gzipSize": 757,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 8,
+          "found": [
+            "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
+            "i18n benchmark — open-source project. built with vue, vite & a client-side router.",
+            "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
+            "manage your account preferences and configuration.",
+            "receive weekly benchmark reports",
+            "use dark color scheme",
+            "chinese simplified (zh-cn)",
+            "use this key to access the benchmarking api programmatically."
+          ]
+        },
+        "fr": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 5,
+          "found": [
+            "manage your account preferences and configuration.",
+            "receive weekly benchmark reports",
+            "use dark color scheme",
+            "chinese simplified (zh-cn)",
+            "use this key to access the benchmarking api programmatically."
+          ]
+        },
+        "team": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "pageLeakagePercent": 0
+    },
+    {
+      "path": "/en/team",
+      "page": "team",
+      "locale": "en",
+      "totalSize": 242694,
+      "totalGzipSize": 83078,
+      "jsSize": 215959,
+      "jsGzipSize": 77213,
+      "cssSize": 25393,
+      "cssGzipSize": 5241,
+      "htmlSize": 1342,
+      "htmlGzipSize": 624,
+      "fileCount": 14,
+      "jsFileCount": 12,
+      "bundleFiles": [
+        {
+          "url": "/en/team",
+          "size": 1342,
+          "gzipSize": 624,
+          "type": "html"
+        },
+        {
+          "url": "/assets/index-BtJuv0AZ.css",
+          "size": 25393,
+          "gzipSize": 5241,
+          "type": "css"
+        },
+        {
+          "url": "/assets/index-ClgQngHQ.js",
+          "size": 209612,
+          "gzipSize": 73808,
+          "type": "js"
+        },
+        {
+          "url": "/assets/shared-D8i-eXsw.js",
+          "size": 254,
+          "gzipSize": 168,
+          "type": "js"
+        },
+        {
+          "url": "/assets/header-BR3ScgDo.js",
+          "size": 504,
+          "gzipSize": 202,
+          "type": "js"
+        },
+        {
+          "url": "/assets/footer-C1l21wli.js",
+          "size": 633,
+          "gzipSize": 326,
+          "type": "js"
+        },
+        {
+          "url": "/assets/notFound-Bev1Kv7w.js",
+          "size": 182,
+          "gzipSize": 138,
+          "type": "js"
+        },
+        {
+          "url": "/assets/themeToggle-Bt-1PQQz.js",
+          "size": 363,
+          "gzipSize": 191,
+          "type": "js"
+        },
+        {
+          "url": "/assets/team-C23rQQAG.js",
+          "size": 1729,
+          "gzipSize": 713,
+          "type": "js"
+        },
+        {
+          "url": "/assets/_root-xv0TjuEa.js",
+          "size": 187,
+          "gzipSize": 177,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Team-CfM1CAaV.js",
+          "size": 879,
+          "gzipSize": 462,
+          "type": "js"
+        },
+        {
+          "url": "/assets/TeamHeader-Cl3XalA1.js",
+          "size": 429,
+          "gzipSize": 299,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-uYlX8j_X.js",
+          "size": 303,
+          "gzipSize": 237,
+          "type": "js"
+        },
+        {
+          "url": "/assets/TeamGrid-B4b0JNjb.js",
+          "size": 884,
+          "gzipSize": 492,
+          "type": "js"
+        }
+      ],
+      "localeLeakage": {
+        "en": {
+          "count": 13,
+          "found": [
+            "an open-source test application for measuring the real-world impact of internationalization libraries on bundle size, loading time, and app reactivity.",
+            "i18n benchmark — open-source project. built with vue, vite & a client-side router.",
+            "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
+            "meet the people behind i18n benchmark. a diverse team united by a shared passion for great developer tools.",
+            "founder & lead engineer",
+            "former google engineer with 10 years of experience building internationalization systems at scale.",
+            "performance engineer",
+            "specializes in javascript performance optimization and benchmarking methodology. previously at vercel.",
+            "passionate about developer experience and education. speaker at react conf, jsconf, and i18nnext.",
+            "full-stack developer",
+            "maintains the benchmarking infrastructure and ci/cd pipeline. open source contributor to lingui.",
+            "ensures statistical rigor in all benchmark results. phd in applied statistics from mit.",
+            "manages community contributions, partnerships, and events. background in open source governance."
+          ]
+        },
+        "fr": {
+          "count": 0,
+          "found": []
+        }
+      },
+      "localeLeakagePercent": 0,
+      "pageLeakage": {
+        "home": {
+          "count": 0,
+          "found": []
+        },
+        "about": {
+          "count": 0,
+          "found": []
+        },
+        "blog": {
+          "count": 0,
+          "found": []
+        },
+        "careers": {
+          "count": 0,
+          "found": []
+        },
+        "contact": {
+          "count": 0,
+          "found": []
+        },
+        "faq": {
+          "count": 0,
+          "found": []
+        },
+        "pricing": {
+          "count": 0,
+          "found": []
+        },
+        "products": {
+          "count": 0,
+          "found": []
+        },
+        "settings": {
+          "count": 0,
+          "found": []
+        },
+        "team": {
+          "count": 10,
+          "found": [
+            "meet the people behind i18n benchmark. a diverse team united by a shared passion for great developer tools.",
+            "founder & lead engineer",
+            "former google engineer with 10 years of experience building internationalization systems at scale.",
+            "performance engineer",
+            "specializes in javascript performance optimization and benchmarking methodology. previously at vercel.",
+            "passionate about developer experience and education. speaker at react conf, jsconf, and i18nnext.",
+            "full-stack developer",
+            "maintains the benchmarking infrastructure and ci/cd pipeline. open source contributor to lingui.",
+            "ensures statistical rigor in all benchmark results. phd in applied statistics from mit.",
+            "manages community contributions, partnerships, and events. background in open source governance."
+          ]
+        }
+      },
+      "pageLeakagePercent": 0
+    }
+  ]
+}

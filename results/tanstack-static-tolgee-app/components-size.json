@@ -1,6 +1,32 @@
 {
-  "timestamp": "2026-09-28T00:52:13.232Z",
+  "timestamp": "2026-12-05T04:36:51.571Z",
   "packageName": "tanstack-static-tolgee-app",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tanstack/react-router": "1.170.33",
+    "@tanstack/react-router-ssr-query": "1.167.2",
+    "@tanstack/react-start": "1.168.50",
+    "@tanstack/router-plugin": "1.168.36",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/react": "16.3.3",
+    "@tolgee/react": "7.2.0",
+    "@tolgee/web": "7.2.0",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "bun": "1.4.2",
+    "jsdom": "30.0.1",
+    "lucide-react": "1.43.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2"
+  },
   "summary": {
     "totalComponents": 59,
     "totalUnminifiedBytes": 17670677,
@@ -289,14 +315,6 @@
       "minifiedGzipBytes": 80475
     },
     {
-      "name": "ProductsHeader.tsx",
-      "category": "pages",
-      "unminifiedBytes": 299324,
-      "unminifiedGzipBytes": 84626,
-      "minifiedBytes": 268362,
-      "minifiedGzipBytes": 80472
-    },
-    {
       "name": "WhyItMatters.tsx",
       "category": "pages",
       "unminifiedBytes": 298866,
@@ -306,7 +324,7 @@
     },
     {
       "name": "ProductsHeader.tsx",
-      "category": "products",
+      "category": "pages",
       "unminifiedBytes": 299324,
       "unminifiedGzipBytes": 84626,
       "minifiedBytes": 268362,
@@ -319,6 +337,14 @@
       "unminifiedGzipBytes": 84337,
       "minifiedBytes": 268362,
       "minifiedGzipBytes": 80237
+    },
+    {
+      "name": "ProductsHeader.tsx",
+      "category": "products",
+      "unminifiedBytes": 299324,
+      "unminifiedGzipBytes": 84626,
+      "minifiedBytes": 268362,
+      "minifiedGzipBytes": 80472
     },
     {
       "name": "BlogHeader.tsx",
@@ -409,14 +435,6 @@
       "minifiedGzipBytes": 80375
     },
     {
-      "name": "CareersBenefits.tsx",
-      "category": "pages",
-      "unminifiedBytes": 298241,
-      "unminifiedGzipBytes": 84330,
-      "minifiedBytes": 267730,
-      "minifiedGzipBytes": 80226
-    },
-    {
       "name": "AboutGrid.tsx",
       "category": "pages",
       "unminifiedBytes": 298216,
@@ -426,7 +444,7 @@
     },
     {
       "name": "CareersBenefits.tsx",
-      "category": "careers",
+      "category": "pages",
       "unminifiedBytes": 298241,
       "unminifiedGzipBytes": 84330,
       "minifiedBytes": 267730,
@@ -439,6 +457,14 @@
       "unminifiedGzipBytes": 84276,
       "minifiedBytes": 267730,
       "minifiedGzipBytes": 80178
+    },
+    {
+      "name": "CareersBenefits.tsx",
+      "category": "careers",
+      "unminifiedBytes": 298241,
+      "unminifiedGzipBytes": 84330,
+      "minifiedBytes": 267730,
+      "minifiedGzipBytes": 80226
     },
     {
       "name": "AboutHeader.tsx",

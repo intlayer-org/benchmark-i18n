@@ -1,6 +1,24 @@
 {
-  "timestamp": "2026-09-26T22:29:11.949Z",
+  "timestamp": "2026-12-05T04:41:03.408Z",
   "packageName": "vite-vue-fluent-vue-static",
+  "packages": {
+    "@fluent/bundle": "0.19.1",
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "26.4.1",
+    "@vitejs/plugin-vue": "6.0.8",
+    "@vue/tsconfig": "0.9.1",
+    "fluent-vue": "3.8.2",
+    "lucide-vue-next": "1.0.0",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "unplugin-fluent-vue": "1.4.1",
+    "vite": "8.2.2",
+    "vue": "3.5.42",
+    "vue-router": "5.3.1"
+  },
   "summary": {
     "totalComponents": 1,
     "totalUnminifiedBytes": 144251,

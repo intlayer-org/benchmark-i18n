@@ -1,7 +1,35 @@
 {
   "app": "vite-react-intlayer-static",
   "locale": "en",
-  "timestamp": "2026-11-20T18:37:50.664Z",
+  "timestamp": "2026-12-05T04:38:04.925Z",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tanstack/react-router": "1.170.33",
+    "@tanstack/react-router-ssr-query": "1.167.3",
+    "@tanstack/react-start": "1.168.50",
+    "@tanstack/router-plugin": "1.168.36",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "bun": "1.4.2",
+    "intlayer": "9.8.3",
+    "jsdom": "30.0.1",
+    "lucide-react": "1.43.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-intlayer": "9.8.3",
+    "react-router-dom": "7.14.2",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vite-intlayer": "9.8.3"
+  },
   "fingerprintCounts": {
     "locale": {
       "en": 100,
@@ -61,9 +89,9 @@
           "type": "js"
         },
         {
-          "url": "/assets/Hero-C4yhtTtQ.js",
-          "size": 3627,
-          "gzipSize": 2081,
+          "url": "/assets/UnderstandingImpact-BcrB1D-D.js",
+          "size": 24276,
+          "gzipSize": 11018,
           "type": "js"
         },
         {
@@ -73,9 +101,9 @@
           "type": "js"
         },
         {
-          "url": "/assets/UnderstandingImpact-BcrB1D-D.js",
-          "size": 24276,
-          "gzipSize": 11018,
+          "url": "/assets/Hero-C4yhtTtQ.js",
+          "size": 3627,
+          "gzipSize": 2081,
           "type": "js"
         }
       ],
@@ -711,15 +739,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/ContactHeader-CNtGxdk7.js",
-          "size": 1965,
-          "gzipSize": 1289,
-          "type": "js"
-        },
-        {
           "url": "/assets/MockBanner-CxVkfkjE.js",
           "size": 246,
           "gzipSize": 203,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ContactHeader-CNtGxdk7.js",
+          "size": 1965,
+          "gzipSize": 1289,
           "type": "js"
         },
         {
@@ -1124,15 +1152,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-CxVkfkjE.js",
-          "size": 246,
-          "gzipSize": 203,
-          "type": "js"
-        },
-        {
           "url": "/assets/ProductsHeader-Bif2dne1.js",
           "size": 1494,
           "gzipSize": 973,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-CxVkfkjE.js",
+          "size": 246,
+          "gzipSize": 203,
           "type": "js"
         },
         {
@@ -1284,15 +1312,9 @@
           "type": "js"
         },
         {
-          "url": "/assets/ProfileSection-8wGSL2GX.js",
-          "size": 1682,
-          "gzipSize": 839,
-          "type": "js"
-        },
-        {
-          "url": "/assets/PreferencesSection-BM54QjOE.js",
-          "size": 5839,
-          "gzipSize": 2540,
+          "url": "/assets/ApiAccessSection-D8Yqagjo.js",
+          "size": 2397,
+          "gzipSize": 1292,
           "type": "js"
         },
         {
@@ -1302,9 +1324,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/ApiAccessSection-D8Yqagjo.js",
-          "size": 2397,
-          "gzipSize": 1292,
+          "url": "/assets/ProfileSection-8wGSL2GX.js",
+          "size": 1682,
+          "gzipSize": 839,
+          "type": "js"
+        },
+        {
+          "url": "/assets/PreferencesSection-BM54QjOE.js",
+          "size": 5839,
+          "gzipSize": 2540,
           "type": "js"
         }
       ],

@@ -1,20 +1,41 @@
 {
-  "timestamp": "2026-09-09T18:50:03.282Z",
+  "timestamp": "2026-12-05T04:28:38.967Z",
   "packageName": "nextjs-static-next-translate-app",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/postcss": "4.2.4",
+    "@tailwindcss/typography": "0.5.20",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "bun": "1.4.2",
+    "eslint": "10.10.0",
+    "eslint-config-next": "16.3.4",
+    "lucide-react": "1.43.0",
+    "next": "16.3.4",
+    "next-translate": "3.2.0",
+    "next-translate-plugin": "3.1.2",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2"
+  },
   "summary": {
     "totalComponents": 1,
-    "totalUnminifiedBytes": 15015,
-    "totalMinifiedBytes": 10452,
-    "totalGzipBytes": 3557
+    "totalUnminifiedBytes": 13762,
+    "totalMinifiedBytes": 9380,
+    "totalGzipBytes": 3309
   },
   "components": [
     {
       "name": "EmptyComponent.tsx",
       "category": "Synthetic",
-      "unminifiedBytes": 15015,
-      "unminifiedGzipBytes": 4212,
-      "minifiedBytes": 10452,
-      "minifiedGzipBytes": 3557
+      "unminifiedBytes": 13762,
+      "unminifiedGzipBytes": 3980,
+      "minifiedBytes": 9380,
+      "minifiedGzipBytes": 3309
     }
   ]
 }

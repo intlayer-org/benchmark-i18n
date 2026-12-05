@@ -1,6 +1,32 @@
 {
-  "timestamp": "2026-09-28T00:47:55.557Z",
+  "timestamp": "2026-12-05T04:34:37.008Z",
   "packageName": "tanstack-scoped-dynamic-wuchale-app",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tanstack/react-router": "1.170.33",
+    "@tanstack/react-router-ssr-query": "1.167.2",
+    "@tanstack/react-start": "1.168.50",
+    "@tanstack/router-plugin": "1.168.36",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "@wuchale/jsx": "0.13.0",
+    "bun": "1.4.2",
+    "jsdom": "30.0.1",
+    "lucide-react": "1.43.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "wuchale": "0.26.6"
+  },
   "summary": {
     "totalComponents": 59,
     "totalUnminifiedBytes": 8906513,
@@ -425,6 +451,14 @@
       "minifiedGzipBytes": 35497
     },
     {
+      "name": "CareersHeader.tsx",
+      "category": "pages",
+      "unminifiedBytes": 150190,
+      "unminifiedGzipBytes": 35848,
+      "minifiedBytes": 147998,
+      "minifiedGzipBytes": 35496
+    },
+    {
       "name": "BlogHeader.tsx",
       "category": "pages",
       "unminifiedBytes": 150184,
@@ -442,7 +476,7 @@
     },
     {
       "name": "CareersHeader.tsx",
-      "category": "pages",
+      "category": "careers",
       "unminifiedBytes": 150190,
       "unminifiedGzipBytes": 35848,
       "minifiedBytes": 147998,
@@ -463,14 +497,6 @@
       "unminifiedGzipBytes": 35847,
       "minifiedBytes": 147998,
       "minifiedGzipBytes": 35495
-    },
-    {
-      "name": "CareersHeader.tsx",
-      "category": "careers",
-      "unminifiedBytes": 150190,
-      "unminifiedGzipBytes": 35848,
-      "minifiedBytes": 147998,
-      "minifiedGzipBytes": 35496
     },
     {
       "name": "MockBanner.tsx",

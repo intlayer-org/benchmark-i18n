@@ -1,20 +1,46 @@
 {
-  "timestamp": "2026-11-20T18:38:43.916Z",
+  "timestamp": "2026-12-05T04:31:50.573Z",
   "packageName": "nextjs-static-intlayer-compat-next-intl-app",
+  "packages": {
+    "@intlayer/next-intl": "9.8.3",
+    "@intlayer/swc": "9.8.3",
+    "@intlayer/sync-json-plugin": "9.8.3",
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/postcss": "4.2.4",
+    "@tailwindcss/typography": "0.5.20",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "bun": "1.4.2",
+    "eslint": "10.10.0",
+    "eslint-config-next": "16.3.4",
+    "intlayer": "9.8.3",
+    "lucide-react": "1.43.0",
+    "next": "16.3.4",
+    "next-intl": "4.14.2",
+    "next-intlayer": "9.8.3",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vite-intlayer": "9.8.3"
+  },
   "summary": {
     "totalComponents": 1,
     "totalUnminifiedBytes": 42890,
     "totalMinifiedBytes": 25247,
-    "totalGzipBytes": 8545
+    "totalGzipBytes": 8546
   },
   "components": [
     {
       "name": "EmptyComponent.tsx",
       "category": "Synthetic",
       "unminifiedBytes": 42890,
-      "unminifiedGzipBytes": 11723,
+      "unminifiedGzipBytes": 11715,
       "minifiedBytes": 25247,
-      "minifiedGzipBytes": 8545
+      "minifiedGzipBytes": 8546
     }
   ]
 }

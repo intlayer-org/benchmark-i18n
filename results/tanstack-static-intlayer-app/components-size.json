@@ -1,6 +1,33 @@
 {
-  "timestamp": "2026-11-20T18:41:23.911Z",
+  "timestamp": "2026-12-05T04:36:42.696Z",
   "packageName": "tanstack-static-intlayer-app",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tanstack/react-router": "1.170.33",
+    "@tanstack/react-router-ssr-query": "1.167.3",
+    "@tanstack/react-start": "1.168.50",
+    "@tanstack/router-plugin": "1.168.36",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "bun": "1.4.2",
+    "intlayer": "9.8.3",
+    "jsdom": "30.0.1",
+    "lucide-react": "1.43.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-intlayer": "9.8.3",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vite-intlayer": "9.8.3"
+  },
   "summary": {
     "totalComponents": 59,
     "totalUnminifiedBytes": 1906254,
@@ -465,7 +492,7 @@
       "minifiedGzipBytes": 5378
     },
     {
-      "name": "LocaleSwitcher.tsx",
+      "name": "Header.tsx",
       "category": "Shared",
       "unminifiedBytes": 0,
       "unminifiedGzipBytes": 20,
@@ -473,7 +500,7 @@
       "minifiedGzipBytes": 20
     },
     {
-      "name": "Header.tsx",
+      "name": "LocaleSwitcher.tsx",
       "category": "Shared",
       "unminifiedBytes": 0,
       "unminifiedGzipBytes": 20,

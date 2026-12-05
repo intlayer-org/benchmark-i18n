@@ -4,6 +4,21 @@
       "package": "@intlayer/lingui",
       "versions": [
         {
+          "version": "9.8.3",
+          "path": "@intlayer/lingui/9.8.3.json",
+          "updatedAt": "2026-12-05T04:37:37.673Z",
+          "frameworks": {
+            "nextjs": [
+              "static",
+              "dynamic"
+            ],
+            "tanstack": [
+              "static",
+              "dynamic"
+            ]
+          }
+        },
+        {
           "version": "9.7.0",
           "path": "@intlayer/lingui/9.7.0.json",
           "updatedAt": "2026-10-07T06:52:38.950Z",
@@ -66,18 +81,29 @@
         "nextjs": {
           "latest": "@intlayer/lingui/timeline/nextjs.latest.json",
           "all": "@intlayer/lingui/timeline/nextjs.json",
-          "versions": 4
+          "versions": 5
         },
         "tanstack": {
           "latest": "@intlayer/lingui/timeline/tanstack.latest.json",
           "all": "@intlayer/lingui/timeline/tanstack.json",
-          "versions": 4
+          "versions": 5
         }
       }
     },
     "@intlayer/next-i18next": {
       "package": "@intlayer/next-i18next",
       "versions": [
+        {
+          "version": "9.8.3",
+          "path": "@intlayer/next-i18next/9.8.3.json",
+          "updatedAt": "2026-12-05T04:29:17.303Z",
+          "frameworks": {
+            "nextjs": [
+              "static",
+              "dynamic"
+            ]
+          }
+        },
         {
           "version": "9.7.0",
           "path": "@intlayer/next-i18next/9.7.0.json",
@@ -126,13 +152,24 @@
         "nextjs": {
           "latest": "@intlayer/next-i18next/timeline/nextjs.latest.json",
           "all": "@intlayer/next-i18next/timeline/nextjs.json",
-          "versions": 4
+          "versions": 5
         }
       }
     },
     "@intlayer/next-intl": {
       "package": "@intlayer/next-intl",
       "versions": [
+        {
+          "version": "9.8.3",
+          "path": "@intlayer/next-intl/9.8.3.json",
+          "updatedAt": "2026-12-05T04:31:50.573Z",
+          "frameworks": {
+            "nextjs": [
+              "static",
+              "dynamic"
+            ]
+          }
+        },
         {
           "version": "9.7.0",
           "path": "@intlayer/next-intl/9.7.0.json",
@@ -181,13 +218,24 @@
         "nextjs": {
           "latest": "@intlayer/next-intl/timeline/nextjs.latest.json",
           "all": "@intlayer/next-intl/timeline/nextjs.json",
-          "versions": 4
+          "versions": 5
         }
       }
     },
     "@intlayer/react-i18next": {
       "package": "@intlayer/react-i18next",
       "versions": [
+        {
+          "version": "9.8.3",
+          "path": "@intlayer/react-i18next/9.8.3.json",
+          "updatedAt": "2026-12-05T04:38:06.975Z",
+          "frameworks": {
+            "tanstack": [
+              "static",
+              "dynamic"
+            ]
+          }
+        },
         {
           "version": "9.7.0",
           "path": "@intlayer/react-i18next/9.7.0.json",
@@ -236,13 +284,23 @@
         "tanstack": {
           "latest": "@intlayer/react-i18next/timeline/tanstack.latest.json",
           "all": "@intlayer/react-i18next/timeline/tanstack.json",
-          "versions": 4
+          "versions": 5
         }
       }
     },
     "@intlayer/svelte-i18n": {
       "package": "@intlayer/svelte-i18n",
       "versions": [
+        {
+          "version": "9.8.3",
+          "path": "@intlayer/svelte-i18n/9.8.3.json",
+          "updatedAt": "2026-12-05T04:41:21.585Z",
+          "frameworks": {
+            "vite-svelte": [
+              "static"
+            ]
+          }
+        },
         {
           "version": "9.7.0",
           "path": "@intlayer/svelte-i18n/9.7.0.json",
@@ -268,13 +326,24 @@
         "vite-svelte": {
           "latest": "@intlayer/svelte-i18n/timeline/vite-svelte.latest.json",
           "all": "@intlayer/svelte-i18n/timeline/vite-svelte.json",
-          "versions": 2
+          "versions": 3
         }
       }
     },
     "@intlayer/use-intl": {
       "package": "@intlayer/use-intl",
       "versions": [
+        {
+          "version": "9.8.3",
+          "path": "@intlayer/use-intl/9.8.3.json",
+          "updatedAt": "2026-12-05T04:41:03.325Z",
+          "frameworks": {
+            "tanstack": [
+              "static",
+              "dynamic"
+            ]
+          }
+        },
         {
           "version": "9.7.0",
           "path": "@intlayer/use-intl/9.7.0.json",
@@ -323,13 +392,23 @@
         "tanstack": {
           "latest": "@intlayer/use-intl/timeline/tanstack.latest.json",
           "all": "@intlayer/use-intl/timeline/tanstack.json",
-          "versions": 4
+          "versions": 5
         }
       }
     },
     "@intlayer/vue-i18n": {
       "package": "@intlayer/vue-i18n",
       "versions": [
+        {
+          "version": "9.8.3",
+          "path": "@intlayer/vue-i18n/9.8.3.json",
+          "updatedAt": "2026-12-05T04:40:30.884Z",
+          "frameworks": {
+            "vite-vue": [
+              "static"
+            ]
+          }
+        },
         {
           "version": "9.5.11",
           "path": "@intlayer/vue-i18n/9.5.11.json",
@@ -365,7 +444,7 @@
         "vite-vue": {
           "latest": "@intlayer/vue-i18n/timeline/vite-vue.latest.json",
           "all": "@intlayer/vue-i18n/timeline/vite-vue.json",
-          "versions": 3
+          "versions": 4
         }
       }
     },
@@ -375,10 +454,12 @@
         {
           "version": "3.8.2",
           "path": "fluent-vue/3.8.2.json",
-          "updatedAt": "2026-09-26T22:29:11.949Z",
+          "updatedAt": "2026-12-05T04:41:03.408Z",
           "frameworks": {
             "vite-vue": [
-              "static"
+              "static",
+              "scoped-static",
+              "scoped-dynamic"
             ]
           }
         }
@@ -397,7 +478,7 @@
         {
           "version": "11.1.24",
           "path": "gt-next/11.1.24.json",
-          "updatedAt": "2026-09-28T00:52:37.684Z",
+          "updatedAt": "2026-12-05T04:34:30.667Z",
           "frameworks": {
             "nextjs": [
               "static",
@@ -422,7 +503,7 @@
         {
           "version": "11.4.5",
           "path": "gt-react/11.4.5.json",
-          "updatedAt": "2026-09-28T00:50:46.128Z",
+          "updatedAt": "2026-12-05T04:42:22.428Z",
           "frameworks": {
             "tanstack": [
               "static"
@@ -432,7 +513,7 @@
         {
           "version": "11.1.24",
           "path": "gt-react/11.1.24.json",
-          "updatedAt": "2026-09-28T00:50:17.071Z",
+          "updatedAt": "2026-12-05T04:34:33.776Z",
           "frameworks": {
             "tanstack": [
               "dynamic",
@@ -456,7 +537,7 @@
         {
           "version": "26.4.2",
           "path": "i18next/26.4.2.json",
-          "updatedAt": "2026-09-28T00:54:24.524Z",
+          "updatedAt": "2026-12-05T04:39:38.800Z",
           "frameworks": {
             "vite-solid": [
               "static",
@@ -478,6 +559,34 @@
     "intlayer": {
       "package": "intlayer",
       "versions": [
+        {
+          "version": "9.8.3",
+          "path": "intlayer/9.8.3.json",
+          "updatedAt": "2026-12-05T04:42:48.750Z",
+          "frameworks": {
+            "tanstack": [
+              "static",
+              "dynamic",
+              "scoped-dynamic"
+            ],
+            "vite-react": [
+              "static",
+              "dynamic"
+            ],
+            "vite-solid": [
+              "static",
+              "dynamic"
+            ],
+            "vite-svelte": [
+              "static",
+              "dynamic"
+            ],
+            "vite-vue": [
+              "static",
+              "dynamic"
+            ]
+          }
+        },
         {
           "version": "9.7.0",
           "path": "intlayer/9.7.0.json",
@@ -584,27 +693,27 @@
         "tanstack": {
           "latest": "intlayer/timeline/tanstack.latest.json",
           "all": "intlayer/timeline/tanstack.json",
-          "versions": 4
+          "versions": 5
         },
         "vite-react": {
           "latest": "intlayer/timeline/vite-react.latest.json",
           "all": "intlayer/timeline/vite-react.json",
-          "versions": 4
+          "versions": 5
         },
         "vite-solid": {
           "latest": "intlayer/timeline/vite-solid.latest.json",
           "all": "intlayer/timeline/vite-solid.json",
-          "versions": 3
+          "versions": 4
         },
         "vite-svelte": {
           "latest": "intlayer/timeline/vite-svelte.latest.json",
           "all": "intlayer/timeline/vite-svelte.json",
-          "versions": 4
+          "versions": 5
         },
         "vite-vue": {
           "latest": "intlayer/timeline/vite-vue.latest.json",
           "all": "intlayer/timeline/vite-vue.json",
-          "versions": 3
+          "versions": 4
         }
       }
     },
@@ -614,7 +723,7 @@
         {
           "version": "6.6.0",
           "path": "lingui/6.6.0.json",
-          "updatedAt": "2026-09-28T00:54:02.582Z",
+          "updatedAt": "2026-12-05T04:42:48.350Z",
           "frameworks": {
             "nextjs": [
               "static",
@@ -653,9 +762,95 @@
         }
       }
     },
+    "next-i18next": {
+      "package": "next-i18next",
+      "versions": [
+        {
+          "version": "16.3.0",
+          "path": "next-i18next/16.3.0.json",
+          "updatedAt": "2026-12-05T04:31:30.318Z",
+          "frameworks": {
+            "nextjs": [
+              "static",
+              "dynamic",
+              "scoped-static",
+              "scoped-dynamic"
+            ]
+          }
+        }
+      ],
+      "timelines": {
+        "nextjs": {
+          "latest": "next-i18next/timeline/nextjs.latest.json",
+          "all": "next-i18next/timeline/nextjs.json",
+          "versions": 1
+        }
+      }
+    },
+    "next-international": {
+      "package": "next-international",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "path": "next-international/1.3.1.json",
+          "updatedAt": "2026-12-05T04:31:43.637Z",
+          "frameworks": {
+            "nextjs": [
+              "static",
+              "dynamic",
+              "scoped-static",
+              "scoped-dynamic"
+            ]
+          }
+        }
+      ],
+      "timelines": {
+        "nextjs": {
+          "latest": "next-international/timeline/nextjs.latest.json",
+          "all": "next-international/timeline/nextjs.json",
+          "versions": 1
+        }
+      }
+    },
+    "next-intl": {
+      "package": "next-intl",
+      "versions": [
+        {
+          "version": "4.14.2",
+          "path": "next-intl/4.14.2.json",
+          "updatedAt": "2026-12-05T04:33:34.338Z",
+          "frameworks": {
+            "nextjs": [
+              "static",
+              "dynamic",
+              "scoped-static",
+              "scoped-dynamic"
+            ]
+          }
+        }
+      ],
+      "timelines": {
+        "nextjs": {
+          "latest": "next-intl/timeline/nextjs.latest.json",
+          "all": "next-intl/timeline/nextjs.json",
+          "versions": 1
+        }
+      }
+    },
     "next-intlayer": {
       "package": "next-intlayer",
       "versions": [
+        {
+          "version": "9.8.3",
+          "path": "next-intlayer/9.8.3.json",
+          "updatedAt": "2026-12-05T04:32:07.943Z",
+          "frameworks": {
+            "nextjs": [
+              "static",
+              "dynamic"
+            ]
+          }
+        },
         {
           "version": "9.7.0",
           "path": "next-intlayer/9.7.0.json",
@@ -704,7 +899,32 @@
         "nextjs": {
           "latest": "next-intlayer/timeline/nextjs.latest.json",
           "all": "next-intlayer/timeline/nextjs.json",
-          "versions": 4
+          "versions": 5
+        }
+      }
+    },
+    "next-translate": {
+      "package": "next-translate",
+      "versions": [
+        {
+          "version": "3.2.0",
+          "path": "next-translate/3.2.0.json",
+          "updatedAt": "2026-12-05T04:31:39.253Z",
+          "frameworks": {
+            "nextjs": [
+              "static",
+              "dynamic",
+              "scoped-static",
+              "scoped-dynamic"
+            ]
+          }
+        }
+      ],
+      "timelines": {
+        "nextjs": {
+          "latest": "next-translate/timeline/nextjs.latest.json",
+          "all": "next-translate/timeline/nextjs.json",
+          "versions": 1
         }
       }
     },
@@ -714,9 +934,12 @@
         {
           "version": "2.25.1",
           "path": "paraglide/2.25.1.json",
-          "updatedAt": "2026-09-28T00:49:55.067Z",
+          "updatedAt": "2026-12-05T04:42:32.825Z",
           "frameworks": {
             "tanstack": [
+              "static"
+            ],
+            "vite-react": [
               "static"
             ]
           }
@@ -727,6 +950,11 @@
           "latest": "paraglide/timeline/tanstack.latest.json",
           "all": "paraglide/timeline/tanstack.json",
           "versions": 1
+        },
+        "vite-react": {
+          "latest": "paraglide/timeline/vite-react.latest.json",
+          "all": "paraglide/timeline/vite-react.json",
+          "versions": 1
         }
       }
     },
@@ -736,12 +964,15 @@
         {
           "version": "2.25.1",
           "path": "paraglide-js/2.25.1.json",
-          "updatedAt": "2026-09-28T00:54:23.375Z",
+          "updatedAt": "2026-12-05T04:42:05.105Z",
           "frameworks": {
             "vite-solid": [
               "static"
             ],
             "vite-svelte": [
+              "static"
+            ],
+            "vite-vue": [
               "static"
             ]
           }
@@ -757,6 +988,33 @@
           "latest": "paraglide-js/timeline/vite-svelte.latest.json",
           "all": "paraglide-js/timeline/vite-svelte.json",
           "versions": 1
+        },
+        "vite-vue": {
+          "latest": "paraglide-js/timeline/vite-vue.latest.json",
+          "all": "paraglide-js/timeline/vite-vue.json",
+          "versions": 1
+        }
+      }
+    },
+    "paraglide-next": {
+      "package": "@inlang/paraglide-js",
+      "versions": [
+        {
+          "version": "2.25.1",
+          "path": "paraglide-next/2.25.1.json",
+          "updatedAt": "2026-12-05T04:33:57.149Z",
+          "frameworks": {
+            "nextjs": [
+              "static"
+            ]
+          }
+        }
+      ],
+      "timelines": {
+        "nextjs": {
+          "latest": "paraglide-next/timeline/nextjs.latest.json",
+          "all": "paraglide-next/timeline/nextjs.json",
+          "versions": 1
         }
       }
     },
@@ -766,7 +1024,7 @@
         {
           "version": "2.2.1",
           "path": "primitives-i18n/2.2.1.json",
-          "updatedAt": "2026-09-28T00:54:13.488Z",
+          "updatedAt": "2026-12-05T04:39:30.774Z",
           "frameworks": {
             "vite-solid": [
               "static"
@@ -788,13 +1046,17 @@
         {
           "version": "17.0.13",
           "path": "react-i18next/17.0.13.json",
-          "updatedAt": "2026-09-28T00:52:24.663Z",
+          "updatedAt": "2026-12-05T04:40:43.802Z",
           "frameworks": {
             "tanstack": [
               "static",
               "dynamic",
               "scoped-static",
               "scoped-dynamic"
+            ],
+            "vite-react": [
+              "static",
+              "dynamic"
             ]
           }
         }
@@ -803,6 +1065,11 @@
         "tanstack": {
           "latest": "react-i18next/timeline/tanstack.latest.json",
           "all": "react-i18next/timeline/tanstack.json",
+          "versions": 1
+        },
+        "vite-react": {
+          "latest": "react-i18next/timeline/vite-react.latest.json",
+          "all": "react-i18next/timeline/vite-react.json",
           "versions": 1
         }
       }
@@ -813,13 +1080,17 @@
         {
           "version": "10.1.26",
           "path": "react-intl/10.1.26.json",
-          "updatedAt": "2026-09-28T00:52:58.093Z",
+          "updatedAt": "2026-12-05T04:39:17.196Z",
           "frameworks": {
             "tanstack": [
               "static",
               "dynamic",
               "scoped-static",
               "scoped-dynamic"
+            ],
+            "vite-react": [
+              "static",
+              "dynamic"
             ]
           }
         }
@@ -828,6 +1099,11 @@
         "tanstack": {
           "latest": "react-intl/timeline/tanstack.latest.json",
           "all": "react-intl/timeline/tanstack.json",
+          "versions": 1
+        },
+        "vite-react": {
+          "latest": "react-intl/timeline/vite-react.latest.json",
+          "all": "react-intl/timeline/vite-react.json",
           "versions": 1
         }
       }
@@ -838,9 +1114,10 @@
         {
           "version": "4.0.1",
           "path": "svelte-i18n/4.0.1.json",
-          "updatedAt": "2026-09-26T19:24:53.206Z",
+          "updatedAt": "2026-12-05T04:36:09.637Z",
           "frameworks": {
             "vite-svelte": [
+              "static",
               "dynamic"
             ]
           }
@@ -860,14 +1137,15 @@
         {
           "version": "7.2.1",
           "path": "tolgee/7.2.1.json",
-          "updatedAt": "2026-09-28T00:54:57.678Z",
+          "updatedAt": "2026-12-05T04:42:17.874Z",
           "frameworks": {
             "vite-solid": [
               "static",
               "dynamic"
             ],
             "vite-svelte": [
-              "static"
+              "static",
+              "dynamic"
             ],
             "vite-vue": [
               "static",
@@ -878,10 +1156,12 @@
         {
           "version": "7.2.0",
           "path": "tolgee/7.2.0.json",
-          "updatedAt": "2026-09-28T00:52:13.956Z",
+          "updatedAt": "2026-12-05T04:38:04.941Z",
           "frameworks": {
             "nextjs": [
               "static",
+              "dynamic",
+              "scoped-static",
               "scoped-dynamic"
             ],
             "tanstack": [
@@ -889,6 +1169,10 @@
               "dynamic",
               "scoped-static",
               "scoped-dynamic"
+            ],
+            "vite-react": [
+              "static",
+              "dynamic"
             ]
           }
         }
@@ -902,6 +1186,11 @@
         "tanstack": {
           "latest": "tolgee/timeline/tanstack.latest.json",
           "all": "tolgee/timeline/tanstack.json",
+          "versions": 1
+        },
+        "vite-react": {
+          "latest": "tolgee/timeline/vite-react.latest.json",
+          "all": "tolgee/timeline/vite-react.json",
           "versions": 1
         },
         "vite-solid": {
@@ -927,13 +1216,17 @@
         {
           "version": "4.14.2",
           "path": "use-intl/4.14.2.json",
-          "updatedAt": "2026-09-28T00:52:02.992Z",
+          "updatedAt": "2026-12-05T04:39:04.675Z",
           "frameworks": {
             "tanstack": [
               "static",
               "dynamic",
               "scoped-static",
               "scoped-dynamic"
+            ],
+            "vite-react": [
+              "static",
+              "dynamic"
             ]
           }
         }
@@ -942,6 +1235,11 @@
         "tanstack": {
           "latest": "use-intl/timeline/tanstack.latest.json",
           "all": "use-intl/timeline/tanstack.json",
+          "versions": 1
+        },
+        "vite-react": {
+          "latest": "use-intl/timeline/vite-react.latest.json",
+          "all": "use-intl/timeline/vite-react.json",
           "versions": 1
         }
       }
@@ -952,11 +1250,13 @@
         {
           "version": "11.4.0",
           "path": "vue-i18n/11.4.0.json",
-          "updatedAt": "2026-09-26T22:30:39.952Z",
+          "updatedAt": "2026-12-05T04:42:54.803Z",
           "frameworks": {
             "vite-vue": [
               "static",
-              "dynamic"
+              "dynamic",
+              "scoped-static",
+              "scoped-dynamic"
             ]
           }
         }
@@ -973,9 +1273,19 @@
       "package": "wuchale",
       "versions": [
         {
+          "version": "0.26.7",
+          "path": "wuchale/0.26.7.json",
+          "updatedAt": "2026-12-05T04:38:52.031Z",
+          "frameworks": {
+            "vite-svelte": [
+              "static"
+            ]
+          }
+        },
+        {
           "version": "0.26.6",
           "path": "wuchale/0.26.6.json",
-          "updatedAt": "2026-09-28T00:54:16.343Z",
+          "updatedAt": "2026-12-05T04:41:44.846Z",
           "frameworks": {
             "tanstack": [
               "static",
@@ -990,6 +1300,11 @@
         "tanstack": {
           "latest": "wuchale/timeline/tanstack.latest.json",
           "all": "wuchale/timeline/tanstack.json",
+          "versions": 1
+        },
+        "vite-svelte": {
+          "latest": "wuchale/timeline/vite-svelte.latest.json",
+          "all": "wuchale/timeline/vite-svelte.json",
           "versions": 1
         }
       }

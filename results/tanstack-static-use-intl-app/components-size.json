@@ -1,6 +1,31 @@
 {
-  "timestamp": "2026-09-28T00:52:02.176Z",
+  "timestamp": "2026-12-05T04:36:42.823Z",
   "packageName": "tanstack-static-use-intl-app",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tanstack/react-router": "1.170.33",
+    "@tanstack/react-router-ssr-query": "1.167.2",
+    "@tanstack/react-start": "1.168.50",
+    "@tanstack/router-plugin": "1.168.36",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "bun": "1.4.2",
+    "jsdom": "30.0.1",
+    "lucide-react": "1.43.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "use-intl": "4.14.2",
+    "vite": "8.2.2"
+  },
   "summary": {
     "totalComponents": 59,
     "totalUnminifiedBytes": 16690440,
@@ -417,12 +442,12 @@
       "minifiedGzipBytes": 76666
     },
     {
-      "name": "TeamHeader.tsx",
+      "name": "CareersHeader.tsx",
       "category": "pages",
-      "unminifiedBytes": 283109,
-      "unminifiedGzipBytes": 78668,
+      "unminifiedBytes": 283115,
+      "unminifiedGzipBytes": 78664,
       "minifiedBytes": 268601,
-      "minifiedGzipBytes": 76669
+      "minifiedGzipBytes": 76663
     },
     {
       "name": "SettingsFooter.tsx",
@@ -433,20 +458,20 @@
       "minifiedGzipBytes": 76676
     },
     {
-      "name": "CareersHeader.tsx",
-      "category": "pages",
-      "unminifiedBytes": 283115,
-      "unminifiedGzipBytes": 78664,
-      "minifiedBytes": 268601,
-      "minifiedGzipBytes": 76663
-    },
-    {
       "name": "TeamHeader.tsx",
-      "category": "team",
+      "category": "pages",
       "unminifiedBytes": 283109,
       "unminifiedGzipBytes": 78668,
       "minifiedBytes": 268601,
       "minifiedGzipBytes": 76669
+    },
+    {
+      "name": "CareersHeader.tsx",
+      "category": "careers",
+      "unminifiedBytes": 283115,
+      "unminifiedGzipBytes": 78664,
+      "minifiedBytes": 268601,
+      "minifiedGzipBytes": 76663
     },
     {
       "name": "SettingsFooter.tsx",
@@ -457,12 +482,12 @@
       "minifiedGzipBytes": 76676
     },
     {
-      "name": "CareersHeader.tsx",
-      "category": "careers",
-      "unminifiedBytes": 283115,
-      "unminifiedGzipBytes": 78664,
+      "name": "TeamHeader.tsx",
+      "category": "team",
+      "unminifiedBytes": 283109,
+      "unminifiedGzipBytes": 78668,
       "minifiedBytes": 268601,
-      "minifiedGzipBytes": 76663
+      "minifiedGzipBytes": 76669
     },
     {
       "name": "MockBanner.tsx",

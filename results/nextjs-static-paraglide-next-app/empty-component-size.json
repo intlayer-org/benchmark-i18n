@@ -1,20 +1,40 @@
 {
-  "timestamp": "2026-09-09T19:08:51.960Z",
+  "timestamp": "2026-12-05T04:33:57.149Z",
   "packageName": "nextjs-static-paraglide-next-app",
+  "packages": {
+    "@inlang/paraglide-js": "2.25.1",
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/postcss": "4.2.4",
+    "@tailwindcss/typography": "0.5.20",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "bun": "1.4.2",
+    "eslint": "10.10.0",
+    "eslint-config-next": "16.3.4",
+    "lucide-react": "1.43.0",
+    "next": "16.3.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2"
+  },
   "summary": {
     "totalComponents": 1,
-    "totalUnminifiedBytes": 9829,
-    "totalMinifiedBytes": 6108,
-    "totalGzipBytes": 2316
+    "totalUnminifiedBytes": 10127,
+    "totalMinifiedBytes": 5905,
+    "totalGzipBytes": 2283
   },
   "components": [
     {
       "name": "EmptyComponent.tsx",
       "category": "Synthetic",
-      "unminifiedBytes": 9829,
-      "unminifiedGzipBytes": 2978,
-      "minifiedBytes": 6108,
-      "minifiedGzipBytes": 2316
+      "unminifiedBytes": 10127,
+      "unminifiedGzipBytes": 2945,
+      "minifiedBytes": 5905,
+      "minifiedGzipBytes": 2283
     }
   ]
 }

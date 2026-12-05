@@ -1,20 +1,41 @@
 {
-  "timestamp": "2026-11-20T18:41:22.963Z",
+  "timestamp": "2026-12-05T04:40:30.884Z",
   "packageName": "vite-vue-intlayer-compat-vue-i18n-static",
+  "packages": {
+    "@intlayer/sync-json-plugin": "9.8.3",
+    "@intlayer/vue-i18n": "9.8.3",
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "26.4.1",
+    "@vitejs/plugin-vue": "6.0.8",
+    "@vue/tsconfig": "0.9.1",
+    "intlayer": "9.8.3",
+    "lucide-vue-next": "1.0.0",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vite-intlayer": "9.8.3",
+    "vue": "3.5.42",
+    "vue-i18n": "11.4.0",
+    "vue-intlayer": "9.8.3",
+    "vue-router": "5.3.1"
+  },
   "summary": {
     "totalComponents": 1,
     "totalUnminifiedBytes": 61075,
     "totalMinifiedBytes": 39296,
-    "totalGzipBytes": 12782
+    "totalGzipBytes": 12781
   },
   "components": [
     {
       "name": "EmptyComponent.vue",
       "category": "Synthetic",
       "unminifiedBytes": 61075,
-      "unminifiedGzipBytes": 16669,
+      "unminifiedGzipBytes": 16674,
       "minifiedBytes": 39296,
-      "minifiedGzipBytes": 12782
+      "minifiedGzipBytes": 12781
     }
   ]
 }

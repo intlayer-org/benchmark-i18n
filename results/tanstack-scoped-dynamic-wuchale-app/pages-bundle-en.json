@@ -1,16 +1,42 @@
 {
   "app": "tanstack-scoped-dynamic-wuchale-app",
   "locale": "en",
-  "timestamp": "2026-09-28T00:47:08.068Z",
+  "timestamp": "2026-12-05T04:34:00.237Z",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tanstack/react-router": "1.170.33",
+    "@tanstack/react-router-ssr-query": "1.167.2",
+    "@tanstack/react-start": "1.168.50",
+    "@tanstack/router-plugin": "1.168.36",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "@wuchale/jsx": "0.13.0",
+    "bun": "1.4.2",
+    "jsdom": "30.0.1",
+    "lucide-react": "1.43.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "wuchale": "0.26.6"
+  },
   "fingerprintCounts": {
     "locale": {
-      "en": 75,
+      "en": 87,
       "fr": 101
     },
     "page": {
       "home": 24,
       "about": 10,
-      "blog": 1,
+      "blog": 13,
       "careers": 6,
       "contact": 2,
       "faq": 10,
@@ -26,20 +52,20 @@
       "page": "home",
       "locale": "en",
       "totalSize": 440864,
-      "totalGzipSize": 136154,
+      "totalGzipSize": 136151,
       "jsSize": 407458,
       "jsGzipSize": 128076,
       "cssSize": 23682,
       "cssGzipSize": 5010,
       "htmlSize": 9724,
-      "htmlGzipSize": 3068,
+      "htmlGzipSize": 3065,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en",
           "size": 9724,
-          "gzipSize": 3068,
+          "gzipSize": 3065,
           "type": "html"
         },
         {
@@ -49,15 +75,15 @@
           "type": "css"
         },
         {
-          "url": "/assets/route-U3KZQMew.js",
-          "size": 71,
-          "gzipSize": 86,
-          "type": "js"
-        },
-        {
           "url": "/assets/_locale-BeY1P1Bj.js",
           "size": 1240,
           "gzipSize": 466,
+          "type": "js"
+        },
+        {
+          "url": "/assets/route-U3KZQMew.js",
+          "size": 71,
+          "gzipSize": 86,
           "type": "js"
         },
         {
@@ -73,15 +99,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/Hero-BRG0yHh8.js",
-          "size": 803,
-          "gzipSize": 399,
-          "type": "js"
-        },
-        {
           "url": "/assets/WhyItMatters-CdwEA06h.js",
           "size": 1061,
           "gzipSize": 317,
+          "type": "js"
+        },
+        {
+          "url": "/assets/Hero-BRG0yHh8.js",
+          "size": 803,
+          "gzipSize": 399,
           "type": "js"
         },
         {
@@ -99,7 +125,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 70,
+          "count": 82,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -131,6 +157,18 @@
             "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
             "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
@@ -217,9 +255,21 @@
           ]
         },
         "blog": {
-          "count": 1,
+          "count": 13,
           "found": [
-            "insights, tutorials, and analysis from the i18n community."
+            "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility."
           ]
         },
         "careers": {
@@ -300,7 +350,7 @@
           ]
         }
       },
-      "pageLeakagePercent": 76.81159420289855
+      "pageLeakagePercent": 80.24691358024691
     },
     {
       "path": "/en/about",
@@ -348,12 +398,6 @@
           "type": "js"
         },
         {
-          "url": "/assets/shared.0.en.compiled-BTko5ZLN.js",
-          "size": 12006,
-          "gzipSize": 5086,
-          "type": "js"
-        },
-        {
           "url": "/assets/AboutHeader-MIXntcQH.js",
           "size": 326,
           "gzipSize": 240,
@@ -370,11 +414,17 @@
           "size": 719,
           "gzipSize": 360,
           "type": "js"
+        },
+        {
+          "url": "/assets/shared.0.en.compiled-BTko5ZLN.js",
+          "size": 12006,
+          "gzipSize": 5086,
+          "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 70,
+          "count": 82,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -406,6 +456,18 @@
             "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
             "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
@@ -492,9 +554,21 @@
           ]
         },
         "blog": {
-          "count": 1,
+          "count": 13,
           "found": [
-            "insights, tutorials, and analysis from the i18n community."
+            "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility."
           ]
         },
         "careers": {
@@ -575,34 +649,28 @@
           ]
         }
       },
-      "pageLeakagePercent": 85.5072463768116
+      "pageLeakagePercent": 87.65432098765432
     },
     {
       "path": "/en/blog",
       "page": "blog",
       "locale": "en",
       "totalSize": 436476,
-      "totalGzipSize": 135164,
+      "totalGzipSize": 135163,
       "jsSize": 403663,
       "jsGzipSize": 127340,
       "cssSize": 23682,
       "cssGzipSize": 5010,
       "htmlSize": 9131,
-      "htmlGzipSize": 2814,
+      "htmlGzipSize": 2813,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/en/blog",
           "size": 9131,
-          "gzipSize": 2814,
+          "gzipSize": 2813,
           "type": "html"
-        },
-        {
-          "url": "/assets/route-U3KZQMew.js",
-          "size": 71,
-          "gzipSize": 86,
-          "type": "js"
         },
         {
           "url": "/assets/styles-CPQOGQ5n.css",
@@ -614,6 +682,12 @@
           "url": "/assets/blog-BJTBmiMg.js",
           "size": 786,
           "gzipSize": 408,
+          "type": "js"
+        },
+        {
+          "url": "/assets/route-U3KZQMew.js",
+          "size": 71,
+          "gzipSize": 86,
           "type": "js"
         },
         {
@@ -649,7 +723,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 70,
+          "count": 82,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -681,6 +755,18 @@
             "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
             "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
@@ -767,9 +853,21 @@
           ]
         },
         "blog": {
-          "count": 1,
+          "count": 13,
           "found": [
-            "insights, tutorials, and analysis from the i18n community."
+            "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility."
           ]
         },
         "careers": {
@@ -850,40 +948,40 @@
           ]
         }
       },
-      "pageLeakagePercent": 98.55072463768117
+      "pageLeakagePercent": 83.9506172839506
     },
     {
       "path": "/en/careers",
       "page": "careers",
       "locale": "en",
       "totalSize": 435978,
-      "totalGzipSize": 135662,
+      "totalGzipSize": 135659,
       "jsSize": 404611,
       "jsGzipSize": 127755,
       "cssSize": 23682,
       "cssGzipSize": 5010,
       "htmlSize": 7685,
-      "htmlGzipSize": 2897,
+      "htmlGzipSize": 2894,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en/careers",
           "size": 7685,
-          "gzipSize": 2897,
+          "gzipSize": 2894,
           "type": "html"
-        },
-        {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
-          "type": "css"
         },
         {
           "url": "/assets/route-U3KZQMew.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
+        },
+        {
+          "url": "/assets/styles-CPQOGQ5n.css",
+          "size": 23682,
+          "gzipSize": 5010,
+          "type": "css"
         },
         {
           "url": "/assets/careers-Dn9RL-h8.js",
@@ -930,7 +1028,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 70,
+          "count": 82,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -962,6 +1060,18 @@
             "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
             "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
@@ -1048,9 +1158,21 @@
           ]
         },
         "blog": {
-          "count": 1,
+          "count": 13,
           "found": [
-            "insights, tutorials, and analysis from the i18n community."
+            "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility."
           ]
         },
         "careers": {
@@ -1132,27 +1254,27 @@
           ]
         }
       },
-      "pageLeakagePercent": 91.42857142857143
+      "pageLeakagePercent": 92.6829268292683
     },
     {
       "path": "/en/contact",
       "page": "contact",
       "locale": "en",
       "totalSize": 436473,
-      "totalGzipSize": 135479,
+      "totalGzipSize": 135481,
       "jsSize": 404844,
       "jsGzipSize": 127518,
       "cssSize": 23682,
       "cssGzipSize": 5010,
       "htmlSize": 7947,
-      "htmlGzipSize": 2951,
+      "htmlGzipSize": 2953,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/en/contact",
           "size": 7947,
-          "gzipSize": 2951,
+          "gzipSize": 2953,
           "type": "html"
         },
         {
@@ -1162,15 +1284,15 @@
           "type": "css"
         },
         {
-          "url": "/assets/route-U3KZQMew.js",
-          "size": 71,
-          "gzipSize": 86,
-          "type": "js"
-        },
-        {
           "url": "/assets/contact-DIRWQyCd.js",
           "size": 856,
           "gzipSize": 425,
+          "type": "js"
+        },
+        {
+          "url": "/assets/route-U3KZQMew.js",
+          "size": 71,
+          "gzipSize": 86,
           "type": "js"
         },
         {
@@ -1180,9 +1302,9 @@
           "type": "js"
         },
         {
-          "url": "/assets/shared.0.en.compiled-BTko5ZLN.js",
-          "size": 12006,
-          "gzipSize": 5086,
+          "url": "/assets/MockBanner-Dont1V25.js",
+          "size": 240,
+          "gzipSize": 202,
           "type": "js"
         },
         {
@@ -1192,9 +1314,9 @@
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-Dont1V25.js",
-          "size": 240,
-          "gzipSize": 202,
+          "url": "/assets/shared.0.en.compiled-BTko5ZLN.js",
+          "size": 12006,
+          "gzipSize": 5086,
           "type": "js"
         },
         {
@@ -1206,7 +1328,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 70,
+          "count": 82,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1238,6 +1360,18 @@
             "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
             "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
@@ -1324,9 +1458,21 @@
           ]
         },
         "blog": {
-          "count": 1,
+          "count": 13,
           "found": [
-            "insights, tutorials, and analysis from the i18n community."
+            "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility."
           ]
         },
         "careers": {
@@ -1407,27 +1553,27 @@
           ]
         }
       },
-      "pageLeakagePercent": 98.55072463768117
+      "pageLeakagePercent": 98.76543209876543
     },
     {
       "path": "/en/faq",
       "page": "faq",
       "locale": "en",
       "totalSize": 435601,
-      "totalGzipSize": 135266,
+      "totalGzipSize": 135267,
       "jsSize": 403363,
       "jsGzipSize": 127354,
       "cssSize": 23682,
       "cssGzipSize": 5010,
       "htmlSize": 8556,
-      "htmlGzipSize": 2902,
+      "htmlGzipSize": 2903,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/en/faq",
           "size": 8556,
-          "gzipSize": 2902,
+          "gzipSize": 2903,
           "type": "html"
         },
         {
@@ -1481,7 +1627,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 70,
+          "count": 82,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1513,6 +1659,18 @@
             "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
             "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
@@ -1599,9 +1757,21 @@
           ]
         },
         "blog": {
-          "count": 1,
+          "count": 13,
           "found": [
-            "insights, tutorials, and analysis from the i18n community."
+            "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility."
           ]
         },
         "careers": {
@@ -1682,27 +1852,27 @@
           ]
         }
       },
-      "pageLeakagePercent": 85.5072463768116
+      "pageLeakagePercent": 87.65432098765432
     },
     {
       "path": "/en/pricing",
       "page": "pricing",
       "locale": "en",
       "totalSize": 437509,
-      "totalGzipSize": 135499,
+      "totalGzipSize": 135498,
       "jsSize": 404070,
       "jsGzipSize": 127528,
       "cssSize": 23682,
       "cssGzipSize": 5010,
       "htmlSize": 9757,
-      "htmlGzipSize": 2961,
+      "htmlGzipSize": 2960,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/en/pricing",
           "size": 9757,
-          "gzipSize": 2961,
+          "gzipSize": 2960,
           "type": "html"
         },
         {
@@ -1712,15 +1882,15 @@
           "type": "css"
         },
         {
-          "url": "/assets/route-U3KZQMew.js",
-          "size": 71,
-          "gzipSize": 86,
-          "type": "js"
-        },
-        {
           "url": "/assets/pricing-D91nZ2RV.js",
           "size": 800,
           "gzipSize": 412,
+          "type": "js"
+        },
+        {
+          "url": "/assets/route-U3KZQMew.js",
+          "size": 71,
+          "gzipSize": 86,
           "type": "js"
         },
         {
@@ -1756,7 +1926,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 70,
+          "count": 82,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1788,6 +1958,18 @@
             "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
             "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
@@ -1874,9 +2056,21 @@
           ]
         },
         "blog": {
-          "count": 1,
+          "count": 13,
           "found": [
-            "insights, tutorials, and analysis from the i18n community."
+            "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility."
           ]
         },
         "careers": {
@@ -1958,7 +2152,7 @@
           ]
         }
       },
-      "pageLeakagePercent": 94.28571428571428
+      "pageLeakagePercent": 95.1219512195122
     },
     {
       "path": "/en/products",
@@ -1988,27 +2182,21 @@
           "type": "css"
         },
         {
-          "url": "/assets/products-BDbBcsO2.js",
-          "size": 802,
-          "gzipSize": 411,
-          "type": "js"
-        },
-        {
           "url": "/assets/route-U3KZQMew.js",
           "size": 71,
           "gzipSize": 86,
           "type": "js"
         },
         {
-          "url": "/assets/index-C_s9vNJt.js",
-          "size": 389025,
-          "gzipSize": 120810,
+          "url": "/assets/products-BDbBcsO2.js",
+          "size": 802,
+          "gzipSize": 411,
           "type": "js"
         },
         {
-          "url": "/assets/shared.0.en.compiled-BTko5ZLN.js",
-          "size": 12006,
-          "gzipSize": 5086,
+          "url": "/assets/index-C_s9vNJt.js",
+          "size": 389025,
+          "gzipSize": 120810,
           "type": "js"
         },
         {
@@ -2028,11 +2216,17 @@
           "size": 1107,
           "gzipSize": 503,
           "type": "js"
+        },
+        {
+          "url": "/assets/shared.0.en.compiled-BTko5ZLN.js",
+          "size": 12006,
+          "gzipSize": 5086,
+          "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 70,
+          "count": 82,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2064,6 +2258,18 @@
             "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
             "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
@@ -2150,9 +2356,21 @@
           ]
         },
         "blog": {
-          "count": 1,
+          "count": 13,
           "found": [
-            "insights, tutorials, and analysis from the i18n community."
+            "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility."
           ]
         },
         "careers": {
@@ -2233,7 +2451,7 @@
           ]
         }
       },
-      "pageLeakagePercent": 88.40579710144928
+      "pageLeakagePercent": 90.12345679012346
     },
     {
       "path": "/en/settings",
@@ -2287,12 +2505,6 @@
           "type": "js"
         },
         {
-          "url": "/assets/SettingsHeader-n0NqilYP.js",
-          "size": 360,
-          "gzipSize": 252,
-          "type": "js"
-        },
-        {
           "url": "/assets/MockBanner-Dont1V25.js",
           "size": 240,
           "gzipSize": 202,
@@ -2302,6 +2514,12 @@
           "url": "/assets/ProfileSection-Ck0T4X9a.js",
           "size": 1062,
           "gzipSize": 428,
+          "type": "js"
+        },
+        {
+          "url": "/assets/SettingsHeader-n0NqilYP.js",
+          "size": 360,
+          "gzipSize": 252,
           "type": "js"
         },
         {
@@ -2325,7 +2543,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 70,
+          "count": 82,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2357,6 +2575,18 @@
             "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
             "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
@@ -2443,9 +2673,21 @@
           ]
         },
         "blog": {
-          "count": 1,
+          "count": 13,
           "found": [
-            "insights, tutorials, and analysis from the i18n community."
+            "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility."
           ]
         },
         "careers": {
@@ -2526,7 +2768,7 @@
           ]
         }
       },
-      "pageLeakagePercent": 92.7536231884058
+      "pageLeakagePercent": 93.82716049382715
     },
     {
       "path": "/en/team",
@@ -2556,15 +2798,15 @@
           "type": "css"
         },
         {
-          "url": "/assets/route-U3KZQMew.js",
-          "size": 71,
-          "gzipSize": 86,
-          "type": "js"
-        },
-        {
           "url": "/assets/team-BHZDeDDj.js",
           "size": 786,
           "gzipSize": 407,
+          "type": "js"
+        },
+        {
+          "url": "/assets/route-U3KZQMew.js",
+          "size": 71,
+          "gzipSize": 86,
           "type": "js"
         },
         {
@@ -2600,7 +2842,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 70,
+          "count": 82,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2632,6 +2874,18 @@
             "how fast the app can switch from one language to another at runtime — including fetching new translations, re-rendering components, and updating the dom.",
             "⚠️ this page contains mock data for benchmarking purposes only. it is not related to any real business or service.",
             "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility.",
             "work from anywhere in the world",
             "top-of-market compensation",
             "senior frontend engineer",
@@ -2718,9 +2972,21 @@
           ]
         },
         "blog": {
-          "count": 1,
+          "count": 13,
           "found": [
-            "insights, tutorials, and analysis from the i18n community."
+            "insights, tutorials, and analysis from the i18n community.",
+            "comparing i18n libraries in 2026: a deep dive",
+            "we tested 12 different internationalization libraries across performance, bundle size, and dx. here are the surprising results.",
+            "how to reduce your i18n bundle by 60%",
+            "practical strategies for optimizing translation bundles including lazy loading, code splitting, and compile-time optimizations.",
+            "the state of internationalization in react",
+            "an overview of the current i18n ecosystem in react, covering trends, emerging patterns, and community preferences.",
+            "migrating from react-i18next to lingui",
+            "a step-by-step guide on migrating a production app with 50,000 translation keys from react-i18next to lingui.",
+            "server components and i18n: what changes?",
+            "react server components introduce new patterns for internationalization. we explore the implications and best practices.",
+            "benchmark methodology: how we test",
+            "a transparent look at our benchmarking methodology, including test environments, statistical methods, and reproducibility."
           ]
         },
         "careers": {
@@ -2801,7 +3067,7 @@
           ]
         }
       },
-      "pageLeakagePercent": 85.5072463768116
+      "pageLeakagePercent": 87.65432098765432
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Vite + Solid — i18n Benchmark Results
 
-_Generated: 2026-11-20_
+_Generated: 2026-12-05_
 
 ## Metric Legend
 

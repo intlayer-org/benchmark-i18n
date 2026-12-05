@@ -1,7 +1,23 @@
 {
   "app": "vite-vue-tolgee-static",
   "locale": "en",
-  "timestamp": "2026-09-26T22:28:52.593Z",
+  "timestamp": "2026-12-05T04:38:57.530Z",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tolgee/vue": "7.2.1",
+    "@types/node": "26.4.1",
+    "@vitejs/plugin-vue": "6.0.8",
+    "@vue/tsconfig": "0.9.1",
+    "lucide-vue-next": "1.0.0",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vue": "3.5.42",
+    "vue-router": "5.3.1"
+  },
   "fingerprintCounts": {
     "locale": {
       "en": 100,
@@ -25,21 +41,21 @@
       "path": "/en/",
       "page": "home",
       "locale": "en",
-      "totalSize": 363143,
-      "totalGzipSize": 121648,
-      "jsSize": 336408,
-      "jsGzipSize": 115779,
+      "totalSize": 363166,
+      "totalGzipSize": 121651,
+      "jsSize": 336431,
+      "jsGzipSize": 115784,
       "cssSize": 25393,
       "cssGzipSize": 5241,
       "htmlSize": 1342,
-      "htmlGzipSize": 628,
+      "htmlGzipSize": 626,
       "fileCount": 7,
       "jsFileCount": 5,
       "bundleFiles": [
         {
           "url": "/en/",
           "size": 1342,
-          "gzipSize": 628,
+          "gzipSize": 626,
           "type": "html"
         },
         {
@@ -49,33 +65,33 @@
           "type": "css"
         },
         {
-          "url": "/assets/index-WGzH4PYq.js",
-          "size": 330507,
-          "gzipSize": 113636,
+          "url": "/assets/index-9XGCLeOR.js",
+          "size": 330530,
+          "gzipSize": 113646,
           "type": "js"
         },
         {
-          "url": "/assets/Hero-DuC2MnGq.js",
+          "url": "/assets/Hero-ChoOfyBk.js",
           "size": 869,
           "gzipSize": 471,
           "type": "js"
         },
         {
-          "url": "/assets/WhyItMatters-BOWeksvq.js",
+          "url": "/assets/WhyItMatters-CScRh6DS.js",
           "size": 1223,
-          "gzipSize": 442,
+          "gzipSize": 440,
           "type": "js"
         },
         {
-          "url": "/assets/UnderstandingImpact-l7m5Q-0b.js",
+          "url": "/assets/UnderstandingImpact-B7TgT5lq.js",
           "size": 2119,
-          "gzipSize": 580,
+          "gzipSize": 578,
           "type": "js"
         },
         {
-          "url": "/assets/ResultsTable-C4e5O08-.js",
+          "url": "/assets/ResultsTable-BGeXeZLT.js",
           "size": 1690,
-          "gzipSize": 650,
+          "gzipSize": 649,
           "type": "js"
         }
       ],
@@ -435,21 +451,21 @@
       "path": "/en/about",
       "page": "about",
       "locale": "en",
-      "totalSize": 360686,
-      "totalGzipSize": 121174,
-      "jsSize": 333951,
-      "jsGzipSize": 115305,
+      "totalSize": 360709,
+      "totalGzipSize": 121182,
+      "jsSize": 333974,
+      "jsGzipSize": 115315,
       "cssSize": 25393,
       "cssGzipSize": 5241,
       "htmlSize": 1342,
-      "htmlGzipSize": 628,
+      "htmlGzipSize": 626,
       "fileCount": 7,
       "jsFileCount": 5,
       "bundleFiles": [
         {
           "url": "/en/about",
           "size": 1342,
-          "gzipSize": 628,
+          "gzipSize": 626,
           "type": "html"
         },
         {
@@ -459,33 +475,33 @@
           "type": "css"
         },
         {
-          "url": "/assets/index-WGzH4PYq.js",
-          "size": 330507,
-          "gzipSize": 113636,
+          "url": "/assets/index-9XGCLeOR.js",
+          "size": 330530,
+          "gzipSize": 113646,
           "type": "js"
         },
         {
-          "url": "/assets/About-B1DhIV6G.js",
+          "url": "/assets/About-C1DO58qL.js",
           "size": 1099,
-          "gzipSize": 487,
+          "gzipSize": 488,
           "type": "js"
         },
         {
-          "url": "/assets/AboutHeader-B8ESko51.js",
+          "url": "/assets/AboutHeader-ByaxG6VI.js",
           "size": 408,
-          "gzipSize": 285,
+          "gzipSize": 286,
           "type": "js"
         },
         {
-          "url": "/assets/AboutGrid-Djiv0cSV.js",
+          "url": "/assets/AboutGrid-BD-TESwZ.js",
           "size": 771,
-          "gzipSize": 373,
+          "gzipSize": 372,
           "type": "js"
         },
         {
-          "url": "/assets/WhatWeMeasure-C6mqVVgm.js",
+          "url": "/assets/WhatWeMeasure-CgYi1kSl.js",
           "size": 1166,
-          "gzipSize": 524,
+          "gzipSize": 523,
           "type": "js"
         }
       ],
@@ -845,21 +861,21 @@
       "path": "/en/blog",
       "page": "blog",
       "locale": "en",
-      "totalSize": 359912,
-      "totalGzipSize": 121086,
-      "jsSize": 333177,
-      "jsGzipSize": 115217,
+      "totalSize": 359935,
+      "totalGzipSize": 121095,
+      "jsSize": 333200,
+      "jsGzipSize": 115228,
       "cssSize": 25393,
       "cssGzipSize": 5241,
       "htmlSize": 1342,
-      "htmlGzipSize": 628,
+      "htmlGzipSize": 626,
       "fileCount": 7,
       "jsFileCount": 5,
       "bundleFiles": [
         {
           "url": "/en/blog",
           "size": 1342,
-          "gzipSize": 628,
+          "gzipSize": 626,
           "type": "html"
         },
         {
@@ -869,33 +885,33 @@
           "type": "css"
         },
         {
-          "url": "/assets/index-WGzH4PYq.js",
-          "size": 330507,
-          "gzipSize": 113636,
+          "url": "/assets/index-9XGCLeOR.js",
+          "size": 330530,
+          "gzipSize": 113646,
           "type": "js"
         },
         {
-          "url": "/assets/Blog-BvYLemRE.js",
+          "url": "/assets/Blog-3YPs5LeF.js",
           "size": 879,
-          "gzipSize": 464,
+          "gzipSize": 466,
           "type": "js"
         },
         {
-          "url": "/assets/BlogHeader-Wozfy4G_.js",
+          "url": "/assets/BlogHeader-CKXxleNc.js",
           "size": 429,
-          "gzipSize": 302,
+          "gzipSize": 303,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-Cs9xaMUD.js",
+          "url": "/assets/MockBanner-B9VJyfIE.js",
           "size": 303,
-          "gzipSize": 240,
+          "gzipSize": 239,
           "type": "js"
         },
         {
-          "url": "/assets/BlogList-D-NIb_as.js",
+          "url": "/assets/BlogList-CT13UyR6.js",
           "size": 1059,
-          "gzipSize": 575,
+          "gzipSize": 574,
           "type": "js"
         }
       ],
@@ -1255,21 +1271,21 @@
       "path": "/en/careers",
       "page": "careers",
       "locale": "en",
-      "totalSize": 361861,
-      "totalGzipSize": 121692,
-      "jsSize": 335126,
-      "jsGzipSize": 115823,
+      "totalSize": 361884,
+      "totalGzipSize": 121702,
+      "jsSize": 335149,
+      "jsGzipSize": 115835,
       "cssSize": 25393,
       "cssGzipSize": 5241,
       "htmlSize": 1342,
-      "htmlGzipSize": 628,
+      "htmlGzipSize": 626,
       "fileCount": 8,
       "jsFileCount": 6,
       "bundleFiles": [
         {
           "url": "/en/careers",
           "size": 1342,
-          "gzipSize": 628,
+          "gzipSize": 626,
           "type": "html"
         },
         {
@@ -1279,37 +1295,37 @@
           "type": "css"
         },
         {
-          "url": "/assets/index-WGzH4PYq.js",
-          "size": 330507,
-          "gzipSize": 113636,
+          "url": "/assets/index-9XGCLeOR.js",
+          "size": 330530,
+          "gzipSize": 113646,
           "type": "js"
         },
         {
-          "url": "/assets/Careers-DWR2XUkb.js",
+          "url": "/assets/Careers-CplaPxmd.js",
           "size": 1156,
-          "gzipSize": 513,
+          "gzipSize": 515,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-Cs9xaMUD.js",
-          "size": 303,
-          "gzipSize": 240,
-          "type": "js"
-        },
-        {
-          "url": "/assets/CareersHeader-Codx9clv.js",
+          "url": "/assets/CareersHeader-uB8r4-vT.js",
           "size": 437,
-          "gzipSize": 302,
+          "gzipSize": 304,
           "type": "js"
         },
         {
-          "url": "/assets/CareersBenefits-DpMWScDE.js",
+          "url": "/assets/MockBanner-B9VJyfIE.js",
+          "size": 303,
+          "gzipSize": 239,
+          "type": "js"
+        },
+        {
+          "url": "/assets/CareersBenefits-bUBLCXZn.js",
           "size": 758,
-          "gzipSize": 402,
+          "gzipSize": 401,
           "type": "js"
         },
         {
-          "url": "/assets/OpenPositions-R_khg3Or.js",
+          "url": "/assets/OpenPositions-B-L-e0NK.js",
           "size": 1965,
           "gzipSize": 730,
           "type": "js"
@@ -1671,21 +1687,21 @@
       "path": "/en/contact",
       "page": "contact",
       "locale": "en",
-      "totalSize": 361309,
-      "totalGzipSize": 121394,
-      "jsSize": 334574,
-      "jsGzipSize": 115525,
+      "totalSize": 361332,
+      "totalGzipSize": 121401,
+      "jsSize": 334597,
+      "jsGzipSize": 115534,
       "cssSize": 25393,
       "cssGzipSize": 5241,
       "htmlSize": 1342,
-      "htmlGzipSize": 628,
+      "htmlGzipSize": 626,
       "fileCount": 7,
       "jsFileCount": 5,
       "bundleFiles": [
         {
           "url": "/en/contact",
           "size": 1342,
-          "gzipSize": 628,
+          "gzipSize": 626,
           "type": "html"
         },
         {
@@ -1695,33 +1711,33 @@
           "type": "css"
         },
         {
-          "url": "/assets/index-WGzH4PYq.js",
-          "size": 330507,
-          "gzipSize": 113636,
+          "url": "/assets/index-9XGCLeOR.js",
+          "size": 330530,
+          "gzipSize": 113646,
           "type": "js"
         },
         {
-          "url": "/assets/Contact-CuuA5VaI.js",
+          "url": "/assets/Contact-BAihnAfd.js",
           "size": 937,
-          "gzipSize": 490,
+          "gzipSize": 491,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-Cs9xaMUD.js",
-          "size": 303,
-          "gzipSize": 240,
-          "type": "js"
-        },
-        {
-          "url": "/assets/ContactHeader-BlDCEZJ3.js",
+          "url": "/assets/ContactHeader-Dv1AXsIs.js",
           "size": 584,
-          "gzipSize": 393,
+          "gzipSize": 394,
           "type": "js"
         },
         {
-          "url": "/assets/ContactForm-DRkr7MBr.js",
+          "url": "/assets/MockBanner-B9VJyfIE.js",
+          "size": 303,
+          "gzipSize": 239,
+          "type": "js"
+        },
+        {
+          "url": "/assets/ContactForm-BhxQdYqy.js",
           "size": 2243,
-          "gzipSize": 766,
+          "gzipSize": 764,
           "type": "js"
         }
       ],
@@ -2081,21 +2097,21 @@
       "path": "/en/faq",
       "page": "faq",
       "locale": "en",
-      "totalSize": 359480,
-      "totalGzipSize": 120947,
-      "jsSize": 332745,
-      "jsGzipSize": 115078,
+      "totalSize": 359503,
+      "totalGzipSize": 120953,
+      "jsSize": 332768,
+      "jsGzipSize": 115086,
       "cssSize": 25393,
       "cssGzipSize": 5241,
       "htmlSize": 1342,
-      "htmlGzipSize": 628,
+      "htmlGzipSize": 626,
       "fileCount": 7,
       "jsFileCount": 5,
       "bundleFiles": [
         {
           "url": "/en/faq",
           "size": 1342,
-          "gzipSize": 628,
+          "gzipSize": 626,
           "type": "html"
         },
         {
@@ -2105,33 +2121,33 @@
           "type": "css"
         },
         {
-          "url": "/assets/index-WGzH4PYq.js",
-          "size": 330507,
-          "gzipSize": 113636,
+          "url": "/assets/index-9XGCLeOR.js",
+          "size": 330530,
+          "gzipSize": 113646,
           "type": "js"
         },
         {
-          "url": "/assets/FAQ-CkLbK1Jb.js",
+          "url": "/assets/FAQ-DlfSRmmk.js",
           "size": 874,
           "gzipSize": 467,
           "type": "js"
         },
         {
-          "url": "/assets/FAQHeader-CNLR6eIi.js",
+          "url": "/assets/FAQHeader-CIXYg9fk.js",
           "size": 426,
           "gzipSize": 302,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-Cs9xaMUD.js",
+          "url": "/assets/MockBanner-B9VJyfIE.js",
           "size": 303,
-          "gzipSize": 240,
+          "gzipSize": 239,
           "type": "js"
         },
         {
-          "url": "/assets/FAQList-BEZV52Zp.js",
+          "url": "/assets/FAQList-BjGRk8jQ.js",
           "size": 635,
-          "gzipSize": 433,
+          "gzipSize": 432,
           "type": "js"
         }
       ],
@@ -2491,21 +2507,21 @@
       "path": "/en/pricing",
       "page": "pricing",
       "locale": "en",
-      "totalSize": 360854,
-      "totalGzipSize": 121363,
-      "jsSize": 334119,
-      "jsGzipSize": 115494,
+      "totalSize": 360877,
+      "totalGzipSize": 121370,
+      "jsSize": 334142,
+      "jsGzipSize": 115503,
       "cssSize": 25393,
       "cssGzipSize": 5241,
       "htmlSize": 1342,
-      "htmlGzipSize": 628,
+      "htmlGzipSize": 626,
       "fileCount": 7,
       "jsFileCount": 5,
       "bundleFiles": [
         {
           "url": "/en/pricing",
           "size": 1342,
-          "gzipSize": 628,
+          "gzipSize": 626,
           "type": "html"
         },
         {
@@ -2515,33 +2531,33 @@
           "type": "css"
         },
         {
-          "url": "/assets/index-WGzH4PYq.js",
-          "size": 330507,
-          "gzipSize": 113636,
+          "url": "/assets/index-9XGCLeOR.js",
+          "size": 330530,
+          "gzipSize": 113646,
           "type": "js"
         },
         {
-          "url": "/assets/Pricing-VaNej5Yv.js",
+          "url": "/assets/Pricing-CMounWy5.js",
           "size": 896,
           "gzipSize": 469,
           "type": "js"
         },
         {
-          "url": "/assets/PricingHeader-CjM_2NMK.js",
+          "url": "/assets/PricingHeader-JpJGEb_4.js",
           "size": 475,
-          "gzipSize": 324,
+          "gzipSize": 325,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-Cs9xaMUD.js",
+          "url": "/assets/MockBanner-B9VJyfIE.js",
           "size": 303,
-          "gzipSize": 240,
+          "gzipSize": 239,
           "type": "js"
         },
         {
-          "url": "/assets/PricingTiers-3QZUjM9y.js",
+          "url": "/assets/PricingTiers-CImCbe76.js",
           "size": 1938,
-          "gzipSize": 825,
+          "gzipSize": 824,
           "type": "js"
         }
       ],
@@ -2901,21 +2917,21 @@
       "path": "/en/products",
       "page": "products",
       "locale": "en",
-      "totalSize": 359875,
-      "totalGzipSize": 121065,
-      "jsSize": 333140,
-      "jsGzipSize": 115196,
+      "totalSize": 359898,
+      "totalGzipSize": 121074,
+      "jsSize": 333163,
+      "jsGzipSize": 115207,
       "cssSize": 25393,
       "cssGzipSize": 5241,
       "htmlSize": 1342,
-      "htmlGzipSize": 628,
+      "htmlGzipSize": 626,
       "fileCount": 7,
       "jsFileCount": 5,
       "bundleFiles": [
         {
           "url": "/en/products",
           "size": 1342,
-          "gzipSize": 628,
+          "gzipSize": 626,
           "type": "html"
         },
         {
@@ -2925,33 +2941,33 @@
           "type": "css"
         },
         {
-          "url": "/assets/index-WGzH4PYq.js",
-          "size": 330507,
-          "gzipSize": 113636,
+          "url": "/assets/index-9XGCLeOR.js",
+          "size": 330530,
+          "gzipSize": 113646,
           "type": "js"
         },
         {
-          "url": "/assets/Products-lAsHL7iN.js",
+          "url": "/assets/Products-Co3ivmkt.js",
           "size": 899,
-          "gzipSize": 468,
+          "gzipSize": 470,
           "type": "js"
         },
         {
-          "url": "/assets/ProductsHeader-BWuKLB7c.js",
+          "url": "/assets/ProductsHeader-GJCD7PI4.js",
           "size": 441,
-          "gzipSize": 306,
+          "gzipSize": 307,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-Cs9xaMUD.js",
+          "url": "/assets/MockBanner-B9VJyfIE.js",
           "size": 303,
-          "gzipSize": 240,
+          "gzipSize": 239,
           "type": "js"
         },
         {
-          "url": "/assets/ProductsGrid-DczDq1rW.js",
+          "url": "/assets/ProductsGrid-0L4uUTr2.js",
           "size": 990,
-          "gzipSize": 546,
+          "gzipSize": 545,
           "type": "js"
         }
       ],
@@ -3311,21 +3327,21 @@
       "path": "/en/settings",
       "page": "settings",
       "locale": "en",
-      "totalSize": 364750,
-      "totalGzipSize": 122835,
-      "jsSize": 338015,
-      "jsGzipSize": 116966,
+      "totalSize": 364773,
+      "totalGzipSize": 122838,
+      "jsSize": 338038,
+      "jsGzipSize": 116971,
       "cssSize": 25393,
       "cssGzipSize": 5241,
       "htmlSize": 1342,
-      "htmlGzipSize": 628,
+      "htmlGzipSize": 626,
       "fileCount": 10,
       "jsFileCount": 8,
       "bundleFiles": [
         {
           "url": "/en/settings",
           "size": 1342,
-          "gzipSize": 628,
+          "gzipSize": 626,
           "type": "html"
         },
         {
@@ -3335,51 +3351,51 @@
           "type": "css"
         },
         {
-          "url": "/assets/index-WGzH4PYq.js",
-          "size": 330507,
-          "gzipSize": 113636,
+          "url": "/assets/index-9XGCLeOR.js",
+          "size": 330530,
+          "gzipSize": 113646,
           "type": "js"
         },
         {
-          "url": "/assets/Settings-D-Y_p9bU.js",
+          "url": "/assets/Settings-DzjqOAYS.js",
           "size": 1796,
           "gzipSize": 662,
           "type": "js"
         },
         {
-          "url": "/assets/SettingsHeader-Ip0FSWU4.js",
+          "url": "/assets/SettingsHeader-CCWiuKTs.js",
           "size": 440,
           "gzipSize": 305,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-Cs9xaMUD.js",
+          "url": "/assets/MockBanner-B9VJyfIE.js",
           "size": 303,
-          "gzipSize": 240,
+          "gzipSize": 239,
           "type": "js"
         },
         {
-          "url": "/assets/ProfileSection-vt2BBmVQ.js",
-          "size": 1086,
-          "gzipSize": 489,
-          "type": "js"
-        },
-        {
-          "url": "/assets/ApiAccessSection-C5liiYZA.js",
+          "url": "/assets/ApiAccessSection-DhaOUndJ.js",
           "size": 1005,
           "gzipSize": 506,
           "type": "js"
         },
         {
-          "url": "/assets/SettingsFooter-CRNtt-2e.js",
-          "size": 604,
-          "gzipSize": 367,
+          "url": "/assets/ProfileSection-DLMo7MBQ.js",
+          "size": 1086,
+          "gzipSize": 488,
           "type": "js"
         },
         {
-          "url": "/assets/PreferencesSection-KXtsnH-E.js",
+          "url": "/assets/PreferencesSection-fECrf7Im.js",
           "size": 2274,
-          "gzipSize": 761,
+          "gzipSize": 759,
+          "type": "js"
+        },
+        {
+          "url": "/assets/SettingsFooter-BjfwsKYt.js",
+          "size": 604,
+          "gzipSize": 366,
           "type": "js"
         }
       ],
@@ -3739,21 +3755,21 @@
       "path": "/en/team",
       "page": "team",
       "locale": "en",
-      "totalSize": 359737,
-      "totalGzipSize": 121008,
-      "jsSize": 333002,
-      "jsGzipSize": 115139,
+      "totalSize": 359760,
+      "totalGzipSize": 121014,
+      "jsSize": 333025,
+      "jsGzipSize": 115147,
       "cssSize": 25393,
       "cssGzipSize": 5241,
       "htmlSize": 1342,
-      "htmlGzipSize": 628,
+      "htmlGzipSize": 626,
       "fileCount": 7,
       "jsFileCount": 5,
       "bundleFiles": [
         {
           "url": "/en/team",
           "size": 1342,
-          "gzipSize": 628,
+          "gzipSize": 626,
           "type": "html"
         },
         {
@@ -3763,33 +3779,33 @@
           "type": "css"
         },
         {
-          "url": "/assets/index-WGzH4PYq.js",
-          "size": 330507,
-          "gzipSize": 113636,
+          "url": "/assets/index-9XGCLeOR.js",
+          "size": 330530,
+          "gzipSize": 113646,
           "type": "js"
         },
         {
-          "url": "/assets/Team-Bl7deB10.js",
+          "url": "/assets/Team-Cy0CR0ZM.js",
           "size": 879,
-          "gzipSize": 466,
+          "gzipSize": 465,
           "type": "js"
         },
         {
-          "url": "/assets/TeamHeader-D47JCgVH.js",
+          "url": "/assets/TeamHeader-YUeZmMAD.js",
           "size": 429,
-          "gzipSize": 301,
+          "gzipSize": 302,
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-Cs9xaMUD.js",
+          "url": "/assets/MockBanner-B9VJyfIE.js",
           "size": 303,
-          "gzipSize": 240,
+          "gzipSize": 239,
           "type": "js"
         },
         {
-          "url": "/assets/TeamGrid-BIKbPcHy.js",
+          "url": "/assets/TeamGrid-DiANNyMU.js",
           "size": 884,
-          "gzipSize": 496,
+          "gzipSize": 495,
           "type": "js"
         }
       ],

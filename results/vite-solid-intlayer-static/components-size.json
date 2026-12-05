@@ -1,6 +1,22 @@
 {
-  "timestamp": "2026-11-20T18:39:49.016Z",
+  "timestamp": "2026-12-05T04:38:34.591Z",
   "packageName": "vite-solid-intlayer-static",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@solidjs/router": "1.0.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "26.4.1",
+    "bun": "1.4.2",
+    "intlayer": "9.8.3",
+    "solid-intlayer": "9.8.3",
+    "solid-js": "1.9.15",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vite-intlayer": "9.8.3",
+    "vite-plugin-solid": "2.11.14"
+  },
   "summary": {
     "totalComponents": 60,
     "totalUnminifiedBytes": 1501162,

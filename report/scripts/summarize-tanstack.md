@@ -1,6 +1,6 @@
 # TanStack Start (React) — i18n Benchmark Results
 
-_Generated: 2026-11-20_
+_Generated: 2026-12-05_
 
 ## Metric Legend
 
@@ -44,10 +44,10 @@ _Generated: 2026-11-20_
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 194.4 KB | 50.0% | 88.9% | 80.1 KB | 2.6 ms | — | 15.7 ms | 10.5 ms |
-| Dynamic | ✅ | 200.6 KB | 50.0% | 90.0% | 12.8 KB | 3.0 ms | — | 16.9 ms | 18.2 ms |
-| Scoped Static | ↳ Static | 194.4 KB | 50.0% | 88.9% | 80.1 KB | 2.6 ms | — | 15.7 ms | 10.5 ms |
-| Scoped Dynamic | ↳ Dynamic | 200.6 KB | 50.0% | 90.0% | 12.8 KB | 3.0 ms | — | 16.9 ms | 18.2 ms |
+| Static | ✅ | 194.1 KB | 50.0% | 88.9% | 79.2 KB | 2.6 ms | — | 15.7 ms | 10.5 ms |
+| Dynamic | ✅ | 198.3 KB | 50.0% | 90.0% | 12.8 KB | 3.0 ms | — | 16.9 ms | 18.2 ms |
+| Scoped Static | ↳ Static | 194.1 KB | 50.0% | 88.9% | 79.2 KB | 2.6 ms | — | 15.7 ms | 10.5 ms |
+| Scoped Dynamic | ↳ Dynamic | 198.3 KB | 50.0% | 90.0% | 12.8 KB | 3.0 ms | — | 16.9 ms | 18.2 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -56,31 +56,31 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 196.0 KB | 54.0% | 79.2% |
-| `/en/about` | 194.2 KB | 54.0% | 87.0% |
-| `/en/blog` | 193.7 KB | 54.0% | 83.1% |
-| `/en/careers` | 194.2 KB | 54.0% | 94.8% |
-| `/en/contact` | 193.7 KB | 54.0% | 98.7% |
-| `/en/faq` | 194.4 KB | 54.0% | 87.0% |
-| `/en/pricing` | 194.0 KB | 54.0% | 94.8% |
-| `/en/products` | 193.9 KB | 54.0% | 89.6% |
-| `/en/settings` | 195.3 KB | 54.0% | 87.4% |
-| `/en/team` | 194.0 KB | 54.0% | 87.0% |
+| `/en/` | 195.8 KB | 54.0% | 79.2% |
+| `/en/about` | 193.9 KB | 54.0% | 87.0% |
+| `/en/blog` | 193.5 KB | 54.0% | 83.1% |
+| `/en/careers` | 194.0 KB | 54.0% | 94.8% |
+| `/en/contact` | 193.4 KB | 54.0% | 98.7% |
+| `/en/faq` | 194.2 KB | 54.0% | 87.0% |
+| `/en/pricing` | 193.8 KB | 54.0% | 94.8% |
+| `/en/products` | 193.7 KB | 54.0% | 89.6% |
+| `/en/settings` | 195.0 KB | 54.0% | 87.4% |
+| `/en/team` | 193.7 KB | 54.0% | 87.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 196.0 KB | 46.0% | 82.4% |
-| `/fr/about` | 194.2 KB | 46.0% | 84.6% |
-| `/fr/blog` | 193.7 KB | 46.0% | 85.7% |
-| `/fr/careers` | 194.2 KB | 46.0% | 93.4% |
-| `/fr/contact` | 193.7 KB | 46.0% | 97.8% |
-| `/fr/faq` | 194.4 KB | 46.0% | 90.1% |
-| `/fr/pricing` | 194.0 KB | 46.0% | 90.1% |
-| `/fr/products` | 193.9 KB | 46.0% | 89.0% |
-| `/fr/settings` | 195.3 KB | 46.0% | 89.1% |
-| `/fr/team` | 194.0 KB | 46.0% | 87.9% |
+| `/fr/` | 195.8 KB | 46.0% | 82.4% |
+| `/fr/about` | 193.9 KB | 46.0% | 84.6% |
+| `/fr/blog` | 193.5 KB | 46.0% | 85.7% |
+| `/fr/careers` | 194.0 KB | 46.0% | 93.4% |
+| `/fr/contact` | 193.4 KB | 46.0% | 97.8% |
+| `/fr/faq` | 194.2 KB | 46.0% | 90.1% |
+| `/fr/pricing` | 193.8 KB | 46.0% | 90.1% |
+| `/fr/products` | 193.7 KB | 46.0% | 89.0% |
+| `/fr/settings` | 195.0 KB | 46.0% | 89.1% |
+| `/fr/team` | 193.7 KB | 46.0% | 87.9% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/tanstack-static-intlayer-compat-lingui-app/bundle/rollup-visualizer.html)
 
@@ -113,31 +113,31 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 201.1 KB | 54.4% | 81.4% |
-| `/en/about` | 200.0 KB | 54.4% | 88.4% |
-| `/en/blog` | 200.1 KB | 54.4% | 84.9% |
-| `/en/careers` | 200.9 KB | 54.4% | 88.4% |
-| `/en/contact` | 200.0 KB | 54.4% | 98.8% |
-| `/en/faq` | 200.8 KB | 54.4% | 88.4% |
-| `/en/pricing` | 200.3 KB | 54.4% | 96.5% |
-| `/en/products` | 200.3 KB | 54.4% | 90.7% |
-| `/en/settings` | 201.7 KB | 54.4% | 94.2% |
-| `/en/team` | 200.4 KB | 54.4% | 88.4% |
+| `/en/` | 198.8 KB | 54.4% | 81.4% |
+| `/en/about` | 197.7 KB | 54.4% | 88.4% |
+| `/en/blog` | 197.8 KB | 54.4% | 84.9% |
+| `/en/careers` | 198.6 KB | 54.4% | 88.4% |
+| `/en/contact` | 197.8 KB | 54.4% | 98.8% |
+| `/en/faq` | 198.5 KB | 54.4% | 88.4% |
+| `/en/pricing` | 198.1 KB | 54.4% | 96.5% |
+| `/en/products` | 198.0 KB | 54.4% | 90.7% |
+| `/en/settings` | 199.5 KB | 54.4% | 94.2% |
+| `/en/team` | 198.2 KB | 54.4% | 88.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 201.1 KB | 45.6% | 84.3% |
-| `/fr/about` | 200.0 KB | 45.6% | 86.3% |
-| `/fr/blog` | 200.1 KB | 45.6% | 87.3% |
-| `/fr/careers` | 200.9 KB | 45.6% | 88.2% |
-| `/fr/contact` | 200.0 KB | 45.6% | 98.0% |
-| `/fr/faq` | 200.8 KB | 45.6% | 91.2% |
-| `/fr/pricing` | 200.3 KB | 45.6% | 90.2% |
-| `/fr/products` | 200.3 KB | 45.6% | 92.2% |
-| `/fr/settings` | 201.7 KB | 45.6% | 93.1% |
-| `/fr/team` | 200.4 KB | 45.6% | 89.2% |
+| `/fr/` | 198.8 KB | 45.6% | 84.3% |
+| `/fr/about` | 197.7 KB | 45.6% | 86.3% |
+| `/fr/blog` | 197.8 KB | 45.6% | 87.3% |
+| `/fr/careers` | 198.6 KB | 45.6% | 88.2% |
+| `/fr/contact` | 197.8 KB | 45.6% | 98.0% |
+| `/fr/faq` | 198.5 KB | 45.6% | 91.2% |
+| `/fr/pricing` | 198.1 KB | 45.6% | 90.2% |
+| `/fr/products` | 198.0 KB | 45.6% | 92.2% |
+| `/fr/settings` | 199.5 KB | 45.6% | 93.1% |
+| `/fr/team` | 198.2 KB | 45.6% | 89.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/tanstack-dynamic-intlayer-compat-lingui-app/bundle/rollup-visualizer.html)
 
@@ -170,31 +170,31 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 196.0 KB | 54.0% | 79.2% |
-| `/en/about` | 194.2 KB | 54.0% | 87.0% |
-| `/en/blog` | 193.7 KB | 54.0% | 83.1% |
-| `/en/careers` | 194.2 KB | 54.0% | 94.8% |
-| `/en/contact` | 193.7 KB | 54.0% | 98.7% |
-| `/en/faq` | 194.4 KB | 54.0% | 87.0% |
-| `/en/pricing` | 194.0 KB | 54.0% | 94.8% |
-| `/en/products` | 193.9 KB | 54.0% | 89.6% |
-| `/en/settings` | 195.3 KB | 54.0% | 87.4% |
-| `/en/team` | 194.0 KB | 54.0% | 87.0% |
+| `/en/` | 195.8 KB | 54.0% | 79.2% |
+| `/en/about` | 193.9 KB | 54.0% | 87.0% |
+| `/en/blog` | 193.5 KB | 54.0% | 83.1% |
+| `/en/careers` | 194.0 KB | 54.0% | 94.8% |
+| `/en/contact` | 193.4 KB | 54.0% | 98.7% |
+| `/en/faq` | 194.2 KB | 54.0% | 87.0% |
+| `/en/pricing` | 193.8 KB | 54.0% | 94.8% |
+| `/en/products` | 193.7 KB | 54.0% | 89.6% |
+| `/en/settings` | 195.0 KB | 54.0% | 87.4% |
+| `/en/team` | 193.7 KB | 54.0% | 87.0% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 196.0 KB | 46.0% | 82.4% |
-| `/fr/about` | 194.2 KB | 46.0% | 84.6% |
-| `/fr/blog` | 193.7 KB | 46.0% | 85.7% |
-| `/fr/careers` | 194.2 KB | 46.0% | 93.4% |
-| `/fr/contact` | 193.7 KB | 46.0% | 97.8% |
-| `/fr/faq` | 194.4 KB | 46.0% | 90.1% |
-| `/fr/pricing` | 194.0 KB | 46.0% | 90.1% |
-| `/fr/products` | 193.9 KB | 46.0% | 89.0% |
-| `/fr/settings` | 195.3 KB | 46.0% | 89.1% |
-| `/fr/team` | 194.0 KB | 46.0% | 87.9% |
+| `/fr/` | 195.8 KB | 46.0% | 82.4% |
+| `/fr/about` | 193.9 KB | 46.0% | 84.6% |
+| `/fr/blog` | 193.5 KB | 46.0% | 85.7% |
+| `/fr/careers` | 194.0 KB | 46.0% | 93.4% |
+| `/fr/contact` | 193.4 KB | 46.0% | 97.8% |
+| `/fr/faq` | 194.2 KB | 46.0% | 90.1% |
+| `/fr/pricing` | 193.8 KB | 46.0% | 90.1% |
+| `/fr/products` | 193.7 KB | 46.0% | 89.0% |
+| `/fr/settings` | 195.0 KB | 46.0% | 89.1% |
+| `/fr/team` | 193.7 KB | 46.0% | 87.9% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/tanstack-static-intlayer-compat-lingui-app/bundle/rollup-visualizer.html)
 
@@ -227,31 +227,31 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 201.1 KB | 54.4% | 81.4% |
-| `/en/about` | 200.0 KB | 54.4% | 88.4% |
-| `/en/blog` | 200.1 KB | 54.4% | 84.9% |
-| `/en/careers` | 200.9 KB | 54.4% | 88.4% |
-| `/en/contact` | 200.0 KB | 54.4% | 98.8% |
-| `/en/faq` | 200.8 KB | 54.4% | 88.4% |
-| `/en/pricing` | 200.3 KB | 54.4% | 96.5% |
-| `/en/products` | 200.3 KB | 54.4% | 90.7% |
-| `/en/settings` | 201.7 KB | 54.4% | 94.2% |
-| `/en/team` | 200.4 KB | 54.4% | 88.4% |
+| `/en/` | 198.8 KB | 54.4% | 81.4% |
+| `/en/about` | 197.7 KB | 54.4% | 88.4% |
+| `/en/blog` | 197.8 KB | 54.4% | 84.9% |
+| `/en/careers` | 198.6 KB | 54.4% | 88.4% |
+| `/en/contact` | 197.8 KB | 54.4% | 98.8% |
+| `/en/faq` | 198.5 KB | 54.4% | 88.4% |
+| `/en/pricing` | 198.1 KB | 54.4% | 96.5% |
+| `/en/products` | 198.0 KB | 54.4% | 90.7% |
+| `/en/settings` | 199.5 KB | 54.4% | 94.2% |
+| `/en/team` | 198.2 KB | 54.4% | 88.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 201.1 KB | 45.6% | 84.3% |
-| `/fr/about` | 200.0 KB | 45.6% | 86.3% |
-| `/fr/blog` | 200.1 KB | 45.6% | 87.3% |
-| `/fr/careers` | 200.9 KB | 45.6% | 88.2% |
-| `/fr/contact` | 200.0 KB | 45.6% | 98.0% |
-| `/fr/faq` | 200.8 KB | 45.6% | 91.2% |
-| `/fr/pricing` | 200.3 KB | 45.6% | 90.2% |
-| `/fr/products` | 200.3 KB | 45.6% | 92.2% |
-| `/fr/settings` | 201.7 KB | 45.6% | 93.1% |
-| `/fr/team` | 200.4 KB | 45.6% | 89.2% |
+| `/fr/` | 198.8 KB | 45.6% | 84.3% |
+| `/fr/about` | 197.7 KB | 45.6% | 86.3% |
+| `/fr/blog` | 197.8 KB | 45.6% | 87.3% |
+| `/fr/careers` | 198.6 KB | 45.6% | 88.2% |
+| `/fr/contact` | 197.8 KB | 45.6% | 98.0% |
+| `/fr/faq` | 198.5 KB | 45.6% | 91.2% |
+| `/fr/pricing` | 198.1 KB | 45.6% | 90.2% |
+| `/fr/products` | 198.0 KB | 45.6% | 92.2% |
+| `/fr/settings` | 199.5 KB | 45.6% | 93.1% |
+| `/fr/team` | 198.2 KB | 45.6% | 89.2% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/tanstack-dynamic-intlayer-compat-lingui-app/bundle/rollup-visualizer.html)
 
@@ -530,10 +530,10 @@ _Generated: 2026-11-20_
 
 | Category | Status | Page JS avg (gz) | Locale leak % | Other page content leak % | Comp avg (gz) | E2E reactivity | React Profiler | Page load | Hydration |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Static | ✅ | 195.4 KB | 50.0% | 89.8% | 30.1 KB | 3.5 ms | — | 15.5 ms | 13.0 ms |
-| Dynamic | ✅ | 201.0 KB | 50.0% | 89.8% | 8.9 KB | 11.7 ms | — | 16.7 ms | 17.0 ms |
-| Scoped Static | ↳ Static | 195.4 KB | 50.0% | 89.8% | 30.1 KB | 3.5 ms | — | 15.5 ms | 13.0 ms |
-| Scoped Dynamic | ↳ Dynamic | 201.0 KB | 50.0% | 89.8% | 8.9 KB | 11.7 ms | — | 16.7 ms | 17.0 ms |
+| Static | ✅ | 195.2 KB | 50.0% | 89.8% | 30.2 KB | 3.5 ms | — | 15.5 ms | 13.0 ms |
+| Dynamic | ✅ | 201.2 KB | 50.0% | 89.8% | 8.9 KB | 11.7 ms | — | 16.7 ms | 17.0 ms |
+| Scoped Static | ↳ Static | 195.2 KB | 50.0% | 89.8% | 30.2 KB | 3.5 ms | — | 15.5 ms | 13.0 ms |
+| Scoped Dynamic | ↳ Dynamic | 201.2 KB | 50.0% | 89.8% | 8.9 KB | 11.7 ms | — | 16.7 ms | 17.0 ms |
 
 <details>
 <summary><strong>Static</strong> — per-locale page bundle</summary>
@@ -542,31 +542,31 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 196.1 KB | 54.4% | 81.4% |
-| `/en/about` | 195.0 KB | 54.4% | 88.4% |
-| `/en/blog` | 195.2 KB | 54.4% | 84.9% |
-| `/en/careers` | 195.6 KB | 54.4% | 87.4% |
-| `/en/contact` | 195.2 KB | 54.4% | 98.8% |
-| `/en/faq` | 195.0 KB | 54.4% | 88.4% |
-| `/en/pricing` | 195.3 KB | 54.1% | 95.4% |
-| `/en/products` | 195.1 KB | 54.4% | 90.7% |
-| `/en/settings` | 196.5 KB | 54.4% | 94.2% |
-| `/en/team` | 195.1 KB | 54.4% | 88.4% |
+| `/en/` | 195.9 KB | 54.4% | 81.4% |
+| `/en/about` | 194.8 KB | 54.4% | 88.4% |
+| `/en/blog` | 194.9 KB | 54.4% | 84.9% |
+| `/en/careers` | 195.4 KB | 54.4% | 87.4% |
+| `/en/contact` | 194.9 KB | 54.4% | 98.8% |
+| `/en/faq` | 194.8 KB | 54.4% | 88.4% |
+| `/en/pricing` | 195.0 KB | 54.1% | 95.4% |
+| `/en/products` | 194.9 KB | 54.4% | 90.7% |
+| `/en/settings` | 196.3 KB | 54.4% | 94.2% |
+| `/en/team` | 194.9 KB | 54.4% | 88.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 196.1 KB | 45.6% | 84.5% |
-| `/fr/about` | 195.0 KB | 45.6% | 86.4% |
-| `/fr/blog` | 195.2 KB | 45.6% | 87.4% |
-| `/fr/careers` | 195.6 KB | 45.6% | 87.5% |
-| `/fr/contact` | 195.2 KB | 45.6% | 98.1% |
-| `/fr/faq` | 195.0 KB | 45.6% | 91.3% |
-| `/fr/pricing` | 195.3 KB | 45.4% | 90.4% |
-| `/fr/products` | 195.1 KB | 45.6% | 90.3% |
-| `/fr/settings` | 196.5 KB | 45.6% | 93.2% |
-| `/fr/team` | 195.1 KB | 45.6% | 89.3% |
+| `/fr/` | 195.9 KB | 45.6% | 84.5% |
+| `/fr/about` | 194.8 KB | 45.6% | 86.4% |
+| `/fr/blog` | 194.9 KB | 45.6% | 87.4% |
+| `/fr/careers` | 195.4 KB | 45.6% | 87.5% |
+| `/fr/contact` | 194.9 KB | 45.6% | 98.1% |
+| `/fr/faq` | 194.8 KB | 45.6% | 91.3% |
+| `/fr/pricing` | 195.0 KB | 45.4% | 90.4% |
+| `/fr/products` | 194.9 KB | 45.6% | 90.3% |
+| `/fr/settings` | 196.3 KB | 45.6% | 93.2% |
+| `/fr/team` | 194.9 KB | 45.6% | 89.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/tanstack-static-intlayer-compat-use-intl-app/bundle/rollup-visualizer.html)
 
@@ -599,31 +599,31 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 203.1 KB | 54.4% | 81.4% |
-| `/en/about` | 201.1 KB | 54.4% | 88.4% |
-| `/en/blog` | 200.2 KB | 54.4% | 84.9% |
-| `/en/careers` | 201.2 KB | 54.4% | 87.4% |
-| `/en/contact` | 199.6 KB | 54.4% | 98.8% |
-| `/en/faq` | 200.4 KB | 54.4% | 88.4% |
-| `/en/pricing` | 200.0 KB | 54.1% | 95.4% |
-| `/en/products` | 199.9 KB | 54.4% | 90.7% |
-| `/en/settings` | 202.9 KB | 54.4% | 94.2% |
-| `/en/team` | 200.0 KB | 54.4% | 88.4% |
+| `/en/` | 203.3 KB | 54.4% | 81.4% |
+| `/en/about` | 201.3 KB | 54.4% | 88.4% |
+| `/en/blog` | 200.3 KB | 54.4% | 84.9% |
+| `/en/careers` | 201.3 KB | 54.4% | 87.4% |
+| `/en/contact` | 199.8 KB | 54.4% | 98.8% |
+| `/en/faq` | 200.6 KB | 54.4% | 88.4% |
+| `/en/pricing` | 200.2 KB | 54.1% | 95.4% |
+| `/en/products` | 200.1 KB | 54.4% | 90.7% |
+| `/en/settings` | 203.1 KB | 54.4% | 94.2% |
+| `/en/team` | 200.2 KB | 54.4% | 88.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 203.6 KB | 45.6% | 84.5% |
-| `/fr/about` | 201.4 KB | 45.6% | 86.4% |
-| `/fr/blog` | 200.4 KB | 45.6% | 87.4% |
-| `/fr/careers` | 201.4 KB | 45.6% | 87.5% |
-| `/fr/contact` | 199.7 KB | 45.6% | 98.1% |
-| `/fr/faq` | 200.7 KB | 45.6% | 91.3% |
-| `/fr/pricing` | 200.2 KB | 45.4% | 90.4% |
-| `/fr/products` | 200.1 KB | 45.6% | 90.3% |
-| `/fr/settings` | 203.2 KB | 45.6% | 93.2% |
-| `/fr/team` | 200.3 KB | 45.6% | 89.3% |
+| `/fr/` | 203.8 KB | 45.6% | 84.5% |
+| `/fr/about` | 201.6 KB | 45.6% | 86.4% |
+| `/fr/blog` | 200.6 KB | 45.6% | 87.4% |
+| `/fr/careers` | 201.6 KB | 45.6% | 87.5% |
+| `/fr/contact` | 199.9 KB | 45.6% | 98.1% |
+| `/fr/faq` | 200.9 KB | 45.6% | 91.3% |
+| `/fr/pricing` | 200.4 KB | 45.4% | 90.4% |
+| `/fr/products` | 200.3 KB | 45.6% | 90.3% |
+| `/fr/settings` | 203.3 KB | 45.6% | 93.2% |
+| `/fr/team` | 200.5 KB | 45.6% | 89.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/tanstack-dynamic-intlayer-compat-use-intl-app/bundle/rollup-visualizer.html)
 
@@ -656,31 +656,31 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 196.1 KB | 54.4% | 81.4% |
-| `/en/about` | 195.0 KB | 54.4% | 88.4% |
-| `/en/blog` | 195.2 KB | 54.4% | 84.9% |
-| `/en/careers` | 195.6 KB | 54.4% | 87.4% |
-| `/en/contact` | 195.2 KB | 54.4% | 98.8% |
-| `/en/faq` | 195.0 KB | 54.4% | 88.4% |
-| `/en/pricing` | 195.3 KB | 54.1% | 95.4% |
-| `/en/products` | 195.1 KB | 54.4% | 90.7% |
-| `/en/settings` | 196.5 KB | 54.4% | 94.2% |
-| `/en/team` | 195.1 KB | 54.4% | 88.4% |
+| `/en/` | 195.9 KB | 54.4% | 81.4% |
+| `/en/about` | 194.8 KB | 54.4% | 88.4% |
+| `/en/blog` | 194.9 KB | 54.4% | 84.9% |
+| `/en/careers` | 195.4 KB | 54.4% | 87.4% |
+| `/en/contact` | 194.9 KB | 54.4% | 98.8% |
+| `/en/faq` | 194.8 KB | 54.4% | 88.4% |
+| `/en/pricing` | 195.0 KB | 54.1% | 95.4% |
+| `/en/products` | 194.9 KB | 54.4% | 90.7% |
+| `/en/settings` | 196.3 KB | 54.4% | 94.2% |
+| `/en/team` | 194.9 KB | 54.4% | 88.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 196.1 KB | 45.6% | 84.5% |
-| `/fr/about` | 195.0 KB | 45.6% | 86.4% |
-| `/fr/blog` | 195.2 KB | 45.6% | 87.4% |
-| `/fr/careers` | 195.6 KB | 45.6% | 87.5% |
-| `/fr/contact` | 195.2 KB | 45.6% | 98.1% |
-| `/fr/faq` | 195.0 KB | 45.6% | 91.3% |
-| `/fr/pricing` | 195.3 KB | 45.4% | 90.4% |
-| `/fr/products` | 195.1 KB | 45.6% | 90.3% |
-| `/fr/settings` | 196.5 KB | 45.6% | 93.2% |
-| `/fr/team` | 195.1 KB | 45.6% | 89.3% |
+| `/fr/` | 195.9 KB | 45.6% | 84.5% |
+| `/fr/about` | 194.8 KB | 45.6% | 86.4% |
+| `/fr/blog` | 194.9 KB | 45.6% | 87.4% |
+| `/fr/careers` | 195.4 KB | 45.6% | 87.5% |
+| `/fr/contact` | 194.9 KB | 45.6% | 98.1% |
+| `/fr/faq` | 194.8 KB | 45.6% | 91.3% |
+| `/fr/pricing` | 195.0 KB | 45.4% | 90.4% |
+| `/fr/products` | 194.9 KB | 45.6% | 90.3% |
+| `/fr/settings` | 196.3 KB | 45.6% | 93.2% |
+| `/fr/team` | 194.9 KB | 45.6% | 89.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/tanstack-static-intlayer-compat-use-intl-app/bundle/rollup-visualizer.html)
 
@@ -713,31 +713,31 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 203.1 KB | 54.4% | 81.4% |
-| `/en/about` | 201.1 KB | 54.4% | 88.4% |
-| `/en/blog` | 200.2 KB | 54.4% | 84.9% |
-| `/en/careers` | 201.2 KB | 54.4% | 87.4% |
-| `/en/contact` | 199.6 KB | 54.4% | 98.8% |
-| `/en/faq` | 200.4 KB | 54.4% | 88.4% |
-| `/en/pricing` | 200.0 KB | 54.1% | 95.4% |
-| `/en/products` | 199.9 KB | 54.4% | 90.7% |
-| `/en/settings` | 202.9 KB | 54.4% | 94.2% |
-| `/en/team` | 200.0 KB | 54.4% | 88.4% |
+| `/en/` | 203.3 KB | 54.4% | 81.4% |
+| `/en/about` | 201.3 KB | 54.4% | 88.4% |
+| `/en/blog` | 200.3 KB | 54.4% | 84.9% |
+| `/en/careers` | 201.3 KB | 54.4% | 87.4% |
+| `/en/contact` | 199.8 KB | 54.4% | 98.8% |
+| `/en/faq` | 200.6 KB | 54.4% | 88.4% |
+| `/en/pricing` | 200.2 KB | 54.1% | 95.4% |
+| `/en/products` | 200.1 KB | 54.4% | 90.7% |
+| `/en/settings` | 203.1 KB | 54.4% | 94.2% |
+| `/en/team` | 200.2 KB | 54.4% | 88.4% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 203.6 KB | 45.6% | 84.5% |
-| `/fr/about` | 201.4 KB | 45.6% | 86.4% |
-| `/fr/blog` | 200.4 KB | 45.6% | 87.4% |
-| `/fr/careers` | 201.4 KB | 45.6% | 87.5% |
-| `/fr/contact` | 199.7 KB | 45.6% | 98.1% |
-| `/fr/faq` | 200.7 KB | 45.6% | 91.3% |
-| `/fr/pricing` | 200.2 KB | 45.4% | 90.4% |
-| `/fr/products` | 200.1 KB | 45.6% | 90.3% |
-| `/fr/settings` | 203.2 KB | 45.6% | 93.2% |
-| `/fr/team` | 200.3 KB | 45.6% | 89.3% |
+| `/fr/` | 203.8 KB | 45.6% | 84.5% |
+| `/fr/about` | 201.6 KB | 45.6% | 86.4% |
+| `/fr/blog` | 200.6 KB | 45.6% | 87.4% |
+| `/fr/careers` | 201.6 KB | 45.6% | 87.5% |
+| `/fr/contact` | 199.9 KB | 45.6% | 98.1% |
+| `/fr/faq` | 200.9 KB | 45.6% | 91.3% |
+| `/fr/pricing` | 200.4 KB | 45.4% | 90.4% |
+| `/fr/products` | 200.3 KB | 45.6% | 90.3% |
+| `/fr/settings` | 203.3 KB | 45.6% | 93.2% |
+| `/fr/team` | 200.5 KB | 45.6% | 89.3% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/tanstack-dynamic-intlayer-compat-use-intl-app/bundle/rollup-visualizer.html)
 
@@ -3345,31 +3345,31 @@ _Generated: 2026-11-20_
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/en/` | 125.1 KB | — | 76.8% |
-| `/en/about` | 124.3 KB | — | 85.5% |
-| `/en/blog` | 124.4 KB | — | 98.6% |
-| `/en/careers` | 124.8 KB | — | 91.4% |
-| `/en/contact` | 124.5 KB | — | 98.6% |
-| `/en/faq` | 124.4 KB | — | 85.5% |
-| `/en/pricing` | 124.5 KB | — | 94.3% |
-| `/en/products` | 124.4 KB | — | 88.4% |
-| `/en/settings` | 125.8 KB | — | 92.8% |
-| `/en/team` | 124.3 KB | — | 85.5% |
+| `/en/` | 125.1 KB | — | 80.2% |
+| `/en/about` | 124.3 KB | — | 87.7% |
+| `/en/blog` | 124.4 KB | — | 84.0% |
+| `/en/careers` | 124.8 KB | — | 92.7% |
+| `/en/contact` | 124.5 KB | — | 98.8% |
+| `/en/faq` | 124.4 KB | — | 87.7% |
+| `/en/pricing` | 124.5 KB | — | 95.1% |
+| `/en/products` | 124.4 KB | — | 90.1% |
+| `/en/settings` | 125.8 KB | — | 93.8% |
+| `/en/team` | 124.3 KB | — | 87.7% |
 
 **Locale: `fr`**
 
 | Page | JS (gz) | Locale leak % | Page leak % |
 | :--- | ---: | ---: | ---: |
-| `/fr/` | 125.9 KB | — | 82.8% |
-| `/fr/about` | 125.1 KB | — | 84.9% |
-| `/fr/blog` | 125.2 KB | — | 86.0% |
-| `/fr/careers` | 125.6 KB | — | 93.6% |
-| `/fr/contact` | 125.3 KB | — | 100.0% |
-| `/fr/faq` | 125.2 KB | — | 90.3% |
-| `/fr/pricing` | 125.4 KB | — | 90.4% |
-| `/fr/products` | 125.2 KB | — | 89.2% |
-| `/fr/settings` | 126.6 KB | — | 92.5% |
-| `/fr/team` | 125.1 KB | — | 88.2% |
+| `/fr/` | 125.9 KB | — | 82.4% |
+| `/fr/about` | 125.1 KB | — | 84.6% |
+| `/fr/blog` | 125.2 KB | — | 85.7% |
+| `/fr/careers` | 125.6 KB | — | 98.9% |
+| `/fr/contact` | 125.3 KB | — | 97.8% |
+| `/fr/faq` | 125.2 KB | — | 90.1% |
+| `/fr/pricing` | 125.4 KB | — | 90.2% |
+| `/fr/products` | 125.2 KB | — | 89.0% |
+| `/fr/settings` | 126.6 KB | — | 92.3% |
+| `/fr/team` | 125.1 KB | — | 87.9% |
 
 **Bundle link:** [View bundle visualizer](https://htmlpreview.github.io/?https://github.com/intlayer-org/benchmark-i18n/blob/main/results/tanstack-scoped-dynamic-wuchale-app/bundle/rollup-visualizer.html)
 

@@ -1,6 +1,20 @@
 {
-  "timestamp": "2026-09-28T00:54:12.782Z",
+  "timestamp": "2026-12-05T04:39:30.286Z",
   "packageName": "vite-solid-primitives-i18n-static",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@solid-primitives/i18n": "2.2.1",
+    "@solidjs/router": "1.0.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "26.4.1",
+    "bun": "1.4.2",
+    "solid-js": "1.9.15",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vite-plugin-solid": "2.11.14"
+  },
   "summary": {
     "totalComponents": 60,
     "totalUnminifiedBytes": 13047070,
@@ -385,14 +399,6 @@
       "minifiedGzipBytes": 63319
     },
     {
-      "name": "TeamHeader.tsx",
-      "category": "pages",
-      "unminifiedBytes": 216715,
-      "unminifiedGzipBytes": 63616,
-      "minifiedBytes": 210124,
-      "minifiedGzipBytes": 63288
-    },
-    {
       "name": "BlogHeader.tsx",
       "category": "pages",
       "unminifiedBytes": 216715,
@@ -402,7 +408,7 @@
     },
     {
       "name": "TeamHeader.tsx",
-      "category": "team",
+      "category": "pages",
       "unminifiedBytes": 216715,
       "unminifiedGzipBytes": 63616,
       "minifiedBytes": 210124,
@@ -413,6 +419,14 @@
       "category": "blog",
       "unminifiedBytes": 216715,
       "unminifiedGzipBytes": 63617,
+      "minifiedBytes": 210124,
+      "minifiedGzipBytes": 63288
+    },
+    {
+      "name": "TeamHeader.tsx",
+      "category": "team",
+      "unminifiedBytes": 216715,
+      "unminifiedGzipBytes": 63616,
       "minifiedBytes": 210124,
       "minifiedGzipBytes": 63288
     },

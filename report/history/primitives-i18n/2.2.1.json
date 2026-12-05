@@ -2,7 +2,7 @@
   "library": "primitives-i18n",
   "package": "@solid-primitives/i18n",
   "version": "2.2.1",
-  "updatedAt": "2026-09-28T00:54:13.488Z",
+  "updatedAt": "2026-12-05T04:39:30.774Z",
   "frameworks": {
     "vite-solid": {
       "global": {
@@ -13,8 +13,7 @@
           "solid-js": "1.9.15",
           "vite": "8.2.2"
         },
-        "measuredAt": "2026-09-28T00:54:13.488Z",
-        "inferredFrom": "bun.lock@a9c0b413",
+        "measuredAt": "2026-12-05T04:39:30.774Z",
         "libSize": {
           "status": "ok",
           "gzip": 602,
@@ -30,8 +29,8 @@
           "vite": "8.2.2"
         },
         "measuredAt": {
-          "pageBundle": "2026-09-28T00:54:01.554Z",
-          "components": "2026-09-28T00:54:12.782Z"
+          "pageBundle": "2026-12-05T04:39:23.069Z",
+          "components": "2026-12-05T04:39:30.286Z"
         },
         "overallStatus": "partial",
         "pageBundle": {
@@ -361,10 +360,6 @@
           "pageLeakAvgPct": 90.00000000000001,
           "otherPageContentLeakAvgPct": 90.00000000000001
         },
-        "inferredFrom": {
-          "pageBundle": "bun.lock@a9c0b413",
-          "components": "bun.lock@a9c0b413"
-        },
         "components": {
           "status": "ok",
           "gzipMin": 62888,
@@ -573,20 +568,20 @@
               "unminifiedGzip": 63639
             },
             {
-              "name": "TeamHeader.tsx",
-              "category": "pages",
-              "minifiedGzip": 63288,
-              "minified": 210124,
-              "unminified": 216715,
-              "unminifiedGzip": 63616
-            },
-            {
               "name": "BlogHeader.tsx",
               "category": "pages",
               "minifiedGzip": 63288,
               "minified": 210124,
               "unminified": 216715,
               "unminifiedGzip": 63617
+            },
+            {
+              "name": "TeamHeader.tsx",
+              "category": "pages",
+              "minifiedGzip": 63288,
+              "minified": 210124,
+              "unminified": 216715,
+              "unminifiedGzip": 63616
             },
             {
               "name": "FAQHeader.tsx",

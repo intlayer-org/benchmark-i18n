@@ -1,20 +1,37 @@
 {
-  "timestamp": "2026-09-26T22:30:39.270Z",
+  "timestamp": "2026-12-05T04:36:58.095Z",
   "packageName": "vite-vue-i18n-static",
+  "packages": {
+    "@intlify/unplugin-vue-i18n": "11.1.2",
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "26.4.1",
+    "@vitejs/plugin-vue": "6.0.8",
+    "@vue/tsconfig": "0.9.1",
+    "lucide-vue-next": "1.0.0",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vue": "3.5.42",
+    "vue-i18n": "11.4.0",
+    "vue-router": "5.3.1"
+  },
   "summary": {
     "totalComponents": 60,
-    "totalUnminifiedBytes": 37067254,
-    "totalMinifiedBytes": 31619585,
-    "totalGzipBytes": 6436262
+    "totalUnminifiedBytes": 37067292,
+    "totalMinifiedBytes": 31619621,
+    "totalGzipBytes": 6436283
   },
   "components": [
     {
       "name": "Layout.vue",
       "category": "Shared",
-      "unminifiedBytes": 631218,
-      "unminifiedGzipBytes": 117433,
-      "minifiedBytes": 536590,
-      "minifiedGzipBytes": 110016
+      "unminifiedBytes": 631256,
+      "unminifiedGzipBytes": 117447,
+      "minifiedBytes": 536626,
+      "minifiedGzipBytes": 110037
     },
     {
       "name": "Header.vue",
@@ -417,14 +434,6 @@
       "minifiedGzipBytes": 107024
     },
     {
-      "name": "TeamHeader.vue",
-      "category": "pages",
-      "unminifiedBytes": 616590,
-      "unminifiedGzipBytes": 113543,
-      "minifiedBytes": 526061,
-      "minifiedGzipBytes": 107025
-    },
-    {
       "name": "BlogHeader.vue",
       "category": "pages",
       "unminifiedBytes": 616590,
@@ -434,7 +443,7 @@
     },
     {
       "name": "TeamHeader.vue",
-      "category": "team",
+      "category": "pages",
       "unminifiedBytes": 616590,
       "unminifiedGzipBytes": 113543,
       "minifiedBytes": 526061,
@@ -445,6 +454,14 @@
       "category": "blog",
       "unminifiedBytes": 616590,
       "unminifiedGzipBytes": 113542,
+      "minifiedBytes": 526061,
+      "minifiedGzipBytes": 107025
+    },
+    {
+      "name": "TeamHeader.vue",
+      "category": "team",
+      "unminifiedBytes": 616590,
+      "unminifiedGzipBytes": 113543,
       "minifiedBytes": 526061,
       "minifiedGzipBytes": 107025
     },

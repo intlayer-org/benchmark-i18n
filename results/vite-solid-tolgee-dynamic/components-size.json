@@ -1,6 +1,20 @@
 {
-  "timestamp": "2026-09-28T00:54:57.678Z",
+  "timestamp": "2026-12-05T04:36:24.698Z",
   "packageName": "vite-solid-tolgee-dynamic",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@solidjs/router": "1.0.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tolgee/web": "7.2.1",
+    "@types/node": "26.4.1",
+    "bun": "1.4.2",
+    "solid-js": "1.9.15",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vite-plugin-solid": "2.11.14"
+  },
   "summary": {
     "totalComponents": 60,
     "totalUnminifiedBytes": 5115736,
@@ -401,14 +415,6 @@
       "minifiedGzipBytes": 20384
     },
     {
-      "name": "BlogHeader.tsx",
-      "category": "pages",
-      "unminifiedBytes": 84225,
-      "unminifiedGzipBytes": 24009,
-      "minifiedBytes": 60501,
-      "minifiedGzipBytes": 20384
-    },
-    {
       "name": "PricingHeader.tsx",
       "category": "pages",
       "unminifiedBytes": 84216,
@@ -418,7 +424,7 @@
     },
     {
       "name": "BlogHeader.tsx",
-      "category": "blog",
+      "category": "pages",
       "unminifiedBytes": 84225,
       "unminifiedGzipBytes": 24009,
       "minifiedBytes": 60501,
@@ -431,6 +437,14 @@
       "unminifiedGzipBytes": 24025,
       "minifiedBytes": 60501,
       "minifiedGzipBytes": 20406
+    },
+    {
+      "name": "BlogHeader.tsx",
+      "category": "blog",
+      "unminifiedBytes": 84225,
+      "unminifiedGzipBytes": 24009,
+      "minifiedBytes": 60501,
+      "minifiedGzipBytes": 20384
     },
     {
       "name": "TeamHeader.tsx",

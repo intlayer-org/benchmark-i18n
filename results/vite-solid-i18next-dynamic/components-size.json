@@ -1,6 +1,23 @@
 {
-  "timestamp": "2026-09-28T00:47:33.643Z",
+  "timestamp": "2026-12-05T04:38:11.181Z",
   "packageName": "vite-solid-i18next-dynamic",
+  "packages": {
+    "@mbarzda/solid-i18next": "1.4.1",
+    "@playwright/test": "1.63.0",
+    "@solidjs/router": "1.0.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "26.4.1",
+    "bun": "1.4.2",
+    "i18next": "26.4.2",
+    "i18next-browser-languagedetector": "8.2.1",
+    "i18next-resources-to-backend": "1.2.3",
+    "solid-js": "1.9.15",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vite-plugin-solid": "2.11.14"
+  },
   "summary": {
     "totalComponents": 60,
     "totalUnminifiedBytes": 5899067,
@@ -401,14 +418,6 @@
       "minifiedGzipBytes": 22982
     },
     {
-      "name": "BlogHeader.tsx",
-      "category": "pages",
-      "unminifiedBytes": 97282,
-      "unminifiedGzipBytes": 26687,
-      "minifiedBytes": 73950,
-      "minifiedGzipBytes": 22984
-    },
-    {
       "name": "PricingHeader.tsx",
       "category": "pages",
       "unminifiedBytes": 97273,
@@ -418,7 +427,7 @@
     },
     {
       "name": "BlogHeader.tsx",
-      "category": "blog",
+      "category": "pages",
       "unminifiedBytes": 97282,
       "unminifiedGzipBytes": 26687,
       "minifiedBytes": 73950,
@@ -431,6 +440,14 @@
       "unminifiedGzipBytes": 26708,
       "minifiedBytes": 73950,
       "minifiedGzipBytes": 23003
+    },
+    {
+      "name": "BlogHeader.tsx",
+      "category": "blog",
+      "unminifiedBytes": 97282,
+      "unminifiedGzipBytes": 26687,
+      "minifiedBytes": 73950,
+      "minifiedGzipBytes": 22984
     },
     {
       "name": "SettingsFooter.tsx",

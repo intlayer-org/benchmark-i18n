@@ -6,8 +6,8 @@
   "versions": [
     {
       "version": "4.14.2",
-      "updatedAt": "2026-09-28T00:52:02.992Z",
-      "inferred": true,
+      "updatedAt": "2026-12-05T04:39:04.675Z",
+      "inferred": false,
       "global": {
         "version": "4.14.2",
         "libSize": {

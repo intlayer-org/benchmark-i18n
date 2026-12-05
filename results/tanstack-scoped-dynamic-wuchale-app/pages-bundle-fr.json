@@ -1,18 +1,44 @@
 {
   "app": "tanstack-scoped-dynamic-wuchale-app",
   "locale": "fr",
-  "timestamp": "2026-09-28T00:47:34.672Z",
+  "timestamp": "2026-12-05T04:34:25.239Z",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tanstack/react-router": "1.170.33",
+    "@tanstack/react-router-ssr-query": "1.167.2",
+    "@tanstack/react-start": "1.168.50",
+    "@tanstack/router-plugin": "1.168.36",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "@wuchale/jsx": "0.13.0",
+    "bun": "1.4.2",
+    "jsdom": "30.0.1",
+    "lucide-react": "1.43.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "wuchale": "0.26.6"
+  },
   "fingerprintCounts": {
     "locale": {
-      "en": 87,
-      "fr": 99
+      "en": 88,
+      "fr": 97
     },
     "page": {
       "home": 24,
       "about": 14,
       "blog": 13,
-      "careers": 6,
-      "contact": 1,
+      "careers": 1,
+      "contact": 3,
       "faq": 9,
       "pricing": 9,
       "products": 10,
@@ -49,15 +75,15 @@
           "type": "css"
         },
         {
-          "url": "/assets/_locale-BeY1P1Bj.js",
-          "size": 1240,
-          "gzipSize": 466,
-          "type": "js"
-        },
-        {
           "url": "/assets/route-U3KZQMew.js",
           "size": 71,
           "gzipSize": 86,
+          "type": "js"
+        },
+        {
+          "url": "/assets/_locale-BeY1P1Bj.js",
+          "size": 1240,
+          "gzipSize": 466,
           "type": "js"
         },
         {
@@ -103,7 +129,7 @@
           "found": []
         },
         "fr": {
-          "count": 94,
+          "count": 92,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -151,10 +177,8 @@
             "les react server components introduisent de nouveaux modèles pour l'internationalisation. nous explorons les implications et les meilleures pratiques.",
             "méthodologie du benchmark : comment nous testons",
             "un regard transparent sur notre méthodologie de benchmark, incluant les environnements de test, les méthodes statistiques et la reproductibilité.",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite.",
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie",
             "tout ce que vous devez savoir sur le projet i18n benchmark.",
             "qu'est-ce que i18n benchmark ?",
             "comment les benchmarks sont-ils menés ?",
@@ -263,18 +287,17 @@
           ]
         },
         "careers": {
-          "count": 5,
+          "count": 1,
           "found": [
-            "from anywhere in the world",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite."
+            "from anywhere in the world"
           ]
         },
         "contact": {
-          "count": 0,
-          "found": []
+          "count": 2,
+          "found": [
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie"
+          ]
         },
         "faq": {
           "count": 9,
@@ -347,27 +370,27 @@
           ]
         }
       },
-      "pageLeakagePercent": 82.79569892473118
+      "pageLeakagePercent": 82.41758241758241
     },
     {
       "path": "/fr/about",
       "page": "about",
       "locale": "fr",
       "totalSize": 437782,
-      "totalGzipSize": 135947,
+      "totalGzipSize": 135946,
       "jsSize": 406422,
       "jsGzipSize": 128127,
       "cssSize": 23682,
       "cssGzipSize": 5010,
       "htmlSize": 7678,
-      "htmlGzipSize": 2810,
+      "htmlGzipSize": 2809,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/fr/about",
           "size": 7678,
-          "gzipSize": 2810,
+          "gzipSize": 2809,
           "type": "html"
         },
         {
@@ -377,15 +400,15 @@
           "type": "css"
         },
         {
-          "url": "/assets/about-GS1bpTLv.js",
-          "size": 997,
-          "gzipSize": 429,
-          "type": "js"
-        },
-        {
           "url": "/assets/route-U3KZQMew.js",
           "size": 71,
           "gzipSize": 86,
+          "type": "js"
+        },
+        {
+          "url": "/assets/about-GS1bpTLv.js",
+          "size": 997,
+          "gzipSize": 429,
           "type": "js"
         },
         {
@@ -425,7 +448,7 @@
           "found": []
         },
         "fr": {
-          "count": 94,
+          "count": 92,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -473,10 +496,8 @@
             "les react server components introduisent de nouveaux modèles pour l'internationalisation. nous explorons les implications et les meilleures pratiques.",
             "méthodologie du benchmark : comment nous testons",
             "un regard transparent sur notre méthodologie de benchmark, incluant les environnements de test, les méthodes statistiques et la reproductibilité.",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite.",
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie",
             "tout ce que vous devez savoir sur le projet i18n benchmark.",
             "qu'est-ce que i18n benchmark ?",
             "comment les benchmarks sont-ils menés ?",
@@ -585,18 +606,17 @@
           ]
         },
         "careers": {
-          "count": 5,
+          "count": 1,
           "found": [
-            "from anywhere in the world",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite."
+            "from anywhere in the world"
           ]
         },
         "contact": {
-          "count": 0,
-          "found": []
+          "count": 2,
+          "found": [
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie"
+          ]
         },
         "faq": {
           "count": 9,
@@ -669,7 +689,7 @@
           ]
         }
       },
-      "pageLeakagePercent": 84.94623655913979
+      "pageLeakagePercent": 84.61538461538461
     },
     {
       "path": "/fr/blog",
@@ -693,12 +713,6 @@
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
-          "type": "css"
-        },
-        {
           "url": "/assets/route-U3KZQMew.js",
           "size": 71,
           "gzipSize": 86,
@@ -711,9 +725,21 @@
           "type": "js"
         },
         {
+          "url": "/assets/styles-CPQOGQ5n.css",
+          "size": 23682,
+          "gzipSize": 5010,
+          "type": "css"
+        },
+        {
           "url": "/assets/index-C_s9vNJt.js",
           "size": 389025,
           "gzipSize": 120810,
+          "type": "js"
+        },
+        {
+          "url": "/assets/BlogHeader-Bi6INnG2.js",
+          "size": 360,
+          "gzipSize": 252,
           "type": "js"
         },
         {
@@ -729,12 +755,6 @@
           "type": "js"
         },
         {
-          "url": "/assets/BlogHeader-Bi6INnG2.js",
-          "size": 360,
-          "gzipSize": 252,
-          "type": "js"
-        },
-        {
           "url": "/assets/BlogList-ViQr9QKj.js",
           "size": 1175,
           "gzipSize": 496,
@@ -747,7 +767,7 @@
           "found": []
         },
         "fr": {
-          "count": 94,
+          "count": 92,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -795,10 +815,8 @@
             "les react server components introduisent de nouveaux modèles pour l'internationalisation. nous explorons les implications et les meilleures pratiques.",
             "méthodologie du benchmark : comment nous testons",
             "un regard transparent sur notre méthodologie de benchmark, incluant les environnements de test, les méthodes statistiques et la reproductibilité.",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite.",
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie",
             "tout ce que vous devez savoir sur le projet i18n benchmark.",
             "qu'est-ce que i18n benchmark ?",
             "comment les benchmarks sont-ils menés ?",
@@ -907,18 +925,17 @@
           ]
         },
         "careers": {
-          "count": 5,
+          "count": 1,
           "found": [
-            "from anywhere in the world",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite."
+            "from anywhere in the world"
           ]
         },
         "contact": {
-          "count": 0,
-          "found": []
+          "count": 2,
+          "found": [
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie"
+          ]
         },
         "faq": {
           "count": 9,
@@ -991,7 +1008,7 @@
           ]
         }
       },
-      "pageLeakagePercent": 86.02150537634408
+      "pageLeakagePercent": 85.71428571428571
     },
     {
       "path": "/fr/careers",
@@ -1045,15 +1062,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/CareersHeader-CZm39JsH.js",
-          "size": 360,
-          "gzipSize": 253,
-          "type": "js"
-        },
-        {
           "url": "/assets/MockBanner-Dont1V25.js",
           "size": 240,
           "gzipSize": 202,
+          "type": "js"
+        },
+        {
+          "url": "/assets/CareersHeader-CZm39JsH.js",
+          "size": 360,
+          "gzipSize": 253,
           "type": "js"
         },
         {
@@ -1071,11 +1088,13 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 0,
-          "found": []
+          "count": 1,
+          "found": [
+            "20% time for oss contributions"
+          ]
         },
         "fr": {
-          "count": 94,
+          "count": 92,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -1123,10 +1142,8 @@
             "les react server components introduisent de nouveaux modèles pour l'internationalisation. nous explorons les implications et les meilleures pratiques.",
             "méthodologie du benchmark : comment nous testons",
             "un regard transparent sur notre méthodologie de benchmark, incluant les environnements de test, les méthodes statistiques et la reproductibilité.",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite.",
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie",
             "tout ce que vous devez savoir sur le projet i18n benchmark.",
             "qu'est-ce que i18n benchmark ?",
             "comment les benchmarks sont-ils menés ?",
@@ -1174,7 +1191,7 @@
           ]
         }
       },
-      "localeLeakagePercent": 0,
+      "localeLeakagePercent": 1.0752688172043012,
       "pageLeakage": {
         "home": {
           "count": 16,
@@ -1235,19 +1252,17 @@
           ]
         },
         "careers": {
-          "count": 6,
+          "count": 1,
           "found": [
-            "from anywhere in the world",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "20% time for oss contributions",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite."
+            "from anywhere in the world"
           ]
         },
         "contact": {
-          "count": 0,
-          "found": []
+          "count": 2,
+          "found": [
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie"
+          ]
         },
         "faq": {
           "count": 9,
@@ -1320,40 +1335,40 @@
           ]
         }
       },
-      "pageLeakagePercent": 93.61702127659575
+      "pageLeakagePercent": 98.9010989010989
     },
     {
       "path": "/fr/contact",
       "page": "contact",
       "locale": "fr",
       "totalSize": 439078,
-      "totalGzipSize": 136317,
+      "totalGzipSize": 136318,
       "jsSize": 407449,
       "jsGzipSize": 128356,
       "cssSize": 23682,
       "cssGzipSize": 5010,
       "htmlSize": 7947,
-      "htmlGzipSize": 2951,
+      "htmlGzipSize": 2952,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/fr/contact",
           "size": 7947,
-          "gzipSize": 2951,
+          "gzipSize": 2952,
           "type": "html"
-        },
-        {
-          "url": "/assets/route-U3KZQMew.js",
-          "size": 71,
-          "gzipSize": 86,
-          "type": "js"
         },
         {
           "url": "/assets/styles-CPQOGQ5n.css",
           "size": 23682,
           "gzipSize": 5010,
           "type": "css"
+        },
+        {
+          "url": "/assets/route-U3KZQMew.js",
+          "size": 71,
+          "gzipSize": 86,
+          "type": "js"
         },
         {
           "url": "/assets/contact-DIRWQyCd.js",
@@ -1398,7 +1413,7 @@
           "found": []
         },
         "fr": {
-          "count": 94,
+          "count": 92,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -1446,10 +1461,8 @@
             "les react server components introduisent de nouveaux modèles pour l'internationalisation. nous explorons les implications et les meilleures pratiques.",
             "méthodologie du benchmark : comment nous testons",
             "un regard transparent sur notre méthodologie de benchmark, incluant les environnements de test, les méthodes statistiques et la reproductibilité.",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite.",
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie",
             "tout ce que vous devez savoir sur le projet i18n benchmark.",
             "qu'est-ce que i18n benchmark ?",
             "comment les benchmarks sont-ils menés ?",
@@ -1558,18 +1571,17 @@
           ]
         },
         "careers": {
-          "count": 5,
+          "count": 1,
           "found": [
-            "from anywhere in the world",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite."
+            "from anywhere in the world"
           ]
         },
         "contact": {
-          "count": 0,
-          "found": []
+          "count": 2,
+          "found": [
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie"
+          ]
         },
         "faq": {
           "count": 9,
@@ -1642,7 +1654,7 @@
           ]
         }
       },
-      "pageLeakagePercent": 100
+      "pageLeakagePercent": 97.8021978021978
     },
     {
       "path": "/fr/faq",
@@ -1666,16 +1678,16 @@
           "type": "html"
         },
         {
-          "url": "/assets/route-U3KZQMew.js",
-          "size": 71,
-          "gzipSize": 86,
-          "type": "js"
-        },
-        {
           "url": "/assets/styles-CPQOGQ5n.css",
           "size": 23682,
           "gzipSize": 5010,
           "type": "css"
+        },
+        {
+          "url": "/assets/route-U3KZQMew.js",
+          "size": 71,
+          "gzipSize": 86,
+          "type": "js"
         },
         {
           "url": "/assets/faq-DbmZzHCM.js",
@@ -1720,7 +1732,7 @@
           "found": []
         },
         "fr": {
-          "count": 94,
+          "count": 92,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -1768,10 +1780,8 @@
             "les react server components introduisent de nouveaux modèles pour l'internationalisation. nous explorons les implications et les meilleures pratiques.",
             "méthodologie du benchmark : comment nous testons",
             "un regard transparent sur notre méthodologie de benchmark, incluant les environnements de test, les méthodes statistiques et la reproductibilité.",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite.",
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie",
             "tout ce que vous devez savoir sur le projet i18n benchmark.",
             "qu'est-ce que i18n benchmark ?",
             "comment les benchmarks sont-ils menés ?",
@@ -1880,18 +1890,17 @@
           ]
         },
         "careers": {
-          "count": 5,
+          "count": 1,
           "found": [
-            "from anywhere in the world",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite."
+            "from anywhere in the world"
           ]
         },
         "contact": {
-          "count": 0,
-          "found": []
+          "count": 2,
+          "found": [
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie"
+          ]
         },
         "faq": {
           "count": 9,
@@ -1964,34 +1973,34 @@
           ]
         }
       },
-      "pageLeakagePercent": 90.32258064516128
+      "pageLeakagePercent": 90.10989010989012
     },
     {
       "path": "/fr/pricing",
       "page": "pricing",
       "locale": "fr",
       "totalSize": 440114,
-      "totalGzipSize": 136335,
+      "totalGzipSize": 136336,
       "jsSize": 406675,
       "jsGzipSize": 128366,
       "cssSize": 23682,
       "cssGzipSize": 5010,
       "htmlSize": 9757,
-      "htmlGzipSize": 2959,
+      "htmlGzipSize": 2960,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/fr/pricing",
           "size": 9757,
-          "gzipSize": 2959,
+          "gzipSize": 2960,
           "type": "html"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
-          "type": "css"
+          "url": "/assets/route-U3KZQMew.js",
+          "size": 71,
+          "gzipSize": 86,
+          "type": "js"
         },
         {
           "url": "/assets/pricing-D91nZ2RV.js",
@@ -2000,10 +2009,10 @@
           "type": "js"
         },
         {
-          "url": "/assets/route-U3KZQMew.js",
-          "size": 71,
-          "gzipSize": 86,
-          "type": "js"
+          "url": "/assets/styles-CPQOGQ5n.css",
+          "size": 23682,
+          "gzipSize": 5010,
+          "type": "css"
         },
         {
           "url": "/assets/index-C_s9vNJt.js",
@@ -2042,7 +2051,7 @@
           "found": []
         },
         "fr": {
-          "count": 94,
+          "count": 92,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -2090,10 +2099,8 @@
             "les react server components introduisent de nouveaux modèles pour l'internationalisation. nous explorons les implications et les meilleures pratiques.",
             "méthodologie du benchmark : comment nous testons",
             "un regard transparent sur notre méthodologie de benchmark, incluant les environnements de test, les méthodes statistiques et la reproductibilité.",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite.",
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie",
             "tout ce que vous devez savoir sur le projet i18n benchmark.",
             "qu'est-ce que i18n benchmark ?",
             "comment les benchmarks sont-ils menés ?",
@@ -2202,18 +2209,17 @@
           ]
         },
         "careers": {
-          "count": 5,
+          "count": 1,
           "found": [
-            "from anywhere in the world",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite."
+            "from anywhere in the world"
           ]
         },
         "contact": {
-          "count": 0,
-          "found": []
+          "count": 2,
+          "found": [
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie"
+          ]
         },
         "faq": {
           "count": 9,
@@ -2287,27 +2293,27 @@
           ]
         }
       },
-      "pageLeakagePercent": 90.42553191489363
+      "pageLeakagePercent": 90.21739130434783
     },
     {
       "path": "/fr/products",
       "page": "products",
       "locale": "fr",
       "totalSize": 439113,
-      "totalGzipSize": 136041,
+      "totalGzipSize": 136040,
       "jsSize": 406217,
       "jsGzipSize": 128188,
       "cssSize": 23682,
       "cssGzipSize": 5010,
       "htmlSize": 9214,
-      "htmlGzipSize": 2843,
+      "htmlGzipSize": 2842,
       "fileCount": 9,
       "jsFileCount": 7,
       "bundleFiles": [
         {
           "url": "/fr/products",
           "size": 9214,
-          "gzipSize": 2843,
+          "gzipSize": 2842,
           "type": "html"
         },
         {
@@ -2317,16 +2323,16 @@
           "type": "js"
         },
         {
-          "url": "/assets/styles-CPQOGQ5n.css",
-          "size": 23682,
-          "gzipSize": 5010,
-          "type": "css"
-        },
-        {
           "url": "/assets/products-BDbBcsO2.js",
           "size": 802,
           "gzipSize": 411,
           "type": "js"
+        },
+        {
+          "url": "/assets/styles-CPQOGQ5n.css",
+          "size": 23682,
+          "gzipSize": 5010,
+          "type": "css"
         },
         {
           "url": "/assets/index-C_s9vNJt.js",
@@ -2365,7 +2371,7 @@
           "found": []
         },
         "fr": {
-          "count": 94,
+          "count": 92,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -2413,10 +2419,8 @@
             "les react server components introduisent de nouveaux modèles pour l'internationalisation. nous explorons les implications et les meilleures pratiques.",
             "méthodologie du benchmark : comment nous testons",
             "un regard transparent sur notre méthodologie de benchmark, incluant les environnements de test, les méthodes statistiques et la reproductibilité.",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite.",
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie",
             "tout ce que vous devez savoir sur le projet i18n benchmark.",
             "qu'est-ce que i18n benchmark ?",
             "comment les benchmarks sont-ils menés ?",
@@ -2525,18 +2529,17 @@
           ]
         },
         "careers": {
-          "count": 5,
+          "count": 1,
           "found": [
-            "from anywhere in the world",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite."
+            "from anywhere in the world"
           ]
         },
         "contact": {
-          "count": 0,
-          "found": []
+          "count": 2,
+          "found": [
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie"
+          ]
         },
         "faq": {
           "count": 9,
@@ -2609,27 +2612,27 @@
           ]
         }
       },
-      "pageLeakagePercent": 89.24731182795699
+      "pageLeakagePercent": 89.01098901098901
     },
     {
       "path": "/fr/settings",
       "page": "settings",
       "locale": "fr",
       "totalSize": 443572,
-      "totalGzipSize": 137743,
+      "totalGzipSize": 137744,
       "jsSize": 410490,
       "jsGzipSize": 129609,
       "cssSize": 23682,
       "cssGzipSize": 5010,
       "htmlSize": 9400,
-      "htmlGzipSize": 3124,
+      "htmlGzipSize": 3125,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/fr/settings",
           "size": 9400,
-          "gzipSize": 3124,
+          "gzipSize": 3125,
           "type": "html"
         },
         {
@@ -2681,6 +2684,12 @@
           "type": "js"
         },
         {
+          "url": "/assets/ApiAccessSection-B5wJAFS9.js",
+          "size": 952,
+          "gzipSize": 457,
+          "type": "js"
+        },
+        {
           "url": "/assets/PreferencesSection-DDdrriW3.js",
           "size": 1975,
           "gzipSize": 589,
@@ -2691,12 +2700,6 @@
           "size": 525,
           "gzipSize": 305,
           "type": "js"
-        },
-        {
-          "url": "/assets/ApiAccessSection-B5wJAFS9.js",
-          "size": 952,
-          "gzipSize": 457,
-          "type": "js"
         }
       ],
       "localeLeakage": {
@@ -2705,7 +2708,7 @@
           "found": []
         },
         "fr": {
-          "count": 94,
+          "count": 92,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -2753,10 +2756,8 @@
             "les react server components introduisent de nouveaux modèles pour l'internationalisation. nous explorons les implications et les meilleures pratiques.",
             "méthodologie du benchmark : comment nous testons",
             "un regard transparent sur notre méthodologie de benchmark, incluant les environnements de test, les méthodes statistiques et la reproductibilité.",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite.",
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie",
             "tout ce que vous devez savoir sur le projet i18n benchmark.",
             "qu'est-ce que i18n benchmark ?",
             "comment les benchmarks sont-ils menés ?",
@@ -2865,18 +2866,17 @@
           ]
         },
         "careers": {
-          "count": 5,
+          "count": 1,
           "found": [
-            "from anywhere in the world",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite."
+            "from anywhere in the world"
           ]
         },
         "contact": {
-          "count": 0,
-          "found": []
+          "count": 2,
+          "found": [
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie"
+          ]
         },
         "faq": {
           "count": 9,
@@ -2949,7 +2949,7 @@
           ]
         }
       },
-      "pageLeakagePercent": 92.47311827956989
+      "pageLeakagePercent": 92.3076923076923
     },
     {
       "path": "/fr/team",
@@ -3027,7 +3027,7 @@
           "found": []
         },
         "fr": {
-          "count": 94,
+          "count": 92,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces mesures sont importantes",
@@ -3075,10 +3075,8 @@
             "les react server components introduisent de nouveaux modèles pour l'internationalisation. nous explorons les implications et les meilleures pratiques.",
             "méthodologie du benchmark : comment nous testons",
             "un regard transparent sur notre méthodologie de benchmark, incluant les environnements de test, les méthodes statistiques et la reproductibilité.",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite.",
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie",
             "tout ce que vous devez savoir sur le projet i18n benchmark.",
             "qu'est-ce que i18n benchmark ?",
             "comment les benchmarks sont-ils menés ?",
@@ -3187,18 +3185,17 @@
           ]
         },
         "careers": {
-          "count": 5,
+          "count": 1,
           "found": [
-            "from anywhere in the world",
-            "travailler de n'importe où dans le monde",
-            "rémunération au sommet du marché",
-            "ingénieur frontend senior",
-            "construisez et maintenez notre tableau de bord de benchmarking et nos outils de développement en utilisant react, typescript et vite."
+            "from anywhere in the world"
           ]
         },
         "contact": {
-          "count": 0,
-          "found": []
+          "count": 2,
+          "found": [
+            "nouvelle idée de benchmark",
+            "question sur la méthodologie"
+          ]
         },
         "faq": {
           "count": 9,
@@ -3271,7 +3268,7 @@
           ]
         }
       },
-      "pageLeakagePercent": 88.17204301075269
+      "pageLeakagePercent": 87.91208791208791
     }
   ]
 }

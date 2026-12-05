@@ -6,8 +6,8 @@
   "versions": [
     {
       "version": "0.26.6",
-      "updatedAt": "2026-09-28T00:54:16.343Z",
-      "inferred": true,
+      "updatedAt": "2026-12-05T04:41:44.846Z",
+      "inferred": false,
       "global": {
         "version": "0.26.6"
       },
@@ -217,16 +217,16 @@
               },
               "localeLeakPct": null,
               "pageLeakPct": {
-                "avg": 89.73084886128365,
-                "median": 89.91718426501035,
-                "min": 76.81159420289855,
-                "max": 98.55072463768117
+                "avg": 89.7681421258657,
+                "median": 88.88888888888889,
+                "min": 80.24691358024691,
+                "max": 98.76543209876543
               },
               "otherPageContentLeakPct": {
-                "avg": 89.73084886128365,
-                "median": 89.91718426501035,
-                "min": 76.81159420289855,
-                "max": 98.55072463768117
+                "avg": 89.7681421258657,
+                "median": 88.88888888888889,
+                "min": 80.24691358024691,
+                "max": 98.76543209876543
               }
             },
             "fr": {
@@ -238,16 +238,16 @@
               },
               "localeLeakPct": null,
               "pageLeakPct": {
-                "avg": 89.80210478151453,
-                "median": 89.78494623655914,
-                "min": 82.79569892473118,
-                "max": 100
+                "avg": 89.90086000955566,
+                "median": 89.56043956043956,
+                "min": 82.41758241758241,
+                "max": 98.9010989010989
               },
               "otherPageContentLeakPct": {
-                "avg": 89.80210478151453,
-                "median": 89.78494623655914,
-                "min": 82.79569892473118,
-                "max": 100
+                "avg": 89.90086000955566,
+                "median": 89.56043956043956,
+                "min": 82.41758241758241,
+                "max": 98.9010989010989
               }
             }
           },
@@ -255,8 +255,8 @@
           "jsGzipAvg": 128046.8,
           "jsGzipMax": 129609,
           "localeLeakAvgPct": null,
-          "pageLeakAvgPct": 89.76647682139908,
-          "otherPageContentLeakAvgPct": 89.76647682139908,
+          "pageLeakAvgPct": 89.83450106771068,
+          "otherPageContentLeakAvgPct": 89.83450106771068,
           "localeLeakMetricsExcluded": true
         },
         "components": {

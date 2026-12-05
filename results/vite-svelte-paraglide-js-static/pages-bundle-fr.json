@@ -1,7 +1,25 @@
 {
   "app": "vite-svelte-paraglide-js-static",
   "locale": "fr",
-  "timestamp": "2026-09-26T22:28:59.766Z",
+  "timestamp": "2026-12-05T04:35:44.942Z",
+  "packages": {
+    "@inlang/paraglide-js": "2.25.1",
+    "@inlang/paraglide-vite": "1.4.0",
+    "@inlang/plugin-message-format": "4.4.0",
+    "@playwright/test": "1.63.0",
+    "@sveltejs/vite-plugin-svelte": "7.3.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tsconfig/svelte": "5.0.8",
+    "@types/node": "26.4.1",
+    "bun": "1.4.2",
+    "lucide-svelte": "1.0.1",
+    "svelte": "5.57.0",
+    "svelte-check": "4.7.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2"
+  },
   "fingerprintCounts": {
     "locale": {
       "en": 100,
@@ -978,6 +996,12 @@
           "type": "js"
         },
         {
+          "url": "/assets/about_whatwemeasure_title2-Ieb-aVjU.js",
+          "size": 28544,
+          "gzipSize": 11905,
+          "type": "js"
+        },
+        {
           "url": "/assets/FAQ-C5vyJYG1.js",
           "size": 38894,
           "gzipSize": 14387,
@@ -990,15 +1014,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/careers_openpositions_writertitle2--QM8v2x7.js",
-          "size": 19638,
-          "gzipSize": 7713,
+          "url": "/assets/contact_header_title-CG9dErWH.js",
+          "size": 7456,
+          "gzipSize": 2900,
           "type": "js"
         },
         {
-          "url": "/assets/about_whatwemeasure_title2-Ieb-aVjU.js",
-          "size": 28544,
-          "gzipSize": 11905,
+          "url": "/assets/careers_openpositions_writertitle2--QM8v2x7.js",
+          "size": 19638,
+          "gzipSize": 7713,
           "type": "js"
         },
         {
@@ -1008,21 +1032,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/contact_header_title-CG9dErWH.js",
-          "size": 7456,
-          "gzipSize": 2900,
+          "url": "/assets/pricing_tiers_starterprice1-Dt6zT6BI.js",
+          "size": 13842,
+          "gzipSize": 5015,
           "type": "js"
         },
         {
           "url": "/assets/products_header_title-DTbEigAj.js",
           "size": 15187,
           "gzipSize": 5918,
-          "type": "js"
-        },
-        {
-          "url": "/assets/pricing_tiers_starterprice1-Dt6zT6BI.js",
-          "size": 13842,
-          "gzipSize": 5015,
           "type": "js"
         },
         {
@@ -1823,15 +1841,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-b9q9dK63.js",
-          "size": 2067,
-          "gzipSize": 1264,
-          "type": "js"
-        },
-        {
           "url": "/assets/Settings-BJnY-uMk.js",
           "size": 5759,
           "gzipSize": 1937,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-b9q9dK63.js",
+          "size": 2067,
+          "gzipSize": 1264,
           "type": "js"
         },
         {

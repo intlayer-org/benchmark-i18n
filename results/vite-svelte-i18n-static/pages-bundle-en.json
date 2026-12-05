@@ -1,11 +1,27 @@
 {
   "app": "vite-svelte-i18n-static",
   "locale": "en",
-  "timestamp": "2026-09-09T04:07:12.241Z",
+  "timestamp": "2026-12-05T04:35:39.044Z",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@sveltejs/vite-plugin-svelte": "7.3.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tsconfig/svelte": "5.0.8",
+    "@types/node": "26.4.1",
+    "bun": "1.4.2",
+    "lucide-svelte": "1.0.1",
+    "svelte": "5.57.0",
+    "svelte-check": "4.7.6",
+    "svelte-i18n": "4.0.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2"
+  },
   "fingerprintCounts": {
     "locale": {
-      "en": 99,
-      "fr": 114
+      "en": 100,
+      "fr": 115
     },
     "page": {
       "home": 24,
@@ -25,10 +41,10 @@
       "path": "/en/",
       "page": "home",
       "locale": "en",
-      "totalSize": 340906,
-      "totalGzipSize": 110167,
-      "jsSize": 314609,
-      "jsGzipSize": 104351,
+      "totalSize": 340918,
+      "totalGzipSize": 110183,
+      "jsSize": 314621,
+      "jsGzipSize": 104367,
       "cssSize": 24724,
       "cssGzipSize": 5110,
       "htmlSize": 1573,
@@ -43,15 +59,21 @@
           "type": "html"
         },
         {
+          "url": "/assets/performanceMeasure-B5hZaBIS.js",
+          "size": 314,
+          "gzipSize": 178,
+          "type": "js"
+        },
+        {
           "url": "/assets/index-C3wJIVTR.css",
           "size": 24724,
           "gzipSize": 5110,
           "type": "css"
         },
         {
-          "url": "/assets/performanceMeasure-B5hZaBIS.js",
-          "size": 314,
-          "gzipSize": 178,
+          "url": "/assets/index-CBolrZxT.js",
+          "size": 213208,
+          "gzipSize": 70271,
           "type": "js"
         },
         {
@@ -59,17 +81,11 @@
           "size": 101099,
           "gzipSize": 33918,
           "type": "js"
-        },
-        {
-          "url": "/assets/index-DUu1Qv1e.js",
-          "size": 213196,
-          "gzipSize": 70255,
-          "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 90,
+          "count": 91,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -142,6 +158,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -164,7 +181,7 @@
           ]
         },
         "fr": {
-          "count": 105,
+          "count": 106,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces métriques comptent",
@@ -249,6 +266,7 @@
             "outils et services pour fluidifier votre flux i18n.",
             "lancez des benchmarks en local. configurations personnalisées et ci.",
             "benchmarks cloud automatisés, historique, alertes et tableaux d'équipe.",
+            "benchmark entreprise",
             "on-premise avec sso, journaux d'audit, sla et support dédié.",
             "assistant de migration",
             "outil assisté par ia pour migrer entre bibliothèques i18n sans interruption.",
@@ -274,7 +292,7 @@
           ]
         }
       },
-      "localeLeakagePercent": 53.84615384615385,
+      "localeLeakagePercent": 53.80710659898477,
       "pageLeakage": {
         "home": {
           "count": 16,
@@ -421,10 +439,10 @@
       "path": "/en/about",
       "page": "about",
       "locale": "en",
-      "totalSize": 343350,
-      "totalGzipSize": 111228,
-      "jsSize": 317053,
-      "jsGzipSize": 105412,
+      "totalSize": 343362,
+      "totalGzipSize": 111244,
+      "jsSize": 317065,
+      "jsGzipSize": 105428,
       "cssSize": 24724,
       "cssGzipSize": 5110,
       "htmlSize": 1573,
@@ -457,9 +475,9 @@
           "type": "js"
         },
         {
-          "url": "/assets/index-DUu1Qv1e.js",
-          "size": 213196,
-          "gzipSize": 70255,
+          "url": "/assets/index-CBolrZxT.js",
+          "size": 213208,
+          "gzipSize": 70271,
           "type": "js"
         },
         {
@@ -471,7 +489,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 90,
+          "count": 91,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -544,6 +562,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -566,7 +585,7 @@
           ]
         },
         "fr": {
-          "count": 105,
+          "count": 106,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces métriques comptent",
@@ -651,6 +670,7 @@
             "outils et services pour fluidifier votre flux i18n.",
             "lancez des benchmarks en local. configurations personnalisées et ci.",
             "benchmarks cloud automatisés, historique, alertes et tableaux d'équipe.",
+            "benchmark entreprise",
             "on-premise avec sso, journaux d'audit, sla et support dédié.",
             "assistant de migration",
             "outil assisté par ia pour migrer entre bibliothèques i18n sans interruption.",
@@ -676,7 +696,7 @@
           ]
         }
       },
-      "localeLeakagePercent": 53.84615384615385,
+      "localeLeakagePercent": 53.80710659898477,
       "pageLeakage": {
         "home": {
           "count": 16,
@@ -823,10 +843,10 @@
       "path": "/en/blog",
       "page": "blog",
       "locale": "en",
-      "totalSize": 343032,
-      "totalGzipSize": 111339,
-      "jsSize": 316735,
-      "jsGzipSize": 105523,
+      "totalSize": 343044,
+      "totalGzipSize": 111355,
+      "jsSize": 316747,
+      "jsGzipSize": 105539,
       "cssSize": 24724,
       "cssGzipSize": 5110,
       "htmlSize": 1573,
@@ -841,16 +861,16 @@
           "type": "html"
         },
         {
-          "url": "/assets/index-C3wJIVTR.css",
-          "size": 24724,
-          "gzipSize": 5110,
-          "type": "css"
-        },
-        {
           "url": "/assets/performanceMeasure-B5hZaBIS.js",
           "size": 314,
           "gzipSize": 178,
           "type": "js"
+        },
+        {
+          "url": "/assets/index-C3wJIVTR.css",
+          "size": 24724,
+          "gzipSize": 5110,
+          "type": "css"
         },
         {
           "url": "/assets/legacy-BVzZ9a_g.js",
@@ -859,9 +879,9 @@
           "type": "js"
         },
         {
-          "url": "/assets/index-DUu1Qv1e.js",
-          "size": 213196,
-          "gzipSize": 70255,
+          "url": "/assets/index-CBolrZxT.js",
+          "size": 213208,
+          "gzipSize": 70271,
           "type": "js"
         },
         {
@@ -879,7 +899,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 90,
+          "count": 91,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -952,6 +972,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -974,7 +995,7 @@
           ]
         },
         "fr": {
-          "count": 105,
+          "count": 106,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces métriques comptent",
@@ -1059,6 +1080,7 @@
             "outils et services pour fluidifier votre flux i18n.",
             "lancez des benchmarks en local. configurations personnalisées et ci.",
             "benchmarks cloud automatisés, historique, alertes et tableaux d'équipe.",
+            "benchmark entreprise",
             "on-premise avec sso, journaux d'audit, sla et support dédié.",
             "assistant de migration",
             "outil assisté par ia pour migrer entre bibliothèques i18n sans interruption.",
@@ -1084,7 +1106,7 @@
           ]
         }
       },
-      "localeLeakagePercent": 53.84615384615385,
+      "localeLeakagePercent": 53.80710659898477,
       "pageLeakage": {
         "home": {
           "count": 16,
@@ -1231,10 +1253,10 @@
       "path": "/en/careers",
       "page": "careers",
       "locale": "en",
-      "totalSize": 344785,
-      "totalGzipSize": 111790,
-      "jsSize": 318488,
-      "jsGzipSize": 105974,
+      "totalSize": 344797,
+      "totalGzipSize": 111806,
+      "jsSize": 318500,
+      "jsGzipSize": 105990,
       "cssSize": 24724,
       "cssGzipSize": 5110,
       "htmlSize": 1573,
@@ -1261,15 +1283,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/legacy-BVzZ9a_g.js",
-          "size": 101099,
-          "gzipSize": 33918,
+          "url": "/assets/index-CBolrZxT.js",
+          "size": 213208,
+          "gzipSize": 70271,
           "type": "js"
         },
         {
-          "url": "/assets/index-DUu1Qv1e.js",
-          "size": 213196,
-          "gzipSize": 70255,
+          "url": "/assets/legacy-BVzZ9a_g.js",
+          "size": 101099,
+          "gzipSize": 33918,
           "type": "js"
         },
         {
@@ -1287,7 +1309,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 90,
+          "count": 91,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1360,6 +1382,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -1382,7 +1405,7 @@
           ]
         },
         "fr": {
-          "count": 105,
+          "count": 106,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces métriques comptent",
@@ -1467,6 +1490,7 @@
             "outils et services pour fluidifier votre flux i18n.",
             "lancez des benchmarks en local. configurations personnalisées et ci.",
             "benchmarks cloud automatisés, historique, alertes et tableaux d'équipe.",
+            "benchmark entreprise",
             "on-premise avec sso, journaux d'audit, sla et support dédié.",
             "assistant de migration",
             "outil assisté par ia pour migrer entre bibliothèques i18n sans interruption.",
@@ -1492,7 +1516,7 @@
           ]
         }
       },
-      "localeLeakagePercent": 53.84615384615385,
+      "localeLeakagePercent": 53.80710659898477,
       "pageLeakage": {
         "home": {
           "count": 16,
@@ -1639,10 +1663,10 @@
       "path": "/en/contact",
       "page": "contact",
       "locale": "en",
-      "totalSize": 344681,
-      "totalGzipSize": 111806,
-      "jsSize": 318384,
-      "jsGzipSize": 105990,
+      "totalSize": 344693,
+      "totalGzipSize": 111822,
+      "jsSize": 318396,
+      "jsGzipSize": 106006,
       "cssSize": 24724,
       "cssGzipSize": 5110,
       "htmlSize": 1573,
@@ -1657,27 +1681,27 @@
           "type": "html"
         },
         {
-          "url": "/assets/performanceMeasure-B5hZaBIS.js",
-          "size": 314,
-          "gzipSize": 178,
-          "type": "js"
-        },
-        {
           "url": "/assets/index-C3wJIVTR.css",
           "size": 24724,
           "gzipSize": 5110,
           "type": "css"
         },
         {
-          "url": "/assets/legacy-BVzZ9a_g.js",
-          "size": 101099,
-          "gzipSize": 33918,
+          "url": "/assets/performanceMeasure-B5hZaBIS.js",
+          "size": 314,
+          "gzipSize": 178,
           "type": "js"
         },
         {
-          "url": "/assets/index-DUu1Qv1e.js",
-          "size": 213196,
-          "gzipSize": 70255,
+          "url": "/assets/index-CBolrZxT.js",
+          "size": 213208,
+          "gzipSize": 70271,
+          "type": "js"
+        },
+        {
+          "url": "/assets/legacy-BVzZ9a_g.js",
+          "size": 101099,
+          "gzipSize": 33918,
           "type": "js"
         },
         {
@@ -1695,7 +1719,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 90,
+          "count": 91,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1768,6 +1792,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -1790,7 +1815,7 @@
           ]
         },
         "fr": {
-          "count": 105,
+          "count": 106,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces métriques comptent",
@@ -1875,6 +1900,7 @@
             "outils et services pour fluidifier votre flux i18n.",
             "lancez des benchmarks en local. configurations personnalisées et ci.",
             "benchmarks cloud automatisés, historique, alertes et tableaux d'équipe.",
+            "benchmark entreprise",
             "on-premise avec sso, journaux d'audit, sla et support dédié.",
             "assistant de migration",
             "outil assisté par ia pour migrer entre bibliothèques i18n sans interruption.",
@@ -1900,7 +1926,7 @@
           ]
         }
       },
-      "localeLeakagePercent": 53.84615384615385,
+      "localeLeakagePercent": 53.80710659898477,
       "pageLeakage": {
         "home": {
           "count": 16,
@@ -2047,10 +2073,10 @@
       "path": "/en/faq",
       "page": "faq",
       "locale": "en",
-      "totalSize": 342588,
-      "totalGzipSize": 111196,
-      "jsSize": 316291,
-      "jsGzipSize": 105380,
+      "totalSize": 342600,
+      "totalGzipSize": 111212,
+      "jsSize": 316303,
+      "jsGzipSize": 105396,
       "cssSize": 24724,
       "cssGzipSize": 5110,
       "htmlSize": 1573,
@@ -2065,16 +2091,16 @@
           "type": "html"
         },
         {
-          "url": "/assets/index-C3wJIVTR.css",
-          "size": 24724,
-          "gzipSize": 5110,
-          "type": "css"
-        },
-        {
           "url": "/assets/performanceMeasure-B5hZaBIS.js",
           "size": 314,
           "gzipSize": 178,
           "type": "js"
+        },
+        {
+          "url": "/assets/index-C3wJIVTR.css",
+          "size": 24724,
+          "gzipSize": 5110,
+          "type": "css"
         },
         {
           "url": "/assets/legacy-BVzZ9a_g.js",
@@ -2083,9 +2109,9 @@
           "type": "js"
         },
         {
-          "url": "/assets/index-DUu1Qv1e.js",
-          "size": 213196,
-          "gzipSize": 70255,
+          "url": "/assets/index-CBolrZxT.js",
+          "size": 213208,
+          "gzipSize": 70271,
           "type": "js"
         },
         {
@@ -2103,7 +2129,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 90,
+          "count": 91,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2176,6 +2202,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -2198,7 +2225,7 @@
           ]
         },
         "fr": {
-          "count": 105,
+          "count": 106,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces métriques comptent",
@@ -2283,6 +2310,7 @@
             "outils et services pour fluidifier votre flux i18n.",
             "lancez des benchmarks en local. configurations personnalisées et ci.",
             "benchmarks cloud automatisés, historique, alertes et tableaux d'équipe.",
+            "benchmark entreprise",
             "on-premise avec sso, journaux d'audit, sla et support dédié.",
             "assistant de migration",
             "outil assisté par ia pour migrer entre bibliothèques i18n sans interruption.",
@@ -2308,7 +2336,7 @@
           ]
         }
       },
-      "localeLeakagePercent": 53.84615384615385,
+      "localeLeakagePercent": 53.80710659898477,
       "pageLeakage": {
         "home": {
           "count": 16,
@@ -2455,10 +2483,10 @@
       "path": "/en/pricing",
       "page": "pricing",
       "locale": "en",
-      "totalSize": 344203,
-      "totalGzipSize": 111706,
-      "jsSize": 317906,
-      "jsGzipSize": 105890,
+      "totalSize": 344215,
+      "totalGzipSize": 111722,
+      "jsSize": 317918,
+      "jsGzipSize": 105906,
       "cssSize": 24724,
       "cssGzipSize": 5110,
       "htmlSize": 1573,
@@ -2473,16 +2501,22 @@
           "type": "html"
         },
         {
+          "url": "/assets/index-C3wJIVTR.css",
+          "size": 24724,
+          "gzipSize": 5110,
+          "type": "css"
+        },
+        {
           "url": "/assets/performanceMeasure-B5hZaBIS.js",
           "size": 314,
           "gzipSize": 178,
           "type": "js"
         },
         {
-          "url": "/assets/index-C3wJIVTR.css",
-          "size": 24724,
-          "gzipSize": 5110,
-          "type": "css"
+          "url": "/assets/index-CBolrZxT.js",
+          "size": 213208,
+          "gzipSize": 70271,
+          "type": "js"
         },
         {
           "url": "/assets/legacy-BVzZ9a_g.js",
@@ -2491,9 +2525,9 @@
           "type": "js"
         },
         {
-          "url": "/assets/index-DUu1Qv1e.js",
-          "size": 213196,
-          "gzipSize": 70255,
+          "url": "/assets/Pricing-POlKCZrQ.js",
+          "size": 2912,
+          "gzipSize": 1245,
           "type": "js"
         },
         {
@@ -2501,17 +2535,11 @@
           "size": 385,
           "gzipSize": 294,
           "type": "js"
-        },
-        {
-          "url": "/assets/Pricing-POlKCZrQ.js",
-          "size": 2912,
-          "gzipSize": 1245,
-          "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 90,
+          "count": 91,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2584,6 +2612,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -2606,7 +2635,7 @@
           ]
         },
         "fr": {
-          "count": 105,
+          "count": 106,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces métriques comptent",
@@ -2691,6 +2720,7 @@
             "outils et services pour fluidifier votre flux i18n.",
             "lancez des benchmarks en local. configurations personnalisées et ci.",
             "benchmarks cloud automatisés, historique, alertes et tableaux d'équipe.",
+            "benchmark entreprise",
             "on-premise avec sso, journaux d'audit, sla et support dédié.",
             "assistant de migration",
             "outil assisté par ia pour migrer entre bibliothèques i18n sans interruption.",
@@ -2716,7 +2746,7 @@
           ]
         }
       },
-      "localeLeakagePercent": 53.84615384615385,
+      "localeLeakagePercent": 53.80710659898477,
       "pageLeakage": {
         "home": {
           "count": 16,
@@ -2863,10 +2893,10 @@
       "path": "/en/products",
       "page": "products",
       "locale": "en",
-      "totalSize": 343486,
-      "totalGzipSize": 111449,
-      "jsSize": 317189,
-      "jsGzipSize": 105633,
+      "totalSize": 343498,
+      "totalGzipSize": 111465,
+      "jsSize": 317201,
+      "jsGzipSize": 105649,
       "cssSize": 24724,
       "cssGzipSize": 5110,
       "htmlSize": 1573,
@@ -2899,15 +2929,9 @@
           "type": "js"
         },
         {
-          "url": "/assets/index-DUu1Qv1e.js",
-          "size": 213196,
-          "gzipSize": 70255,
-          "type": "js"
-        },
-        {
-          "url": "/assets/MockBanner-DsHvaXPQ.js",
-          "size": 385,
-          "gzipSize": 294,
+          "url": "/assets/index-CBolrZxT.js",
+          "size": 213208,
+          "gzipSize": 70271,
           "type": "js"
         },
         {
@@ -2915,11 +2939,17 @@
           "size": 2195,
           "gzipSize": 988,
           "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-DsHvaXPQ.js",
+          "size": 385,
+          "gzipSize": 294,
+          "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 90,
+          "count": 91,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2992,6 +3022,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -3014,7 +3045,7 @@
           ]
         },
         "fr": {
-          "count": 105,
+          "count": 106,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces métriques comptent",
@@ -3099,6 +3130,7 @@
             "outils et services pour fluidifier votre flux i18n.",
             "lancez des benchmarks en local. configurations personnalisées et ci.",
             "benchmarks cloud automatisés, historique, alertes et tableaux d'équipe.",
+            "benchmark entreprise",
             "on-premise avec sso, journaux d'audit, sla et support dédié.",
             "assistant de migration",
             "outil assisté par ia pour migrer entre bibliothèques i18n sans interruption.",
@@ -3124,7 +3156,7 @@
           ]
         }
       },
-      "localeLeakagePercent": 53.84615384615385,
+      "localeLeakagePercent": 53.80710659898477,
       "pageLeakage": {
         "home": {
           "count": 16,
@@ -3271,10 +3303,10 @@
       "path": "/en/settings",
       "page": "settings",
       "locale": "en",
-      "totalSize": 348037,
-      "totalGzipSize": 112432,
-      "jsSize": 321740,
-      "jsGzipSize": 106616,
+      "totalSize": 348049,
+      "totalGzipSize": 112448,
+      "jsSize": 321752,
+      "jsGzipSize": 106632,
       "cssSize": 24724,
       "cssGzipSize": 5110,
       "htmlSize": 1573,
@@ -3289,16 +3321,16 @@
           "type": "html"
         },
         {
-          "url": "/assets/index-C3wJIVTR.css",
-          "size": 24724,
-          "gzipSize": 5110,
-          "type": "css"
-        },
-        {
           "url": "/assets/performanceMeasure-B5hZaBIS.js",
           "size": 314,
           "gzipSize": 178,
           "type": "js"
+        },
+        {
+          "url": "/assets/index-C3wJIVTR.css",
+          "size": 24724,
+          "gzipSize": 5110,
+          "type": "css"
         },
         {
           "url": "/assets/legacy-BVzZ9a_g.js",
@@ -3307,15 +3339,9 @@
           "type": "js"
         },
         {
-          "url": "/assets/index-DUu1Qv1e.js",
-          "size": 213196,
-          "gzipSize": 70255,
-          "type": "js"
-        },
-        {
-          "url": "/assets/MockBanner-DsHvaXPQ.js",
-          "size": 385,
-          "gzipSize": 294,
+          "url": "/assets/index-CBolrZxT.js",
+          "size": 213208,
+          "gzipSize": 70271,
           "type": "js"
         },
         {
@@ -3323,11 +3349,17 @@
           "size": 6746,
           "gzipSize": 1971,
           "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-DsHvaXPQ.js",
+          "size": 385,
+          "gzipSize": 294,
+          "type": "js"
         }
       ],
       "localeLeakage": {
         "en": {
-          "count": 90,
+          "count": 91,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -3400,6 +3432,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -3422,7 +3455,7 @@
           ]
         },
         "fr": {
-          "count": 105,
+          "count": 106,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces métriques comptent",
@@ -3507,6 +3540,7 @@
             "outils et services pour fluidifier votre flux i18n.",
             "lancez des benchmarks en local. configurations personnalisées et ci.",
             "benchmarks cloud automatisés, historique, alertes et tableaux d'équipe.",
+            "benchmark entreprise",
             "on-premise avec sso, journaux d'audit, sla et support dédié.",
             "assistant de migration",
             "outil assisté par ia pour migrer entre bibliothèques i18n sans interruption.",
@@ -3532,7 +3566,7 @@
           ]
         }
       },
-      "localeLeakagePercent": 53.84615384615385,
+      "localeLeakagePercent": 53.80710659898477,
       "pageLeakage": {
         "home": {
           "count": 16,
@@ -3679,10 +3713,10 @@
       "path": "/en/team",
       "page": "team",
       "locale": "en",
-      "totalSize": 342922,
-      "totalGzipSize": 111312,
-      "jsSize": 316625,
-      "jsGzipSize": 105496,
+      "totalSize": 342934,
+      "totalGzipSize": 111328,
+      "jsSize": 316637,
+      "jsGzipSize": 105512,
       "cssSize": 24724,
       "cssGzipSize": 5110,
       "htmlSize": 1573,
@@ -3709,15 +3743,15 @@
           "type": "css"
         },
         {
-          "url": "/assets/index-DUu1Qv1e.js",
-          "size": 213196,
-          "gzipSize": 70255,
-          "type": "js"
-        },
-        {
           "url": "/assets/legacy-BVzZ9a_g.js",
           "size": 101099,
           "gzipSize": 33918,
+          "type": "js"
+        },
+        {
+          "url": "/assets/index-CBolrZxT.js",
+          "size": 213208,
+          "gzipSize": 70271,
           "type": "js"
         },
         {
@@ -3735,7 +3769,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 90,
+          "count": 91,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -3808,6 +3842,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -3830,7 +3865,7 @@
           ]
         },
         "fr": {
-          "count": 105,
+          "count": 106,
           "found": [
             "une application de test conçue pour mesurer l'impact réel des bibliothèques d'internationalisation sur la taille du bundle, les performances de chargement et la réactivité du rendu.",
             "pourquoi ces métriques comptent",
@@ -3915,6 +3950,7 @@
             "outils et services pour fluidifier votre flux i18n.",
             "lancez des benchmarks en local. configurations personnalisées et ci.",
             "benchmarks cloud automatisés, historique, alertes et tableaux d'équipe.",
+            "benchmark entreprise",
             "on-premise avec sso, journaux d'audit, sla et support dédié.",
             "assistant de migration",
             "outil assisté par ia pour migrer entre bibliothèques i18n sans interruption.",
@@ -3940,7 +3976,7 @@
           ]
         }
       },
-      "localeLeakagePercent": 53.84615384615385,
+      "localeLeakagePercent": 53.80710659898477,
       "pageLeakage": {
         "home": {
           "count": 16,

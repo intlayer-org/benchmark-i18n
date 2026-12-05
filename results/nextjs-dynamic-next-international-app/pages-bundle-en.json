@@ -1,11 +1,31 @@
 {
   "app": "nextjs-dynamic-next-international-app",
   "locale": "en",
-  "timestamp": "2026-09-09T19:02:08.853Z",
+  "timestamp": "2026-12-05T04:31:15.370Z",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/postcss": "4.2.4",
+    "@tailwindcss/typography": "0.5.20",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "bun": "1.4.2",
+    "eslint": "10.10.0",
+    "eslint-config-next": "16.3.4",
+    "lucide-react": "1.43.0",
+    "next": "16.3.4",
+    "next-international": "1.3.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2"
+  },
   "fingerprintCounts": {
     "locale": {
-      "en": 95,
-      "fr": 112
+      "en": 96,
+      "fr": 113
     },
     "page": {
       "home": 24,
@@ -26,9 +46,9 @@
       "page": "home",
       "locale": "en",
       "totalSize": 568056,
-      "totalGzipSize": 166528,
+      "totalGzipSize": 166526,
       "jsSize": 524405,
-      "jsGzipSize": 155693,
+      "jsGzipSize": 155691,
       "cssSize": 22759,
       "cssGzipSize": 4801,
       "htmlSize": 20892,
@@ -61,33 +81,21 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-25r4xfn-32ha_.js",
-          "size": 9721,
-          "gzipSize": 3846,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/2kpp88lhwf_18.js",
-          "size": 1121,
-          "gzipSize": 400,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0tz8gxigk1-5f.js",
-          "size": 24799,
-          "gzipSize": 9236,
+          "url": "/_next/static/chunks/turbopack-25r4xfn-32ha_.js",
+          "size": 9721,
+          "gzipSize": 3846,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0v9wsjcq_ki_j.js",
-          "size": 9160,
-          "gzipSize": 2327,
+          "url": "/_next/static/chunks/3dgfy_gq21r4z.js",
+          "size": 1121,
+          "gzipSize": 398,
           "type": "js"
         },
         {
@@ -97,9 +105,21 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/0tz8gxigk1-5f.js",
+          "size": 24799,
+          "gzipSize": 9236,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/0vod_fzuolyr3.js",
           "size": 227961,
           "gzipSize": 71337,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/0v9wsjcq_ki_j.js",
+          "size": 9160,
+          "gzipSize": 2327,
           "type": "js"
         },
         {
@@ -111,7 +131,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 89,
+          "count": 90,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -183,6 +203,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -355,21 +376,21 @@
       "path": "/en/about",
       "page": "about",
       "locale": "en",
-      "totalSize": 560952,
-      "totalGzipSize": 165219,
+      "totalSize": 560991,
+      "totalGzipSize": 165233,
       "jsSize": 520445,
-      "jsGzipSize": 155105,
+      "jsGzipSize": 155103,
       "cssSize": 22759,
       "cssGzipSize": 4801,
-      "htmlSize": 17748,
-      "htmlGzipSize": 5313,
+      "htmlSize": 17787,
+      "htmlGzipSize": 5329,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/about",
-          "size": 17748,
-          "gzipSize": 5313,
+          "size": 17787,
+          "gzipSize": 5329,
           "type": "html"
         },
         {
@@ -397,27 +418,27 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/124w-tqvakd32.js",
-          "size": 155449,
-          "gzipSize": 42735,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2kpp88lhwf_18.js",
+          "url": "/_next/static/chunks/3dgfy_gq21r4z.js",
           "size": 1121,
-          "gzipSize": 400,
+          "gzipSize": 398,
           "type": "js"
         },
         {
           "url": "/_next/static/chunks/0tz8gxigk1-5f.js",
           "size": 24799,
           "gzipSize": 9236,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/124w-tqvakd32.js",
+          "size": 155449,
+          "gzipSize": 42735,
           "type": "js"
         },
         {
@@ -441,7 +462,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 89,
+          "count": 90,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -513,6 +534,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -686,20 +708,20 @@
       "page": "blog",
       "locale": "en",
       "totalSize": 561961,
-      "totalGzipSize": 165004,
+      "totalGzipSize": 165001,
       "jsSize": 520725,
-      "jsGzipSize": 155227,
+      "jsGzipSize": 155225,
       "cssSize": 22759,
       "cssGzipSize": 4801,
       "htmlSize": 18477,
-      "htmlGzipSize": 4976,
+      "htmlGzipSize": 4975,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/blog",
           "size": 18477,
-          "gzipSize": 4976,
+          "gzipSize": 4975,
           "type": "html"
         },
         {
@@ -721,27 +743,27 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-25r4xfn-32ha_.js",
-          "size": 9721,
-          "gzipSize": 3846,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/2kpp88lhwf_18.js",
-          "size": 1121,
-          "gzipSize": 400,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/1ct2m57qj-ckq.js",
-          "size": 5480,
-          "gzipSize": 1861,
+          "url": "/_next/static/chunks/turbopack-25r4xfn-32ha_.js",
+          "size": 9721,
+          "gzipSize": 3846,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/3dgfy_gq21r4z.js",
+          "size": 1121,
+          "gzipSize": 398,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/124w-tqvakd32.js",
+          "size": 155449,
+          "gzipSize": 42735,
           "type": "js"
         },
         {
@@ -751,9 +773,9 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/124w-tqvakd32.js",
-          "size": 155449,
-          "gzipSize": 42735,
+          "url": "/_next/static/chunks/1ct2m57qj-ckq.js",
+          "size": 5480,
+          "gzipSize": 1861,
           "type": "js"
         },
         {
@@ -771,7 +793,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 89,
+          "count": 90,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -843,6 +865,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -1015,21 +1038,21 @@
       "path": "/en/careers",
       "page": "careers",
       "locale": "en",
-      "totalSize": 564604,
-      "totalGzipSize": 165245,
+      "totalSize": 564643,
+      "totalGzipSize": 165255,
       "jsSize": 522047,
-      "jsGzipSize": 155397,
+      "jsGzipSize": 155395,
       "cssSize": 22759,
       "cssGzipSize": 4801,
-      "htmlSize": 19798,
-      "htmlGzipSize": 5047,
+      "htmlSize": 19837,
+      "htmlGzipSize": 5059,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/careers",
-          "size": 19798,
-          "gzipSize": 5047,
+          "size": 19837,
+          "gzipSize": 5059,
           "type": "html"
         },
         {
@@ -1051,15 +1074,9 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/turbopack-25r4xfn-32ha_.js",
-          "size": 9721,
-          "gzipSize": 3846,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/2kpp88lhwf_18.js",
+          "url": "/_next/static/chunks/3dgfy_gq21r4z.js",
           "size": 1121,
-          "gzipSize": 400,
+          "gzipSize": 398,
           "type": "js"
         },
         {
@@ -1069,15 +1086,21 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0gy5h4m6oyxv8.js",
-          "size": 6802,
-          "gzipSize": 2031,
+          "url": "/_next/static/chunks/turbopack-25r4xfn-32ha_.js",
+          "size": 9721,
+          "gzipSize": 3846,
           "type": "js"
         },
         {
           "url": "/_next/static/chunks/0tz8gxigk1-5f.js",
           "size": 24799,
           "gzipSize": 9236,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/0gy5h4m6oyxv8.js",
+          "size": 6802,
+          "gzipSize": 2031,
           "type": "js"
         },
         {
@@ -1101,7 +1124,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 89,
+          "count": 90,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1173,6 +1196,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -1346,20 +1370,20 @@
       "page": "contact",
       "locale": "en",
       "totalSize": 560544,
-      "totalGzipSize": 164673,
+      "totalGzipSize": 164672,
       "jsSize": 521328,
-      "jsGzipSize": 155185,
+      "jsGzipSize": 155183,
       "cssSize": 22759,
       "cssGzipSize": 4801,
       "htmlSize": 16457,
-      "htmlGzipSize": 4687,
+      "htmlGzipSize": 4688,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/contact",
           "size": 16457,
-          "gzipSize": 4687,
+          "gzipSize": 4688,
           "type": "html"
         },
         {
@@ -1387,21 +1411,15 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2kpp88lhwf_18.js",
-          "size": 1121,
-          "gzipSize": 400,
+          "url": "/_next/static/chunks/0vod_fzuolyr3.js",
+          "size": 227961,
+          "gzipSize": 71337,
           "type": "js"
         },
         {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/21ed4z17zk3fp.js",
-          "size": 6083,
-          "gzipSize": 1819,
           "type": "js"
         },
         {
@@ -1417,9 +1435,15 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0vod_fzuolyr3.js",
-          "size": 227961,
-          "gzipSize": 71337,
+          "url": "/_next/static/chunks/3dgfy_gq21r4z.js",
+          "size": 1121,
+          "gzipSize": 398,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/21ed4z17zk3fp.js",
+          "size": 6083,
+          "gzipSize": 1819,
           "type": "js"
         },
         {
@@ -1431,7 +1455,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 89,
+          "count": 90,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1503,6 +1527,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -1676,9 +1701,9 @@
       "page": "faq",
       "locale": "en",
       "totalSize": 560962,
-      "totalGzipSize": 165180,
+      "totalGzipSize": 165178,
       "jsSize": 519939,
-      "jsGzipSize": 155125,
+      "jsGzipSize": 155123,
       "cssSize": 22759,
       "cssGzipSize": 4801,
       "htmlSize": 18264,
@@ -1693,16 +1718,16 @@
           "type": "html"
         },
         {
-          "url": "/_next/static/chunks/0yw0jdai-zbqj.css",
-          "size": 22759,
-          "gzipSize": 4801,
-          "type": "css"
-        },
-        {
           "url": "/_next/static/chunks/3ksbwbozf9cbl.js",
           "size": 13848,
           "gzipSize": 3926,
           "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/0yw0jdai-zbqj.css",
+          "size": 22759,
+          "gzipSize": 4801,
+          "type": "css"
         },
         {
           "url": "/_next/static/chunks/0s33ptsixwcij.js",
@@ -1717,27 +1742,15 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2kpp88lhwf_18.js",
-          "size": 1121,
-          "gzipSize": 400,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/0tz8gxigk1-5f.js",
-          "size": 24799,
-          "gzipSize": 9236,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/12c6bs5o5a3xi.js",
-          "size": 4694,
-          "gzipSize": 1759,
+          "url": "/_next/static/chunks/3dgfy_gq21r4z.js",
+          "size": 1121,
+          "gzipSize": 398,
           "type": "js"
         },
         {
@@ -1753,6 +1766,18 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/0tz8gxigk1-5f.js",
+          "size": 24799,
+          "gzipSize": 9236,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/12c6bs5o5a3xi.js",
+          "size": 4694,
+          "gzipSize": 1759,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/2zs_64n9943pn.js",
           "size": 30915,
           "gzipSize": 8189,
@@ -1761,7 +1786,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 89,
+          "count": 90,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -1833,6 +1858,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -2006,20 +2032,20 @@
       "page": "pricing",
       "locale": "en",
       "totalSize": 562236,
-      "totalGzipSize": 164896,
+      "totalGzipSize": 164893,
       "jsSize": 521152,
-      "jsGzipSize": 155343,
+      "jsGzipSize": 155341,
       "cssSize": 22759,
       "cssGzipSize": 4801,
       "htmlSize": 18325,
-      "htmlGzipSize": 4752,
+      "htmlGzipSize": 4751,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/pricing",
           "size": 18325,
-          "gzipSize": 4752,
+          "gzipSize": 4751,
           "type": "html"
         },
         {
@@ -2041,27 +2067,27 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/3dgfy_gq21r4z.js",
+          "size": 1121,
+          "gzipSize": 398,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/turbopack-25r4xfn-32ha_.js",
           "size": 9721,
           "gzipSize": 3846,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2kpp88lhwf_18.js",
-          "size": 1121,
-          "gzipSize": 400,
+          "url": "/_next/static/chunks/0tz8gxigk1-5f.js",
+          "size": 24799,
+          "gzipSize": 9236,
           "type": "js"
         },
         {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/0tz8gxigk1-5f.js",
-          "size": 24799,
-          "gzipSize": 9236,
           "type": "js"
         },
         {
@@ -2091,7 +2117,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 90,
+          "count": 91,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2164,6 +2190,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -2338,9 +2365,9 @@
       "page": "products",
       "locale": "en",
       "totalSize": 561364,
-      "totalGzipSize": 164772,
+      "totalGzipSize": 164770,
       "jsSize": 520508,
-      "jsGzipSize": 155162,
+      "jsGzipSize": 155160,
       "cssSize": 22759,
       "cssGzipSize": 4801,
       "htmlSize": 18097,
@@ -2379,21 +2406,15 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/3dgfy_gq21r4z.js",
+          "size": 1121,
+          "gzipSize": 398,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/2kpp88lhwf_18.js",
-          "size": 1121,
-          "gzipSize": 400,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/3nq6cihb4y9we.js",
-          "size": 5263,
-          "gzipSize": 1796,
           "type": "js"
         },
         {
@@ -2415,6 +2436,12 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/3nq6cihb4y9we.js",
+          "size": 5263,
+          "gzipSize": 1796,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/2zs_64n9943pn.js",
           "size": 30915,
           "gzipSize": 8189,
@@ -2423,7 +2450,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 89,
+          "count": 90,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2495,6 +2522,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -2668,20 +2696,20 @@
       "page": "settings",
       "locale": "en",
       "totalSize": 565852,
-      "totalGzipSize": 165451,
+      "totalGzipSize": 165450,
       "jsSize": 524125,
-      "jsGzipSize": 155534,
+      "jsGzipSize": 155532,
       "cssSize": 22759,
       "cssGzipSize": 4801,
       "htmlSize": 18968,
-      "htmlGzipSize": 5116,
+      "htmlGzipSize": 5117,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/settings",
           "size": 18968,
-          "gzipSize": 5116,
+          "gzipSize": 5117,
           "type": "html"
         },
         {
@@ -2715,15 +2743,9 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2kpp88lhwf_18.js",
+          "url": "/_next/static/chunks/3dgfy_gq21r4z.js",
           "size": 1121,
-          "gzipSize": 400,
-          "type": "js"
-        },
-        {
-          "url": "/_next/static/chunks/0tz8gxigk1-5f.js",
-          "size": 24799,
-          "gzipSize": 9236,
+          "gzipSize": 398,
           "type": "js"
         },
         {
@@ -2745,6 +2767,12 @@
           "type": "js"
         },
         {
+          "url": "/_next/static/chunks/0tz8gxigk1-5f.js",
+          "size": 24799,
+          "gzipSize": 9236,
+          "type": "js"
+        },
+        {
           "url": "/_next/static/chunks/2zs_64n9943pn.js",
           "size": 30915,
           "gzipSize": 8189,
@@ -2753,7 +2781,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 89,
+          "count": 90,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -2825,6 +2853,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",
@@ -2998,20 +3027,20 @@
       "page": "team",
       "locale": "en",
       "totalSize": 560603,
-      "totalGzipSize": 164882,
+      "totalGzipSize": 164881,
       "jsSize": 520282,
-      "jsGzipSize": 155174,
+      "jsGzipSize": 155172,
       "cssSize": 22759,
       "cssGzipSize": 4801,
       "htmlSize": 17562,
-      "htmlGzipSize": 4907,
+      "htmlGzipSize": 4908,
       "fileCount": 12,
       "jsFileCount": 10,
       "bundleFiles": [
         {
           "url": "/en/team",
           "size": 17562,
-          "gzipSize": 4907,
+          "gzipSize": 4908,
           "type": "html"
         },
         {
@@ -3039,21 +3068,15 @@
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/2kpp88lhwf_18.js",
-          "size": 1121,
-          "gzipSize": 400,
-          "type": "js"
-        },
-        {
           "url": "/_next/static/chunks/0fxrz0_jvu2d8.js",
           "size": 19466,
           "gzipSize": 5163,
           "type": "js"
         },
         {
-          "url": "/_next/static/chunks/3leh2g853vss1.js",
-          "size": 5037,
-          "gzipSize": 1808,
+          "url": "/_next/static/chunks/3dgfy_gq21r4z.js",
+          "size": 1121,
+          "gzipSize": 398,
           "type": "js"
         },
         {
@@ -3066,6 +3089,12 @@
           "url": "/_next/static/chunks/124w-tqvakd32.js",
           "size": 155449,
           "gzipSize": 42735,
+          "type": "js"
+        },
+        {
+          "url": "/_next/static/chunks/3leh2g853vss1.js",
+          "size": 5037,
+          "gzipSize": 1808,
           "type": "js"
         },
         {
@@ -3083,7 +3112,7 @@
       ],
       "localeLeakage": {
         "en": {
-          "count": 89,
+          "count": 90,
           "found": [
             "a test application designed to measure the real-world impact of internationalization libraries on bundle size, loading performance, and rendering reactivity.",
             "why these metrics matter",
@@ -3155,6 +3184,7 @@
             "tools and services to streamline your internationalization workflow.",
             "run benchmarks locally from your terminal. supports custom configurations and ci integration.",
             "automated cloud-based benchmarking with historical tracking, alerts, and team dashboards.",
+            "benchmark enterprise",
             "on-premise deployment with sso, audit logs, custom slas, and dedicated support.",
             "ai-powered tool that helps migrate your codebase between i18n libraries with zero downtime.",
             "automated quality checks for missing translations, pluralization issues, and context errors.",

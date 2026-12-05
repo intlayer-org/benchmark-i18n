@@ -6,8 +6,8 @@
   "versions": [
     {
       "version": "17.0.13",
-      "updatedAt": "2026-09-28T00:52:24.663Z",
-      "inferred": true,
+      "updatedAt": "2026-12-05T04:40:43.802Z",
+      "inferred": false,
       "global": {
         "version": "17.0.13",
         "libSize": {

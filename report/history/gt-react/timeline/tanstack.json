@@ -6,8 +6,8 @@
   "versions": [
     {
       "version": "11.4.5",
-      "updatedAt": "2026-09-28T00:50:46.128Z",
-      "inferred": true,
+      "updatedAt": "2026-12-05T04:42:22.428Z",
+      "inferred": false,
       "global": {
         "version": "11.4.5",
         "libSize": {
@@ -74,8 +74,8 @@
     },
     {
       "version": "11.1.24",
-      "updatedAt": "2026-09-28T00:50:17.071Z",
-      "inferred": true,
+      "updatedAt": "2026-12-05T04:34:33.776Z",
+      "inferred": false,
       "global": {
         "version": "11.1.24"
       },

@@ -1,7 +1,24 @@
 {
   "app": "vite-solid-i18next-dynamic",
   "locale": "en",
-  "timestamp": "2026-09-28T00:46:57.026Z",
+  "timestamp": "2026-12-05T04:37:40.149Z",
+  "packages": {
+    "@mbarzda/solid-i18next": "1.4.1",
+    "@playwright/test": "1.63.0",
+    "@solidjs/router": "1.0.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "26.4.1",
+    "bun": "1.4.2",
+    "i18next": "26.4.2",
+    "i18next-browser-languagedetector": "8.2.1",
+    "i18next-resources-to-backend": "1.2.3",
+    "solid-js": "1.9.15",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vite-plugin-solid": "2.11.14"
+  },
   "fingerprintCounts": {
     "locale": {
       "en": 100,
@@ -382,15 +399,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/WhatWeMeasure-B6kDt13V.js",
-          "size": 990,
-          "gzipSize": 491,
-          "type": "js"
-        },
-        {
           "url": "/assets/AboutGrid-CQ_hlFjO.js",
           "size": 751,
           "gzipSize": 343,
+          "type": "js"
+        },
+        {
+          "url": "/assets/WhatWeMeasure-B6kDt13V.js",
+          "size": 990,
+          "gzipSize": 491,
           "type": "js"
         }
       ],
@@ -685,15 +702,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/BlogHeader-Du6HdB05.js",
-          "size": 395,
-          "gzipSize": 259,
-          "type": "js"
-        },
-        {
           "url": "/assets/MockBanner-BiWshgtf.js",
           "size": 267,
           "gzipSize": 212,
+          "type": "js"
+        },
+        {
+          "url": "/assets/BlogHeader-Du6HdB05.js",
+          "size": 395,
+          "gzipSize": 259,
           "type": "js"
         },
         {
@@ -994,12 +1011,6 @@
           "type": "js"
         },
         {
-          "url": "/assets/MockBanner-BiWshgtf.js",
-          "size": 267,
-          "gzipSize": 212,
-          "type": "js"
-        },
-        {
           "url": "/assets/CareersBenefits-DGTwM-ce.js",
           "size": 662,
           "gzipSize": 388,
@@ -1009,6 +1020,12 @@
           "url": "/assets/CareersHeader-jidFCSk3.js",
           "size": 400,
           "gzipSize": 260,
+          "type": "js"
+        },
+        {
+          "url": "/assets/MockBanner-BiWshgtf.js",
+          "size": 267,
+          "gzipSize": 212,
           "type": "js"
         },
         {
@@ -1927,15 +1944,15 @@
           "type": "js"
         },
         {
-          "url": "/assets/PricingHeader-MB38VXhI.js",
-          "size": 423,
-          "gzipSize": 295,
-          "type": "js"
-        },
-        {
           "url": "/assets/MockBanner-BiWshgtf.js",
           "size": 267,
           "gzipSize": 212,
+          "type": "js"
+        },
+        {
+          "url": "/assets/PricingHeader-MB38VXhI.js",
+          "size": 423,
+          "gzipSize": 295,
           "type": "js"
         },
         {
@@ -2563,6 +2580,12 @@
           "type": "js"
         },
         {
+          "url": "/assets/SettingsFooter-DGkP7fhr.js",
+          "size": 570,
+          "gzipSize": 341,
+          "type": "js"
+        },
+        {
           "url": "/assets/PreferencesSection-Cvgg79uI.js",
           "size": 2492,
           "gzipSize": 835,
@@ -2572,12 +2595,6 @@
           "url": "/assets/ApiAccessSection-UGGRIPN5.js",
           "size": 1026,
           "gzipSize": 501,
-          "type": "js"
-        },
-        {
-          "url": "/assets/SettingsFooter-DGkP7fhr.js",
-          "size": 570,
-          "gzipSize": 341,
           "type": "js"
         }
       ],
@@ -2872,9 +2889,9 @@
           "type": "js"
         },
         {
-          "url": "/assets/TeamHeader-P5OGjBBu.js",
-          "size": 394,
-          "gzipSize": 259,
+          "url": "/assets/TeamGrid-DvsHZp2G.js",
+          "size": 885,
+          "gzipSize": 497,
           "type": "js"
         },
         {
@@ -2884,9 +2901,9 @@
           "type": "js"
         },
         {
-          "url": "/assets/TeamGrid-DvsHZp2G.js",
-          "size": 885,
-          "gzipSize": 497,
+          "url": "/assets/TeamHeader-P5OGjBBu.js",
+          "size": 394,
+          "gzipSize": 259,
           "type": "js"
         }
       ],

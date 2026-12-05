@@ -1,6 +1,32 @@
 {
-  "timestamp": "2026-09-28T00:47:44.654Z",
+  "timestamp": "2026-12-05T04:36:53.384Z",
   "packageName": "tanstack-static-wuchale-app",
+  "packages": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.3",
+    "@tanstack/react-router": "1.170.33",
+    "@tanstack/react-router-ssr-query": "1.167.2",
+    "@tanstack/react-start": "1.168.50",
+    "@tanstack/router-plugin": "1.168.36",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.4.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "@wuchale/jsx": "0.13.0",
+    "bun": "1.4.2",
+    "jsdom": "30.0.1",
+    "lucide-react": "1.43.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "rollup-plugin-visualizer": "7.1.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "wuchale": "0.26.6"
+  },
   "summary": {
     "totalComponents": 59,
     "totalUnminifiedBytes": 8687837,
@@ -225,14 +251,6 @@
       "minifiedGzipBytes": 33748
     },
     {
-      "name": "ContactHeader.tsx",
-      "category": "pages",
-      "unminifiedBytes": 149785,
-      "unminifiedGzipBytes": 34223,
-      "minifiedBytes": 147545,
-      "minifiedGzipBytes": 33836
-    },
-    {
       "name": "ApiAccessSection.tsx",
       "category": "pages",
       "unminifiedBytes": 149360,
@@ -242,7 +260,7 @@
     },
     {
       "name": "ContactHeader.tsx",
-      "category": "contact",
+      "category": "pages",
       "unminifiedBytes": 149785,
       "unminifiedGzipBytes": 34223,
       "minifiedBytes": 147545,
@@ -255,6 +273,14 @@
       "unminifiedGzipBytes": 34178,
       "minifiedBytes": 147545,
       "minifiedGzipBytes": 33815
+    },
+    {
+      "name": "ContactHeader.tsx",
+      "category": "contact",
+      "unminifiedBytes": 149785,
+      "unminifiedGzipBytes": 34223,
+      "minifiedBytes": 147545,
+      "minifiedGzipBytes": 33836
     },
     {
       "name": "FAQList.tsx",
@@ -393,20 +419,20 @@
       "minifiedGzipBytes": 33602
     },
     {
-      "name": "FAQHeader.tsx",
-      "category": "pages",
-      "unminifiedBytes": 149180,
-      "unminifiedGzipBytes": 33960,
-      "minifiedBytes": 147094,
-      "minifiedGzipBytes": 33603
-    },
-    {
       "name": "SettingsHeader.tsx",
       "category": "pages",
       "unminifiedBytes": 149190,
       "unminifiedGzipBytes": 33959,
       "minifiedBytes": 147094,
       "minifiedGzipBytes": 33601
+    },
+    {
+      "name": "FAQHeader.tsx",
+      "category": "pages",
+      "unminifiedBytes": 149180,
+      "unminifiedGzipBytes": 33960,
+      "minifiedBytes": 147094,
+      "minifiedGzipBytes": 33603
     },
     {
       "name": "BlogHeader.tsx",
@@ -417,20 +443,20 @@
       "minifiedGzipBytes": 33602
     },
     {
-      "name": "FAQHeader.tsx",
-      "category": "faq",
-      "unminifiedBytes": 149180,
-      "unminifiedGzipBytes": 33960,
-      "minifiedBytes": 147094,
-      "minifiedGzipBytes": 33603
-    },
-    {
       "name": "SettingsHeader.tsx",
       "category": "settings",
       "unminifiedBytes": 149190,
       "unminifiedGzipBytes": 33959,
       "minifiedBytes": 147094,
       "minifiedGzipBytes": 33601
+    },
+    {
+      "name": "FAQHeader.tsx",
+      "category": "faq",
+      "unminifiedBytes": 149180,
+      "unminifiedGzipBytes": 33960,
+      "minifiedBytes": 147094,
+      "minifiedGzipBytes": 33603
     },
     {
       "name": "CareersHeader.tsx",
