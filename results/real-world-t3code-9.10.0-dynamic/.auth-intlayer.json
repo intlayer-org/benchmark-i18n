@@ -1,0 +1,25 @@
+{
+  "cookies": [
+    {
+      "name": "t3_session_47401_42493f334b1d",
+      "value": "eyJ2IjoxLCJraW5kIjoic2Vzc2lvbiIsInNpZCI6IjFjZTM2M2Q5LTE4OTQtNDcwNi05ZmNkLTRjNTU4MGIyZDNjNiIsInN1YiI6ImFkbWluaXN0cmF0aXZlLWJvb3RzdHJhcCIsInNjb3BlcyI6WyJvcmNoZXN0cmF0aW9uOnJlYWQiLCJvcmNoZXN0cmF0aW9uOm9wZXJhdGUiLCJzZXR0aW5nczp3cml0ZSIsInByb3ZpZGVyczptYW5hZ2UiLCJlbnZpcm9ubWVudDptYWludGFpbiIsInByZXZpZXc6b3BlcmF0ZSIsImRpYWdub3N0aWNzOnJlYWQiLCJ0ZXJtaW5hbDpyZWFkIiwidGVybWluYWw6b3BlcmF0ZSIsInNvdXJjZS1jb250cm9sOndyaXRlIiwiZmlsZXN5c3RlbTpyZWFkIiwiZmlsZXN5c3RlbTp3cml0ZSIsInJlbGF5OnJlYWQiLCJhY2Nlc3M6cmVhZCIsImFjY2Vzczp3cml0ZSIsInJlbGF5OndyaXRlIiwicmVsYXk6Y29uZmlndXJlIl0sIm1ldGhvZCI6ImJyb3dzZXItc2Vzc2lvbi1jb29raWUiLCJpYXQiOjE3OTY1MDEwODIwMTcsImV4cCI6MTc5OTA5MzA4MjAxN30.WCzxox9iQK3MspIQzmH_gH3D37wEa9Im5ReBEQgBWHg",
+      "domain": "127.0.0.1",
+      "path": "/",
+      "expires": 1799093082.037081,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "http://127.0.0.1:47401",
+      "localStorage": [
+        {
+          "name": "t3code:analytics-device-id",
+          "value": "80119144-d35e-4bdc-bc0a-7fded41a04ea"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "target": "intlayer",
+  "label": "Intlayer (compiler)",
+  "root": "/Users/aymericpineau/Downloads/t3code",
+  "measuredAt": "2026-12-05T19:48:57.348Z",
+  "chunks": {
+    "js": 1003,
+    "css": 2
+  },
+  "total": {
+    "js": {
+      "raw": 38652801,
+      "gzip": 10311432,
+      "brotli": 8314953
+    },
+    "css": {
+      "raw": 557937,
+      "gzip": 75290,
+      "brotli": 56613
+    }
+  },
+  "boot": {
+    "files": 216,
+    "js": {
+      "raw": 5397751,
+      "gzip": 1828327,
+      "brotli": 1559209
+    },
+    "css": {
+      "raw": 556598,
+      "gzip": 74784,
+      "brotli": 56206
+    }
+  },
+  "largestChunk": {
+    "file": "assets/heic-to-DtMHOj1I.js",
+    "raw": 2995245
+  },
+  "catalogs": {
+    "defaultLocale": {
+      "raw": 0,
+      "gzip": 0,
+      "brotli": 0,
+      "files": 0
+    },
+    "otherLocales": {
+      "raw": 0,
+      "gzip": 0,
+      "brotli": 0,
+      "files": 0
+    },
+    "otherLocalesDuplicatingDefault": 0,
+    "byLocale": {}
+  },
+  "i18nRuntime": {
+    "boot": 10617,
+    "lazy": 0,
+    "byPackage": {
+      "intlayer": 50,
+      "@intlayer/core": 7573,
+      "@intlayer/config": 59,
+      "react-intlayer": 2796,
+      "@intlayer/types": 139
+    }
+  },
+  "dictionaries": {
+    "boot": 336,
+    "lazy": 0,
+    "files": 1
+  }
+}

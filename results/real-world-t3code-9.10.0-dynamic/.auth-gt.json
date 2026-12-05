@@ -1,0 +1,45 @@
+{
+  "cookies": [
+    {
+      "name": "generaltranslation.locale",
+      "value": "en",
+      "domain": "127.0.0.1",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "generaltranslation.enable-i18n",
+      "value": "true",
+      "domain": "127.0.0.1",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "t3_session_47400_11ee82c1542b",
+      "value": "eyJ2IjoxLCJraW5kIjoic2Vzc2lvbiIsInNpZCI6ImJmMGZlNTBlLWMxNDEtNDUwNC05ZWE1LTg5M2MxMTVlNGRlYSIsInN1YiI6ImFkbWluaXN0cmF0aXZlLWJvb3RzdHJhcCIsInNjb3BlcyI6WyJvcmNoZXN0cmF0aW9uOnJlYWQiLCJvcmNoZXN0cmF0aW9uOm9wZXJhdGUiLCJzZXR0aW5nczp3cml0ZSIsInByb3ZpZGVyczptYW5hZ2UiLCJlbnZpcm9ubWVudDptYWludGFpbiIsInByZXZpZXc6b3BlcmF0ZSIsImRpYWdub3N0aWNzOnJlYWQiLCJ0ZXJtaW5hbDpyZWFkIiwidGVybWluYWw6b3BlcmF0ZSIsInNvdXJjZS1jb250cm9sOndyaXRlIiwiZmlsZXN5c3RlbTpyZWFkIiwiZmlsZXN5c3RlbTp3cml0ZSIsInJlbGF5OnJlYWQiLCJhY2Nlc3M6cmVhZCIsImFjY2Vzczp3cml0ZSIsInJlbGF5OndyaXRlIiwicmVsYXk6Y29uZmlndXJlIl0sIm1ldGhvZCI6ImJyb3dzZXItc2Vzc2lvbi1jb29raWUiLCJpYXQiOjE3OTY1MDEwNzU2NzMsImV4cCI6MTc5OTA5MzA3NTY3M30.IfUPGWo6gK9mpU9VgqHCKJUm-PCOB8fyaBQPbkrMoO4",
+      "domain": "127.0.0.1",
+      "path": "/",
+      "expires": 1799093075.675686,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "http://127.0.0.1:47400",
+      "localStorage": [
+        {
+          "name": "t3code:analytics-device-id",
+          "value": "b2487020-a2db-4516-8fd7-5520ee11e1ed"
+        }
+      ]
+    }
+  ]
+}
